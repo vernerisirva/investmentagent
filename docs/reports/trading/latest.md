@@ -5,7 +5,7 @@
 _Short-term setup candidates based on momentum, liquidity, and catalysts._
 
 ## Metadata
-- generated_at: 2026-11-27T08:03:52.874771+00:00
+- generated_at: 2026-11-30T07:54:42.772091+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
@@ -19,7 +19,7 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 - sector: None
 - strategy: trading
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-5974b5020b25efcdbab158e9', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-11-27T08:03:52.874771Z'}
+- evaluation: {'run_id': 'evaluation-e5a3af195aadfc32a591469c', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-11-30T07:54:42.772091Z'}
 
 ## Source Checks
 - nasdaq nordic live data: ok - universe coverage: total=936, SE=738, FI=198; STO/main_market=409, HEL/main_market=150, STO/first_north=329, HEL/first_north=48; source=https://api.nasdaq.com/api/nordic/screener/shares
