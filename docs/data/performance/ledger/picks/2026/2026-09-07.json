@@ -96,11 +96,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -9.55,
+          "currency": "EUR",
+          "excess_return_pct": 11.22,
+          "price": 3.045,
+          "return_pct": 1.67,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|FI|CTY1S",
@@ -228,11 +231,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -9.55,
+          "currency": "EUR",
+          "excess_return_pct": -31.51,
+          "price": 3.38,
+          "return_pct": -41.06,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|FI|OUT1V",
@@ -362,11 +368,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -9.55,
+          "currency": "EUR",
+          "excess_return_pct": 9.27,
+          "price": 7.19,
+          "return_pct": -0.28,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|FI|TAALA",
@@ -497,11 +506,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": -6.37,
+          "price": 308.8,
+          "return_pct": -1.28,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|BURE",
@@ -631,11 +643,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": -7.59,
+          "price": 527.5,
+          "return_pct": -2.5,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|INDU A",
@@ -764,11 +779,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": -6.96,
+          "price": 525.8,
+          "return_pct": -1.87,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|INDU C",
@@ -897,11 +915,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": -5.51,
+          "price": 587.0,
+          "return_pct": -0.42,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|LUND B",
@@ -1030,11 +1051,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": 4.59,
+          "price": 42.84,
+          "return_pct": 9.68,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|RATO B",
@@ -1164,11 +1188,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": 18.69,
+          "price": 63.25,
+          "return_pct": 23.78,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|SUS",
@@ -1300,11 +1327,14 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-11-30",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 5.09,
+          "currency": "SEK",
+          "excess_return_pct": -4.71,
+          "price": 264.0,
+          "return_pct": 0.38,
+          "status": "priced"
         }
       },
       "pick_id": "2026-09-07|long-term|SE|TRAC B",

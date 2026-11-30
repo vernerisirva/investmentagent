@@ -4,16 +4,16 @@
 
 > LEGACY_NON_AUTHORITATIVE: Performance v1 benchmark values are retained for historical reference, not InvestmentAgent validation evidence. They are not comparable with representative-benchmarks-v1.
 
-Generated: 2026-11-27 10:03 EET
+Generated: 2026-11-30 09:54 EET
 
 ## Market Context
 
-- Latest snapshot: 2026-11-27
+- Latest snapshot: 2026-11-30
 - Market tone: Mixed / quiet
 - Companies tracked: 934
 - Large positive movers: 0
 - Sharp selloffs: 0
-- Active turnover signals: 0
+- Active turnover signals: 1
 
 ## Trading Ideas
 
@@ -84,24 +84,24 @@ _Only high-conviction and fundamental watchlist names count here._
 
 | Horizon | Completed | Hit Rate | Average Return | Median Return |
 | --- | ---: | ---: | ---: | ---: |
-| 1d | 621 | 41.7% | -0.08% | 0% |
-| 5d | 551 | 39.4% | -0.53% | -0.41% |
+| 1d | 631 | 42% | -0.07% | 0% |
+| 5d | 561 | 39.9% | -0.5% | -0.41% |
 | 20d | 450 | 36% | -1.8% | -1.53% |
-| 60d | 91 | 40.7% | -4.43% | -2.07% |
+| 60d | 101 | 40.6% | -4.11% | -1.79% |
 
 ### Risk And Benchmark
 
 | Horizon | Worst Return | Loss Rate | Large Losers | Volatility | Benchmark | Excess Return | Excess Hit Rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | -14.76% | 46.9% | 3 | 2.04% | +0.04% | -0.12% | 47% |
-| 5d | -24.05% | 55% | 11 | 4.21% | +0.19% | -0.72% | 49.4% |
+| 1d | -14.76% | 46.8% | 3 | 2.04% | +0.05% | -0.12% | 46.8% |
+| 5d | -24.05% | 54.4% | 11 | 4.2% | +0.22% | -0.72% | 49.4% |
 | 20d | -27% | 63.1% | 42 | 7.18% | +1.95% | -3.75% | 46.9% |
-| 60d | -43.63% | 59.3% | 21 | 15.62% | -0.23% | -4.2% | 45.1% |
+| 60d | -43.63% | 59.4% | 22 | 15.62% | -0.14% | -3.97% | 44.6% |
 
 ### Best Long-Term Research Picks
 
 - **Avtech Sweden B (AVT B)** - 5d return **+34.23%** ([report](../reports/long-term/2026-10-28.html))
-- **Surgical Science Sweden (SUS)** - 60d return **+23.39%** ([report](../reports/long-term/2026-09-03.html))
+- **Surgical Science Sweden (SUS)** - 60d return **+23.78%** ([report](../reports/long-term/2026-09-07.html))
 - **Humble Group (HUMBLE)** - 20d return **+16.05%** ([report](../reports/long-term/2026-09-24.html))
 - **Kinnevik B (KINV B)** - 60d return **+13.91%** ([report](../reports/long-term/2026-09-03.html))
 - **KABE Group B (KABE B)** - 60d return **+13.77%** ([report](../reports/long-term/2026-09-03.html))
@@ -118,26 +118,26 @@ _Only high-conviction and fundamental watchlist names count here._
 
 | Signal | Observations | Average Return | Hit Rate |
 | --- | ---: | ---: | ---: |
-| Gate severe proof gaps: 0 | 641 | -1.75% | 39.2% |
-| Quality: Business description available | 641 | -1.75% | 39.2% |
-| Quality: Positive operating margin | 641 | -1.75% | 39.2% |
-| Reason: Business description available | 641 | -1.75% | 39.2% |
-| Reason: Positive operating margin | 641 | -1.75% | 39.2% |
-| Gate: High-conviction candidate | 640 | -1.73% | 39.2% |
-| Reason: Gate tier: High-conviction candidate | 640 | -1.73% | 39.2% |
-| Valuation proxy: Pe ratio | 634 | -1.83% | 38.6% |
-| Quality: Revenue growth | 605 | -1.69% | 40.2% |
-| Reason: Revenue growth | 605 | -1.69% | 40.2% |
-| Reason: Adequate liquidity | 554 | -1.49% | 41.9% |
-| Quality: Attractive valuation | 548 | -2.74% | 33.2% |
+| Gate severe proof gaps: 0 | 651 | -1.67% | 40.2% |
+| Quality: Business description available | 651 | -1.67% | 40.2% |
+| Quality: Positive operating margin | 651 | -1.67% | 40.2% |
+| Reason: Business description available | 651 | -1.67% | 40.2% |
+| Reason: Positive operating margin | 651 | -1.67% | 40.2% |
+| Gate: High-conviction candidate | 650 | -1.65% | 40.3% |
+| Reason: Gate tier: High-conviction candidate | 650 | -1.65% | 40.3% |
+| Valuation proxy: Pe ratio | 644 | -1.74% | 39.8% |
+| Quality: Revenue growth | 614 | -1.62% | 41.2% |
+| Reason: Revenue growth | 614 | -1.62% | 41.2% |
+| Reason: Adequate liquidity | 561 | -1.4% | 43.1% |
+| Quality: Attractive valuation | 557 | -2.68% | 34.5% |
 
 ### Long-Term Research Learning Suggestions
 
-- Gate severe proof gaps: 0 has produced a negative average return of -1.75% across 641 completed observations. Review whether its scoring weight should change.
-- Quality: Business description available has produced a negative average return of -1.75% across 641 completed observations. Review whether its scoring weight should change.
-- Quality: Positive operating margin has produced a negative average return of -1.75% across 641 completed observations. Review whether its scoring weight should change.
-- Reason: Business description available has produced a negative average return of -1.75% across 641 completed observations. Review whether its scoring weight should change.
-- Reason: Positive operating margin has produced a negative average return of -1.75% across 641 completed observations. Review whether its scoring weight should change.
+- Gate severe proof gaps: 0 has produced a negative average return of -1.67% across 651 completed observations. Review whether its scoring weight should change.
+- Quality: Business description available has produced a negative average return of -1.67% across 651 completed observations. Review whether its scoring weight should change.
+- Quality: Positive operating margin has produced a negative average return of -1.67% across 651 completed observations. Review whether its scoring weight should change.
+- Reason: Business description available has produced a negative average return of -1.67% across 651 completed observations. Review whether its scoring weight should change.
+- Reason: Positive operating margin has produced a negative average return of -1.67% across 651 completed observations. Review whether its scoring weight should change.
 
 ## Speculative Monitors
 
