@@ -5,7 +5,7 @@
 _Long-term AI candidates ranked by valuation discipline, quality, growth, AI relevance, and risk._
 
 ## Metadata
-- generated_at: 2026-11-30 09:54 EET
+- generated_at: 2026-12-01 17:49 EET
 - report_type: global-ai
 - limit: 5
 - universe_size: 12

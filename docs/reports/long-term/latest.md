@@ -5,13 +5,13 @@
 _Longer-horizon candidates based on business quality, valuation, growth, balance sheet, and risk._
 
 ## Metadata
-- generated_at: 2026-11-30T07:55:37.844593+00:00
+- generated_at: 2026-12-01T15:51:53.260423+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
 - limit: 10
 - enrichment_limit: 30
-- enrichment: {'eligible_universe_size': 928, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 29, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 926, 'cache_misses': 2, 'cache_max_age_days': 45, 'eligible_companies': 928, 'cached_companies': 927, 'fresh_companies': 823, 'stale_companies': 104, 'missing_companies': 1, 'oldest_retrieved_at': '2026-10-13T06:39:16.734963Z', 'newest_retrieved_at': '2026-11-30T07:55:37.447997Z', 'country_coverage': {'SE': {'eligible': 730, 'cached': 730, 'fresh': 692, 'stale': 38, 'missing': 0}, 'FI': {'eligible': 198, 'cached': 197, 'fresh': 131, 'stale': 66, 'missing': 1}}}
+- enrichment: {'eligible_universe_size': 930, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 27, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 3, 'cache_max_age_days': 45, 'eligible_companies': 930, 'cached_companies': 927, 'fresh_companies': 878, 'stale_companies': 49, 'missing_companies': 3, 'oldest_retrieved_at': '2026-10-14T05:06:46.043811Z', 'newest_retrieved_at': '2026-12-01T15:51:52.663281Z', 'country_coverage': {'SE': {'eligible': 732, 'cached': 730, 'fresh': 725, 'stale': 5, 'missing': 2}, 'FI': {'eligible': 198, 'cached': 197, 'fresh': 153, 'stale': 44, 'missing': 1}}}
 - fundamentals_cache: {'enabled': True, 'max_age_days': 45}
 - include_first_north: True
 - min_market_cap: None
@@ -19,16 +19,16 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - sector: None
 - strategy: long-term
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-d5c55c0af4b5153c2ac4662e', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-11-30T07:55:37.844593Z'}
+- evaluation: {'run_id': 'evaluation-ed7f481dfe7d9fb5b013b307', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-01T15:51:53.260423Z'}
 
 ## Source Checks
-- nasdaq nordic live data: ok - universe coverage: total=936, SE=738, FI=198; STO/main_market=409, HEL/main_market=150, STO/first_north=329, HEL/first_north=48; source=https://api.nasdaq.com/api/nordic/screener/shares
-- fundamentals enrichment: ok - eligible=928; budget=30; selected=30; attempts=30; successful=29; cache coverage=927/928 (fresh=823, stale=104, missing=1); cache hits=926; cache misses=2; cutoff ties=1 (0 excluded)
-- finimpulse fundamentals: warning - 29/30 Finimpulse lookups parsed; valuation support 29/29; direct valuation 29/29; proxy inputs 28/29; missing valuation support 0/29
+- nasdaq nordic live data: ok - universe coverage: total=938, SE=740, FI=198; STO/main_market=411, HEL/main_market=150, STO/first_north=329, HEL/first_north=48; source=https://api.nasdaq.com/api/nordic/screener/shares
+- fundamentals enrichment: ok - eligible=930; budget=30; selected=30; attempts=30; successful=27; cache coverage=927/930 (fresh=878, stale=49, missing=3); cache hits=927; cache misses=3; cutoff ties=1 (0 excluded)
+- finimpulse fundamentals: warning - 27/32 Finimpulse lookups parsed; valuation support 27/27; direct valuation 27/27; proxy inputs 27/27; missing valuation support 0/27
 - eodhd fundamentals: warning - EODHD_API_KEY is not configured
-- valuation fallback: warning - 0/1 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
-- free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/1 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
-- valuation fallback: warning - 0/1 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: No successful Yahoo-style fundamentals lookups (0/1 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
+- valuation fallback: warning - 0/3 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
+- free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/5 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
+- valuation fallback: warning - 0/3 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: No successful Yahoo-style fundamentals lookups (0/5 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
 
 ## Watchlist
 
@@ -54,7 +54,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Growth | 3/5 | Modest revenue growth of 0.6%. |
 | Balance sheet | 5/5 | Net cash and conservative debt/equity. |
 | Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
+| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
@@ -72,7 +72,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - Adequate liquidity
 
 ### Risks
-- None provided.
+- Low live turnover
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
@@ -84,7 +84,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 **What the company does:** ByggPartner Gruppen AB (publ) operates as a construction company in Sweden. The company engages in construction of community properties such as schools, health care and social care; remodeling and construction of premises, office environments, and housing; industry; and wood construction. It also operates in the contracting and construction services, as well as scaffolding and the manufacture of house components. The company was formerly known as ByggPartner i Dalarna Holding AB (publ) and changed its name to ByggPartner Gruppen AB (publ) in June 2022. ByggPartner Gruppen AB (publ) was founded in 1992 and is headquartered in Borlänge, Sweden.
 
-**Score:** 75.75
+**Score:** 78.75
 **Data quality:** partial
 
 ### Long-Term Conviction
@@ -129,7 +129,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 **What the company does:** Guldbrev Holding AB (publ) purchases and recycles gold and jewelry from private individuals primarily in Sweden, Norway, and Finland. It offers a digitalized process for consumers to sell their gold by mail. The company was founded in 2009 and is based in Stockholm, Sweden.
 
-**Score:** 75.75
+**Score:** 78.75
 **Data quality:** partial
 
 ### Long-Term Conviction
@@ -188,7 +188,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Growth | 4/5 | Healthy revenue growth of 13.0%. |
 | Balance sheet | 4/5 | Balance sheet looks conservative on available metrics. |
 | Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
+| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
@@ -207,64 +207,19 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - Adequate liquidity
 
 ### Risks
-- None provided.
+- Low live turnover
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (CITYVA.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #5 CombinedX (CX)
-
-`SE` | Nasdaq First North Growth Market Sweden | `first_north`
-
-**What the company does:** CombinedX AB (publ) operates as an IT consulting company in Sweden and internationally. It offers digital business development and transformation, service design and customer experience, business systems and business processes, data analysis and decision support, automation and robotization, application development and life cycle management, digital workplace and identity management, managed infrastructure services and security, Internet of Things and AI, and customer relationship management services. The company was incorporated in 2013 and is headquartered in Karlstad, Sweden.
-
-**Score:** 72.75
-**Data quality:** partial
-
-### Long-Term Conviction
-**Bucket:** Fundamental watchlist candidate
-**Thesis:** CombinedX has enough fundamental evidence for manual research, but at least one proof gap should be checked before it becomes a high-priority idea.
-
-| Component | Score | View |
-| --- | --- | --- |
-| Business quality | 5/5 | Strong - profitable business with a clear profile. |
-| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 1/5 | Revenue declined 5.1%. |
-| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 3/5 | No growth signal |
-| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
-
-### Reasons
-- Low P/E (3.42355)
-- Low P/B
-- Net cash balance sheet
-- Small market cap
-- First North listing
-- Gate tier: High-conviction candidate
-- Fundamental watchlist candidate
-- First North discovery opportunity
-- Positive operating margin
-- Conservative balance sheet
-- Attractive valuation support
-- Business description available
-- Adequate liquidity
-
-### Risks
-- No growth signal
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (CX.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #6 Zinzino B (ZZ B)
+## #5 Zinzino B (ZZ B)
 
 `SE` | Nasdaq First North Growth Market Sweden | `first_north`
 
 **What the company does:** Zinzino AB (publ), a direct sales company, provides dietary supplements and skincare products in Sweden and internationally. The company operates through two segments, Zinzino and Faun. It offers skincare products including cleansers, face creams, serums, and masks. The company provides coffee, coffee machines, accessories, and cups; immune, omega, and restored supplements; weight management products; gut health supplements; and home health test products. It also sells its products online. The company was founded in 2005 and is based in Västra Frölunda, Sweden.
 
-**Score:** 70.5
+**Score:** 70.75
 **Data quality:** partial
 
 ### Long-Term Conviction
@@ -273,17 +228,18 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 | Component | Score | View |
 | --- | --- | --- |
-| Business quality | 4/5 | Good - profitable business with a clear profile. |
+| Business quality | 5/5 | Strong - profitable business with a clear profile. |
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 4/5 | Healthy revenue growth of 17.9%. |
+| Growth | 4/5 | Healthy revenue growth of 19.9%. |
 | Balance sheet | 5/5 | Net cash and conservative debt/equity. |
 | Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
+| Risk | 3/5 | High P/B |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
-- Low P/E (11.7893)
+- Low P/E (10.2656)
 - Net cash balance sheet
+- Small market cap
 - First North listing
 - Gate tier: High-conviction candidate
 - Quality small-cap candidate
@@ -296,19 +252,19 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - Adequate liquidity
 
 ### Risks
-- None provided.
+- High P/B
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (ZZ-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #7 Lea Bank (LEA)
+## #6 Lea Bank (LEA)
 
 `SE` | Nasdaq First North Growth Market Sweden | `first_north`
 
 **What the company does:** Lea Bank AB (publ) provides various banking products and services in Norway, Sweden, Finland, and Spain. It provides savings and deposit accounts; loan products, including personal, collect, kitchen, and car without collateral loans; insurance products; and credit cards. Lea Bank AB (publ) was founded in 2016 and is headquartered in Gothenburg, Sweden.
 
-**Score:** 64.75
+**Score:** 67.75
 **Data quality:** partial
 
 ### Long-Term Conviction
@@ -346,41 +302,38 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (LEA.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #8 Surgical Science Sweden (SUS)
+## #7 Besqab (BESQAB)
 
-`SE` | Nasdaq First North Growth Market Sweden | `first_north`
+`SE` | Nasdaq Stockholm | `main_market`
 
-**What the company does:** Surgical Science Sweden AB (publ) develops and markets virtual reality simulators and customized training solutions for evidence-based medical training in Europe, North and South America, Asia, and internationally. The company offers Angio Mentor simulator for endovascular training; BRONCH Express, a portable version of BRONCH mentor simulator; ARTHRO Mentor for arthroscopic surgery skills acquisition; BRONCH Mentor, a simulator for optimizing bronchoscopy training; GI Mentor, a simulator for GI Endoscopy; HYST Mentor for True-To-Life diagnostic and therapeutic hysteroscopy training; URO Mentor, a virtual reality simulator for endourology training; EndoSim, a realistic scope simulator; FlexVR, a flexible and portable training platform which is designed to teach basic and advanced skills for robotic surgery; and LAP Mentor provides a wide array of laparoscopic training cases. It also provides LapSim training system comprising LapSim Haptic simulator that provides laparoscopic training; LapSim essence, a portable and ready-to-use VR simulator; and LapSim 360, which provides a high-immersion virtual reality training experience; MentorLearn, an end-to-end educational platform that makes simulation course management; and LapSim ST, a training system that prepares students for the operating room. In addition, the company offers PELVIC Mentor simulator provides anatomy and pelvic exam training; Perc Mentor suite for image-guided interventions; RobotiX Mentor for practice the motor and cognitive skills for surgeons; Simball Box, which combines with digitally collected metrics into a training tool; Spine Mentor, a training simulator for minimal invasive spine surgery; TEE Express, designed to teach Trans-Esophageal Echocardiography procedure using a TEE probe; TraumaVR, an ultimate mix of manikin and VR simulation; and Ultrasound Mentor for ultrasound training with multiple medical specialties. Surgical Science AB was founded in 1997 and is based in Gothenburg, Sweden.
+**What the company does:** Besqab AB (publ) develops residential housing properties in Sweden. It operates through two segments: Project Development and Investment Properties. The Project Development segment offers housing, rental apartments and ownership rights, development of nursing homes, rental properties, and other community services. The Investment Properties segment consists of completed rental apartments, nursing homes, and other community service properties. It executes projects through general contracting and shared contracting models with site management. The company was formerly known as Aros Bostadsutveckling AB (publ) and changed its name to Besqab AB (publ) in April 2024. Besqab AB (publ) was founded in 1989 and is headquartered in Stockholm, Sweden.
 
-**Score:** 64.75
+**Score:** 63.25
 **Data quality:** partial
 
 ### Long-Term Conviction
 **Bucket:** Quality small-cap candidate
-**Thesis:** Surgical Science Sweden has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
+**Thesis:** Besqab has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
 
 | Component | Score | View |
 | --- | --- | --- |
-| Business quality | 5/5 | Strong - profitable business with a clear profile. |
+| Business quality | 4/5 | Good - profitable business with a clear profile. |
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 5/5 | Strong revenue growth of 21.7%. |
-| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
+| Growth | 3/5 | Modest revenue growth of 3.5%. |
+| Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
 | Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
 | Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
+- Low P/E (9.53307)
 - Low P/B
-- Net cash balance sheet
 - Small market cap
-- First North listing
 - Gate tier: High-conviction candidate
 - Quality small-cap candidate
-- First North discovery opportunity
 - Positive operating margin
 - Revenue growth
-- Conservative balance sheet
-- Valuation data available
+- Attractive valuation support
 - Business description available
 - Adequate liquidity
 
@@ -389,90 +342,130 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (SUS.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (BESQAB.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #9 Saga Furs Oyj C (SAGCV)
+## #8 Bonava B (BONAV B)
 
-`FI` | Nasdaq Helsinki | `main_market`
+`SE` | Nasdaq Stockholm | `main_market`
 
-**What the company does:** Saga Furs Oyj operates an auction house furs in Finland. The company provides finnraccoon, fox, and mink furs on a global scale. It serves fur breeders and suppliers, clothing designers, manufacturers, and fashion houses. The company was formerly known as Turkistuottajat Oyj and changed its name to Saga Furs Oyj in October 2011. Saga Furs Oyj was incorporated in 1938 and is headquartered in Vantaa, Finland.
+**What the company does:** Bonava AB (publ), together with its subsidiaries, operates as a residential developer in Germany, Sweden, Finland, Estonia, Latvia, and Lithuania. The company constructs, develops, and sells multi-family and single-family homes, as well as semi-detached houses. It serves consumers and institutional investors. The company was founded in 1930 and is headquartered in Stockholm, Sweden.
 
-**Score:** 61.25
+**Score:** 63.25
 **Data quality:** partial
 
 ### Long-Term Conviction
-**Bucket:** Fundamental watchlist candidate
-**Thesis:** Saga Furs Oyj C has enough fundamental evidence for manual research, but at least one proof gap should be checked before it becomes a high-priority idea.
+**Bucket:** Quality small-cap candidate
+**Thesis:** Bonava B has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
 
 | Component | Score | View |
 | --- | --- | --- |
 | Business quality | 4/5 | Good - profitable business with a clear profile. |
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 5/5 | Strong revenue growth of 55.7%. |
-| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
+| Growth | 5/5 | Strong revenue growth of 25.8%. |
+| Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
 | Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
+| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
-- Low P/E (7.11111)
+- Low P/E (4.94436)
 - Low P/B
-- Net cash balance sheet
 - Small market cap
 - Gate tier: High-conviction candidate
-- Fundamental watchlist candidate
+- Quality small-cap candidate
 - Positive operating margin
 - Revenue growth
-- Conservative balance sheet
 - Attractive valuation support
 - Business description available
+- Adequate liquidity
 
 ### Risks
-- Thin liquidity
+- None provided.
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (SAGCV.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (BONAV-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #10 Tecnotree Oyj (TEM1V)
+## #9 Enity Holding (ENITY)
 
-`FI` | Nasdaq Helsinki | `main_market`
+`SE` | Nasdaq Stockholm | `main_market`
 
-**What the company does:** Tecnotree Oyj provides telecommunication IT solutions for charging, billing, customer care, and messaging and content services in Europe, the Americas, the Middle East, Africa, and the Asia Pacific. The company offers digital products, including digital customer lifecycle manager, digital enterprise manager, digital task management, digital mylife dashboard, digital voice of the customer, digital loyalty manager, digital order management, digital resource management, stock distribution management, digital catalogue management, digital online charging system, digital wholesale billing system, digital accelerator platform, digital business and operations dashboard, artificial intelligence and machine learning engine, digital partner management system, and digital subscription management system. It also provides business solutions, such as DiWa, a financial services platform which allows the launch of payment features like P2P transfer, automatic top-ups, and bill payments. In addition, the company offers services, such as configuration, installation, and testing services, as well as maintenance and management services. Tecnotree Oyj was founded in 1978 and is headquartered in Espoo, Finland.
+**What the company does:** Enity Holding AB (publ) operates as a mortgage bank to individuals and communities in Sweden, Norway, and Finland. The company cloud-based technology platform. It also offers mortgage products that include first and second charge mortgages and equity release loans, as well as savings accounts and deposit products. The company was formerly known as Bluestep Bank AB (publ) and changed its name to Enity Holding AB (publ) in December 2024. Enity Holding AB (publ) was incorporated in 2004 and is headquartered in Stockholm, Sweden.
 
-**Score:** 61.25
+**Score:** 63.25
 **Data quality:** partial
 
 ### Long-Term Conviction
-**Bucket:** Fundamental watchlist candidate
-**Thesis:** Tecnotree Oyj has enough fundamental evidence for manual research, but at least one proof gap should be checked before it becomes a high-priority idea.
+**Bucket:** Quality small-cap candidate
+**Thesis:** Enity Holding has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
 
 | Component | Score | View |
 | --- | --- | --- |
 | Business quality | 5/5 | Strong - profitable business with a clear profile. |
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 4/5 | Healthy revenue growth of 15.0%. |
-| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
+| Growth | 5/5 | Strong revenue growth of 23.9%. |
+| Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
 | Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
+| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
-- Low P/E (10.5254)
+- Low P/E (7.69535)
 - Low P/B
-- Net cash balance sheet
 - Small market cap
 - Gate tier: High-conviction candidate
-- Fundamental watchlist candidate
+- Quality small-cap candidate
 - Positive operating margin
 - Revenue growth
-- Conservative balance sheet
 - Attractive valuation support
 - Business description available
+- Adequate liquidity
 
 ### Risks
-- Thin liquidity
+- None provided.
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (TEM1V.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (ENITY.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #10 HKFoods Oyj A (HKFOODS)
+
+`FI` | Nasdaq Helsinki | `main_market`
+
+**What the company does:** HKFoods Oyj operates as a food company in Finland and Poland. The company produces, sells, and markets pork, beef, poultry, meat products, and ready and components meals; and processed meats and convenience food under the HK, Kariniemen, Via, Boltsi, Tamminen, and Kivikylän to retail, food service, industry, and export sectors. It also exports its products internationally. The company was formerly known as HKScan Oyj and changed its name to HKFoods Oyj in May 2024. HKFoods Oyj was founded in 1913 and is headquartered in Turku, Finland. HKFoods Oyj operates as a subsidiary of LSO Osuuskunta.
+
+**Score:** 63.25
+**Data quality:** partial
+
+### Long-Term Conviction
+**Bucket:** Quality small-cap candidate
+**Thesis:** HKFoods Oyj A has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
+
+| Component | Score | View |
+| --- | --- | --- |
+| Business quality | 4/5 | Good - profitable business with a clear profile. |
+| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
+| Growth | 3/5 | Modest revenue growth of 3.2%. |
+| Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
+| Momentum | 2/5 | No medium-term price context is available. |
+| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
+| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
+
+### Reasons
+- Low P/E (8.5)
+- Low P/B
+- Small market cap
+- Gate tier: High-conviction candidate
+- Quality small-cap candidate
+- Positive operating margin
+- Revenue growth
+- Attractive valuation support
+- Business description available
+- Adequate liquidity
+
+### Risks
+- None provided.
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (HKFOODS.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
