@@ -67,11 +67,14 @@
       "name": "Cityvarasto Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": 0.79,
+          "currency": "EUR",
+          "excess_return_pct": -3.22,
+          "price": 14.05,
+          "return_pct": -2.43,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -194,11 +197,14 @@
       "name": "Saga Furs Oyj C",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": 0.79,
+          "currency": "EUR",
+          "excess_return_pct": -0.44,
+          "price": 14.2,
+          "return_pct": 0.35,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -321,11 +327,14 @@
       "name": "Taaleri Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": 0.79,
+          "currency": "EUR",
+          "excess_return_pct": -2.6,
+          "price": 7.06,
+          "return_pct": -1.81,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -447,11 +456,14 @@
       "name": "Tecnotree Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": 0.79,
+          "currency": "EUR",
+          "excess_return_pct": -1.47,
+          "price": 5.86,
+          "return_pct": -0.68,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -574,11 +586,14 @@
       "name": "ByggPartner Gruppen",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": -0.12,
+          "currency": "SEK",
+          "excess_return_pct": 1.48,
+          "price": 37.2,
+          "return_pct": 1.36,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -701,11 +716,14 @@
       "name": "CombinedX",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": -0.12,
+          "currency": "SEK",
+          "excess_return_pct": -1.48,
+          "price": 24.6,
+          "return_pct": -1.6,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -830,11 +848,14 @@
       "name": "Guldbrev Holding",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": -0.12,
+          "currency": "SEK",
+          "excess_return_pct": 4.97,
+          "price": 14.05,
+          "return_pct": 4.85,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -956,11 +977,14 @@
       "name": "Lea Bank",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": -0.12,
+          "currency": "SEK",
+          "excess_return_pct": -2.81,
+          "price": 12.58,
+          "return_pct": -2.93,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -1084,11 +1108,14 @@
       "name": "Surgical Science Sweden",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": -0.12,
+          "currency": "SEK",
+          "excess_return_pct": 5.18,
+          "price": 66.45,
+          "return_pct": 5.06,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
@@ -1212,11 +1239,14 @@
       "name": "Zinzino B",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-01",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": -0.12,
+          "currency": "SEK",
+          "excess_return_pct": 1.09,
+          "price": 114.2,
+          "return_pct": 0.97,
+          "status": "priced"
         },
         "20d": {
           "as_of_date": null,
