@@ -5,13 +5,13 @@
 _Short-term setup candidates based on momentum, liquidity, and catalysts._
 
 ## Metadata
-- generated_at: 2026-12-01T15:50:50.133080+00:00
+- generated_at: 2026-12-02T21:22:37.055118+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
 - limit: 10
 - enrichment_limit: 30
-- enrichment: {'eligible_universe_size': 384, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 28, 'cutoff_tie_count': 6, 'cutoff_tie_excluded': 4, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 3, 'cache_max_age_days': 45, 'eligible_companies': 384, 'cached_companies': 382, 'fresh_companies': 370, 'stale_companies': 12, 'missing_companies': 2, 'oldest_retrieved_at': '2026-10-15T05:01:45.897632Z', 'newest_retrieved_at': '2026-12-01T15:50:49.661300Z', 'country_coverage': {'SE': {'eligible': 349, 'cached': 347, 'fresh': 345, 'stale': 2, 'missing': 2}, 'FI': {'eligible': 35, 'cached': 35, 'fresh': 25, 'stale': 10, 'missing': 0}}}
+- enrichment: {'eligible_universe_size': 392, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 14, 'attempts': 14, 'successful_enrichments': 12, 'cutoff_tie_count': 6, 'cutoff_tie_excluded': 5, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 3, 'cache_max_age_days': 45, 'eligible_companies': 392, 'cached_companies': 390, 'fresh_companies': 390, 'stale_companies': 0, 'missing_companies': 2, 'oldest_retrieved_at': '2026-10-19T05:06:48.340880Z', 'newest_retrieved_at': '2026-12-02T21:22:36.586000Z', 'country_coverage': {'SE': {'eligible': 357, 'cached': 355, 'fresh': 355, 'stale': 0, 'missing': 2}, 'FI': {'eligible': 35, 'cached': 35, 'fresh': 35, 'stale': 0, 'missing': 0}}}
 - fundamentals_cache: {'enabled': True, 'max_age_days': 45}
 - include_first_north: True
 - min_market_cap: None
@@ -19,12 +19,12 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 - sector: None
 - strategy: trading
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-2f89a4132df3bf6da8221358', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-01T15:50:50.133080Z'}
+- evaluation: {'run_id': 'evaluation-d7158924e1bd1f12e044dbea', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-02T21:22:37.055118Z'}
 
 ## Source Checks
 - nasdaq nordic live data: ok - universe coverage: total=938, SE=740, FI=198; STO/main_market=411, HEL/main_market=150, STO/first_north=329, HEL/first_north=48; source=https://api.nasdaq.com/api/nordic/screener/shares
-- fundamentals enrichment: ok - eligible=384; budget=30; selected=30; attempts=30; successful=28; cache coverage=382/384 (fresh=370, stale=12, missing=2); cache hits=927; cache misses=3; cutoff ties=6 (4 excluded)
-- finimpulse fundamentals: warning - 28/32 Finimpulse lookups parsed; valuation support 28/28; direct valuation 28/28; proxy inputs 28/28; missing valuation support 0/28
+- fundamentals enrichment: ok - eligible=392; budget=30; selected=14; attempts=14; successful=12; cache coverage=390/392 (fresh=390, stale=0, missing=2); cache hits=927; cache misses=3; cutoff ties=6 (5 excluded)
+- finimpulse fundamentals: warning - 12/16 Finimpulse lookups parsed; valuation support 12/12; direct valuation 12/12; proxy inputs 12/12; missing valuation support 0/12
 - eodhd fundamentals: warning - EODHD_API_KEY is not configured
 - valuation fallback: warning - 0/2 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
 - free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/4 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
@@ -32,7 +32,49 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 
 ## Watchlist
 
-## #1 ByggPartner Gruppen (BYGGP)
+## #1 Prisjakt (PJ)
+
+`SE` | Nasdaq First North Growth Market Sweden | `first_north`
+
+**What the company does:** Prisjakt AB (publ), through its subsidiaries, provides online price-comparison and product-discovery services for consumer goods. The company operates the Prisjakt platform in the Nordic markets and the PriceSpy platform in international markets, where consumers compare products, prices, retailers, and offers across categories including home and household; beauty and health; clothing, shoes and accessories; computers and accessories; gaming and entertainment; audio and video; renovation and construction; mobile and GPS; children and family; sports and outdoor living; garden; vehicles and accessories; photo and video; household appliances and white goods; and a dedicated Gamer Zone. The company offers structured product information, price listings, price-history tracking, stock status and shipping cost information, price-drop and stock-availability notifications, user-written product and retailer reviews, buying guides, articles, and expert buying advice and top-list rankings. It operates themed features including Dagens Deals, Kampanjer, a used/second-hand products section called Begagnat, and the Årets produkt and Årets butik programs. The company also offers a mobile app with a barcode scanner for in-store price comparison and a shoptimera feature that compiles shopping lists and identifies the lowest total price or the fewest number of stores needed. Additionally, it provides filtering and sorting tools, personalized price alerts, product tracking, and account-based list syncing. For retailers, advertisers, and partners, the company offers click-out services on a cost-per-click basis, banner advertising placements on the website and app, feeds and featured brands, and subscription-based intelligence services providing product, price, and marketing intelligence data to merchants. It also operates Prisjakt Lite, a streamlined version of the platform used to launch and run additional markets. Prisjakt AB (publ) was founded in 2002 and is based in Ängelholm, Sweden.
+
+**Score:** 12.5
+**Data quality:** partial
+
+### Reasons
+- Strong intraday momentum (+14.22%)
+- High live turnover
+- Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
+
+### Risks
+- None provided.
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (PJ.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #2 Mendus (IMMU)
+
+`SE` | Nasdaq Stockholm | `main_market`
+
+**What the company does:** Mendus AB (publ), a biopharmaceutical company, develops immunotherapies for the treatment of myeloid blood cancers. The company's lead product is vididencel (DCP-001), which is in Phase II ADVANCE-II clinical trial for the treatment of acute myeloid leukemia (AML); Phase 2b CADENCE clinical trial to treat AML; phase 1 clinical trial for the treatment of Vital-CML; and phase 2a clinical trial for the treatment of VITAL-TFR2. It has strategic alliance with NorthX Biologic to support large-scale manufacturing and commercial launch of vididencel. The company was formerly known as Immunicum AB (publ) and changed its name to Mendus AB (publ) in June 2022. Mendus AB (publ) was incorporated in 2002 and is headquartered in Stockholm, Sweden.
+
+**Score:** 10.5
+**Data quality:** partial
+
+### Reasons
+- Strong intraday momentum (+20.95%)
+- Moderate live turnover
+- Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
+
+### Risks
+- Thin liquidity
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (IMMU.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #3 ByggPartner Gruppen (BYGGP)
 
 `SE` | Nasdaq First North Growth Market Sweden | `first_north`
 
@@ -52,27 +94,49 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (BYGGP.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #2 Guldbrev Holding (GULD)
+## #4 BioInvent International (BINV)
 
-`SE` | Nasdaq First North Growth Market Sweden | `first_north`
+`SE` | Nasdaq Stockholm | `main_market`
 
-**What the company does:** Guldbrev Holding AB (publ) purchases and recycles gold and jewelry from private individuals primarily in Sweden, Norway, and Finland. It offers a digitalized process for consumers to sell their gold by mail. The company was founded in 2009 and is based in Stockholm, Sweden.
+**What the company does:** BioInvent International AB (publ), a clinical-stage company, discovers and develops immuno-modulatory antibodies for cancer therapy in Sweden, Europe, the United States, and internationally. The company's drug candidates include BI-1808, an anti- tumor necrosis factor receptor-2 (TNFR2) antibody in Phase 2a trial for the treatment of solid tumors and T-cell lymphoma; BI-1206, an anti-FcyRIIB antibody in Phase 2a trial for the treatment of non-Hodgkin's lymphoma, and solid tumors; BI-1910, an anti-TNFR2 antibody in Phase 1/2a clinical trial to treat solid tumors; BI-1607, an anti-FcyRIIB antibody in Phase 1b/2a clinical trial to treat solid tumors; and BT-001, an anti- cytotoxic T lymphocyte-associated protein-4 (CTLA-4) antibody in Phase 1/2a clinical trial for the treatment of solid tumors. It has a collaboration with Transgene oncolytic virus platform with BioInvent proprietary antibodies; MSD to evaluate BI-1808, BI-1910, BI-1206, BI-1607, and BT-001 in combination with Keytruda; CASI Pharmaceuticals to develop BI-1206 in both hematological and solid cancers; AstraZeneca to evaluate BI-1206 in combination with rituximab and Calquence; and XOMA. BioInvent International AB (publ) was incorporated in 1996 and is based in Lund, Sweden.
 
-**Score:** 8.75
+**Score:** 8.25
 **Data quality:** partial
 
 ### Reasons
+- Strong intraday momentum (+16.79%)
 - High live turnover
 - Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
 
 ### Risks
-- None provided.
+- Negative operating margin
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (GULD.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (BINV.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #3 Surgical Science Sweden (SUS)
+## #5 Duroc B (DURC B)
+
+`SE` | Nasdaq Stockholm | `main_market`
+
+**What the company does:** Duroc AB (publ), through its subsidiaries, acquires and develops industrial and trading companies in Sweden, rest of the Nordic countries, rest of Europe, the United States, and internationally. The company offers polypropylene-based staple fibers for the construction, furniture, filtration, and automotive industries; polypropylene-based colored filament yarn and staple fibers; fiber-based textiles for professional crop cultivation; PVC and PU-coated textiles for use in the fashion industry, protective clothing, hospital beds, car interiors, dental chairs, furniture, and wall coverings; and advanced tube bending machines for the automotive, aerospace, and furniture industries, as well as the heating, ventilation, and air conditioning industry. It also supplies machine tools, tools, machine service, and support to mechanical engineering companies; work holding tools, such as lathe chucks, threading tools, and collets; and diesel engines for industrial and marine applications, as well as associated spare parts, service, and repairs. In addition, the company engages in the provision of maintenance services for railway wheels of locomotives, as well as passenger and freight cars; street-sweeping machines and road maintenance; renovation and new manufacturing of industrial components based on laser surface treatment technology for the power, mining/steel, pulp/paper, offshore, aviation, and manufacturing industries; and customization of complete automation solutions. Duroc AB (publ) is headquartered in Stockholm, Sweden.
+
+**Score:** 8
+**Data quality:** partial
+
+### Reasons
+- Strong intraday momentum (+12.26%)
+- High live turnover
+- Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
+
+### Risks
+- Thin liquidity
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (DURC-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #6 Surgical Science Sweden (SUS)
 
 `SE` | Nasdaq First North Growth Market Sweden | `first_north`
 
@@ -92,11 +156,11 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (SUS.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #4 Bonava B (BONAV B)
+## #7 Arla Plast (ARPL)
 
 `SE` | Nasdaq Stockholm | `main_market`
 
-**What the company does:** Bonava AB (publ), together with its subsidiaries, operates as a residential developer in Germany, Sweden, Finland, Estonia, Latvia, and Lithuania. The company constructs, develops, and sells multi-family and single-family homes, as well as semi-detached houses. It serves consumers and institutional investors. The company was founded in 1930 and is headquartered in Stockholm, Sweden.
+**What the company does:** Arla Plast AB, through its subsidiaries, manufactures, sells, and distributes extruded plastic sheets in Sweden, Germany, the Czech Republic, Spain, Finland, rest of Europe, and internationally. The company offers TPC (transparent polycarbonate) used to manufacture machine guards, noise protection, and optical products; OPC (opaque polycarbonate) for protection and details for industry, suitcases, and packaging solutions; and MWPC (multiwall polycarbonate) to manufacture pool roofs, greenhouses, and various roofs for sports arenas and train stations. The company provides PETG (polyethylene terephthalate glycol-modified) used to make shop fittings, wall coverings, and food-related products; ABS (acrylonitrile butadiene styrene) to manufacture interior and exterior vehicle parts and packaging; and PMMA (polymethyl methacrylate) for outdoor applications and shop fittings. The company's products are used in personal protection, machine protection, ice hockey rinks, vehicle parts, sound barriers and greenhouses. Arla Plast AB was incorporated in 1969 and is headquartered in Borensberg, Sweden.
 
 **Score:** 7
 **Data quality:** partial
@@ -110,67 +174,7 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (BONAV-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #5 Enity Holding (ENITY)
-
-`SE` | Nasdaq Stockholm | `main_market`
-
-**What the company does:** Enity Holding AB (publ) operates as a mortgage bank to individuals and communities in Sweden, Norway, and Finland. The company cloud-based technology platform. It also offers mortgage products that include first and second charge mortgages and equity release loans, as well as savings accounts and deposit products. The company was formerly known as Bluestep Bank AB (publ) and changed its name to Enity Holding AB (publ) in December 2024. Enity Holding AB (publ) was incorporated in 2004 and is headquartered in Stockholm, Sweden.
-
-**Score:** 7
-**Data quality:** partial
-
-### Reasons
-- High live turnover
-- Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
-
-### Risks
-- None provided.
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (ENITY.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #6 Fortinova Fastigheter ser. B (FNOVA B)
-
-`SE` | Nasdaq Stockholm | `main_market`
-
-**What the company does:** Fortinova Fastigheter AB (Publ) engages in acquisition, development, and management of residential properties in Sweden. The company was incorporated in 2010 and is headquartered in Varberg, Sweden.
-
-**Score:** 7
-**Data quality:** partial
-
-### Reasons
-- High live turnover
-- Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
-
-### Risks
-- None provided.
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (FNOVA-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #7 HEBA B (HEBA B)
-
-`SE` | Nasdaq Stockholm | `main_market`
-
-**What the company does:** Heba Fastighets AB (publ), together with its subsidiaries, engages in the real estate business in Sweden. It also develops, owns, manages, and leases youth housing, rental housing, nursing homes, and community properties in the Stockholm region and Mälardalen Valley. The company was incorporated in 1952 and is headquartered in Stockholm, Sweden.
-
-**Score:** 7
-**Data quality:** partial
-
-### Reasons
-- High live turnover
-- Trading strategy boost: liquidity and momentum signals make this more relevant for a short-term watchlist.
-
-### Risks
-- None provided.
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (HEBA-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (ARPL.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
 ## #8 Outokumpu Oyj (OUT1V)
 
@@ -192,11 +196,11 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (OUT1V.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #9 Tieto Oyj (TIETO)
+## #9 Nordea Bank Abp (NDA FI)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
-**What the company does:** Tieto Oyj operates as a software and digital engineering company in Norway, Sweden, Finland, and internationally. It operates through four segments: Tieto Tech Consulting, Tieto Banktech, Tieto Caretech, and Tieto Indtech Services. The Tieto Tech Consulting segment provides business advisory and design, data engineering, and other software research and development services. The Tieto Banktech segment offers Banking-as-a-Service platform and software products for payments, cards, wealth management, financial crime prevention, and credit domains. The Tieto Caretech segment provides modular, open, and interoperable software for customers in the health and social care sectors. The Tieto Indtech segment offers software and services to various industries, such as case management, pulp, paper, and fiber; and supports processes, including billing and invoicing and industry messaging, as well as purchase-to-pay process automation. It serves automotive, banking and financial services, education, energy and utilities, healthcare and welfare, manufacturing, public sector, pulp, paper, fibre, packaging and tissue, and telecom sectors. The company was formerly known as TietoEVRY Oyj and changed its name to Tieto Oyj in March 2026. Tieto Oyj was incorporated in 1968 and is headquartered in Espoo, Finland.
+**What the company does:** Nordea Bank Abp offers banking products and services for individuals, families, and businesses in Sweden, Finland, Norway, Denmark, and internationally. It operates through Personal Banking, Business Banking, Large Corporates & Institutions, and Asset & Wealth Management segments. The company provides various financial services to customers through mobile banking, over the phone, online meetings, and branch offices. It also offers payments, cash management, cards, working capital management, and cards and finance solutions. In addition, the company provides financing, payment, investment banking, capital market products, and securities services; and investment, savings, and risk management solutions. Further, it offers savings products and asset management, including investment funds, discretionary management, portfolio advice, and equity trading and pension accounts; and asset-based financing through leasing, hire purchase, factoring, and sales to finance partners, such as dealers, vendors and retailers, as well as life insurance and pension products and services. The company was founded in 1820 and is headquartered in Helsinki, Finland.
 
 **Score:** 1
 **Data quality:** partial
@@ -210,15 +214,15 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (TIETO.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (NDA-FI.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #10 Lumo Kodit Oyj (LUMO)
+## #10 Neste Oyj (NESTE)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
-**What the company does:** Lumo Kodit Oyj operates as a private housing investment company in Finland. The company rents apartments and offers housing services under the Lumo brand name. It also offers broadband internet connection services, as well as car sharing services. The company was formerly known as Kojamo Oyj and changed its name to Lumo Kodit Oyj in March 2026. Lumo Kodit Oyj was founded in 1969 and is headquartered in Helsinki, Finland.
+**What the company does:** Neste Oyj, together with its subsidiaries, provides renewable diesel and sustainable aviation fuel in Finland, other Nordic countries, Baltic Rim, other European countries, the United States, and internationally. The company operates through Renewable Products, Oil Products, Marketing & Services segments. It produces, markets, and sells renewable diesel, sustainable aviation fuel, and related solutions. The company also provides various oil products, including diesel, gasoline, aviation and marine fuels, light and heavy fuel oils, gasoline components, and special fuels, such as small-engine gasoline, solvents, and liquid gases for retailers and distributors, oil majors and trading companies, and companies marketing lubricants and solvents. In addition, the company markets and sells lower emission fuels, oil products, and associated digital solutions to consumers, transport service providers, aviation, shipping, industrial and agricultural, and municipalities and heating fuel customers and fuel distributors; and markets transport fuels and electric vehicle charging services. The company was formerly known as Neste Oil Oyj and changed its name to Neste Oyj in June 2015. Neste Oyj was founded in 1948 and is headquartered in Espoo, Finland.
 
-**Score:** 0.25
+**Score:** 1
 **Data quality:** partial
 
 ### Reasons
@@ -230,4 +234,4 @@ _Short-term setup candidates based on momentum, liquidity, and catalysts._
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (LUMO.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (NESTE.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)

@@ -5,7 +5,7 @@
 _Long-term AI candidates ranked by valuation discipline, quality, growth, AI relevance, and risk._
 
 ## Metadata
-- generated_at: 2026-12-01 17:49 EET
+- generated_at: 2026-12-02 23:22 EET
 - report_type: global-ai
 - limit: 5
 - universe_size: 12
@@ -26,7 +26,7 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 
 **AI thesis:** Owns frontier model research, search distribution, cloud AI infrastructure, and TPU compute capacity.
 **Score:** 67
-**Valuation:** P/E 14.5781; P/B 5.20393
+**Valuation:** P/E 15.6593; P/B 5.58989
 **Quality:** Operating margin 33.3%; debt/equity 0.2219
 **Growth:** Revenue growth 24.7%
 **Data quality:** partial
@@ -49,7 +49,7 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 
 **AI thesis:** Large-scale AI infrastructure, recommendation systems, open model strategy, and advertising optimization.
 **Score:** 66
-**Valuation:** P/E 20.1235; P/B 5.53473
+**Valuation:** P/E 21.3781; P/B 6.0804
 **Quality:** Operating margin 37.8%; debt/equity 0.4216
 **Growth:** Revenue growth 26.1%
 **Data quality:** partial
@@ -72,7 +72,7 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 
 **AI thesis:** Azure, Copilot, enterprise distribution, and model partnerships create broad AI monetization paths.
 **Score:** 64
-**Valuation:** P/E 25.0472; P/B 7.57533
+**Valuation:** P/E 24.691; P/B 7.4676
 **Quality:** Operating margin 47.1%; debt/equity 0.2847
 **Growth:** Revenue growth 18.8%
 **Data quality:** partial
@@ -118,7 +118,7 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 
 **AI thesis:** Leading advanced-node foundry behind many high-end AI chips and accelerators.
 **Score:** 59
-**Valuation:** P/E 22.1867; P/B 65.7572
+**Valuation:** P/E 23.1921; P/B 71.1874
 **Quality:** Operating margin 58.0%; debt/equity 0.1519
 **Growth:** Revenue growth 50.9%
 **Data quality:** partial

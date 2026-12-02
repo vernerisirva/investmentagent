@@ -5,13 +5,13 @@
 _Longer-horizon candidates based on business quality, valuation, growth, balance sheet, and risk._
 
 ## Metadata
-- generated_at: 2026-12-01T15:51:53.260423+00:00
+- generated_at: 2026-12-02T21:23:21.188276+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
 - limit: 10
 - enrichment_limit: 30
-- enrichment: {'eligible_universe_size': 930, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 27, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 3, 'cache_max_age_days': 45, 'eligible_companies': 930, 'cached_companies': 927, 'fresh_companies': 878, 'stale_companies': 49, 'missing_companies': 3, 'oldest_retrieved_at': '2026-10-14T05:06:46.043811Z', 'newest_retrieved_at': '2026-12-01T15:51:52.663281Z', 'country_coverage': {'SE': {'eligible': 732, 'cached': 730, 'fresh': 725, 'stale': 5, 'missing': 2}, 'FI': {'eligible': 198, 'cached': 197, 'fresh': 153, 'stale': 44, 'missing': 1}}}
+- enrichment: {'eligible_universe_size': 930, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 27, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 3, 'cache_max_age_days': 45, 'eligible_companies': 930, 'cached_companies': 927, 'fresh_companies': 917, 'stale_companies': 10, 'missing_companies': 3, 'oldest_retrieved_at': '2026-10-16T05:06:48.201580Z', 'newest_retrieved_at': '2026-12-02T21:23:20.658466Z', 'country_coverage': {'SE': {'eligible': 732, 'cached': 730, 'fresh': 728, 'stale': 2, 'missing': 2}, 'FI': {'eligible': 198, 'cached': 197, 'fresh': 189, 'stale': 8, 'missing': 1}}}
 - fundamentals_cache: {'enabled': True, 'max_age_days': 45}
 - include_first_north: True
 - min_market_cap: None
@@ -19,11 +19,11 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - sector: None
 - strategy: long-term
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-ed7f481dfe7d9fb5b013b307', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-01T15:51:53.260423Z'}
+- evaluation: {'run_id': 'evaluation-8562967a400352d1183d2e45', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-02T21:23:21.188276Z'}
 
 ## Source Checks
 - nasdaq nordic live data: ok - universe coverage: total=938, SE=740, FI=198; STO/main_market=411, HEL/main_market=150, STO/first_north=329, HEL/first_north=48; source=https://api.nasdaq.com/api/nordic/screener/shares
-- fundamentals enrichment: ok - eligible=930; budget=30; selected=30; attempts=30; successful=27; cache coverage=927/930 (fresh=878, stale=49, missing=3); cache hits=927; cache misses=3; cutoff ties=1 (0 excluded)
+- fundamentals enrichment: ok - eligible=930; budget=30; selected=30; attempts=30; successful=27; cache coverage=927/930 (fresh=917, stale=10, missing=3); cache hits=927; cache misses=3; cutoff ties=1 (0 excluded)
 - finimpulse fundamentals: warning - 27/32 Finimpulse lookups parsed; valuation support 27/27; direct valuation 27/27; proxy inputs 27/27; missing valuation support 0/27
 - eodhd fundamentals: warning - EODHD_API_KEY is not configured
 - valuation fallback: warning - 0/3 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
@@ -40,7 +40,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 **What the company does:** Taaleri Oyj is a publicly owned asset management holding company. The firm provides its services to private individuals, institutional investors and companies. Through its subsidiaries, the firm provides wealth management and trading services to its clients. It launches equity, fixed income, and real estate mutual funds through its subsidiaries. Through its subsidiaries, the firm invests in the public equity, fixed income, and real estate markets across the globe. It was formerly known as Taaleritehdas Oyj. Taaleri Oyj is based in Helsinki, Finland with additional offices in Tampere, Finland; Turku, Finland; Pori, Finland; Oulu, Finland; and Lahti, Finland.
 
-**Score:** 82.25
+**Score:** 85.25
 **Data quality:** partial
 
 ### Long-Term Conviction
@@ -53,8 +53,8 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
 | Growth | 3/5 | Modest revenue growth of 0.6%. |
 | Balance sheet | 5/5 | Net cash and conservative debt/equity. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
+| Momentum | 2/5 | No medium-term price context is available. |
+| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
@@ -72,7 +72,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - Adequate liquidity
 
 ### Risks
-- Low live turnover
+- None provided.
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
@@ -174,7 +174,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 **What the company does:** Cityvarasto Oyj operates as a self-storage, van rental and moving service company in Finland. The company engages in owning, leasing, developing, and trading warehouses, commercial premises, workspaces, recreational and production facilities, residential properties, containers, land areas, and properties, as well as securities trading. It also rents self-storage, mesh, locker, and drive-up units, as well as storage containers and mailboxes; sells storage, packing, and protective products, such as cardboard boxes, packing materials, locks, moving boxes, moving blankets, protective covers, and moving kits; and offers customers reception services. In addition, the company is involved in short-term rental of vans and moving service business. Cityvarasto Oyj was incorporated in 1999 and is based in Vantaa, Finland.
 
-**Score:** 73.75
+**Score:** 76.75
 **Data quality:** partial
 
 ### Long-Term Conviction
@@ -187,8 +187,8 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
 | Growth | 4/5 | Healthy revenue growth of 13.0%. |
 | Balance sheet | 4/5 | Balance sheet looks conservative on available metrics. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
+| Momentum | 2/5 | No medium-term price context is available. |
+| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
@@ -207,7 +207,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - Adequate liquidity
 
 ### Risks
-- Low live turnover
+- None provided.
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
@@ -428,31 +428,31 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (ENITY.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #10 HKFoods Oyj A (HKFOODS)
+## #10 Lindex Group Oyj (LINDEX)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
-**What the company does:** HKFoods Oyj operates as a food company in Finland and Poland. The company produces, sells, and markets pork, beef, poultry, meat products, and ready and components meals; and processed meats and convenience food under the HK, Kariniemen, Via, Boltsi, Tamminen, and Kivikylän to retail, food service, industry, and export sectors. It also exports its products internationally. The company was formerly known as HKScan Oyj and changed its name to HKFoods Oyj in May 2024. HKFoods Oyj was founded in 1913 and is headquartered in Turku, Finland. HKFoods Oyj operates as a subsidiary of LSO Osuuskunta.
+**What the company does:** Lindex Group Oyj engages in the retailing business in Finland and internationally. The company operates through Lindex and Stockmann segments. It also offers women's clothing, lingerie and underwear, children's clothing, and cosmetics and accessories. In addition, the company operates department stores; e-commerce, logistics centres, and production offices; and online store. Further, it operates department stores, which offer fashion, cosmetics, and home products. The company was formerly known as Stockmann Oyj Abp and changed its name to Lindex Group Oyj in March 2024. Lindex Group Oyj was founded in 1862 and is based in Helsinki, Finland.
 
 **Score:** 63.25
 **Data quality:** partial
 
 ### Long-Term Conviction
 **Bucket:** Quality small-cap candidate
-**Thesis:** HKFoods Oyj A has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
+**Thesis:** Lindex Group Oyj has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
 
 | Component | Score | View |
 | --- | --- | --- |
 | Business quality | 4/5 | Good - profitable business with a clear profile. |
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 3/5 | Modest revenue growth of 3.2%. |
+| Growth | 4/5 | Healthy revenue growth of 6.1%. |
 | Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
-| Momentum | 2/5 | No medium-term price context is available. |
+| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
 | Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
-- Low P/E (8.5)
+- Low P/E (10.4375)
 - Low P/B
 - Small market cap
 - Gate tier: High-conviction candidate
@@ -468,4 +468,4 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (HKFOODS.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (LINDEX.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
