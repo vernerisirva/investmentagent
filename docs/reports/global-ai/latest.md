@@ -5,7 +5,7 @@
 _Long-term AI candidates ranked by valuation discipline, quality, growth, AI relevance, and risk._
 
 ## Metadata
-- generated_at: 2026-12-02 23:22 EET
+- generated_at: 2026-12-04 08:00 EET
 - report_type: global-ai
 - limit: 5
 - universe_size: 12
@@ -95,7 +95,7 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 
 **AI thesis:** Critical lithography supplier for advanced chips used in AI accelerators and high-performance computing.
 **Score:** 59
-**Valuation:** P/E 32.064; P/B 1118.89
+**Valuation:** P/E 31.7158; P/B 1126.08
 **Quality:** Operating margin 38.5%; debt/equity 0.089
 **Growth:** Revenue growth 55.2%
 **Data quality:** partial
