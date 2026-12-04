@@ -96,11 +96,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|FI|CTY1S",
@@ -228,11 +228,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|FI|OUT1V",
@@ -362,11 +362,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|FI|TAALA",
@@ -497,11 +497,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|AVT B",
@@ -632,11 +632,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|INDU A",
@@ -765,11 +765,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|INDU C",
@@ -898,11 +898,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|LUND B",
@@ -1031,11 +1031,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|RATO B",
@@ -1165,11 +1165,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|SUS",
@@ -1301,11 +1301,11 @@
           "status": "priced"
         },
         "60d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         }
       },
       "pick_id": "2026-09-10|long-term|SE|TRAC B",

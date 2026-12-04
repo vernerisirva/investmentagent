@@ -67,11 +67,11 @@
       "name": "Cityvarasto Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -192,11 +192,11 @@
       "name": "Lindex Group Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -316,11 +316,11 @@
       "name": "Taaleri Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -440,11 +440,11 @@
       "name": "Besqab",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -562,11 +562,11 @@
       "name": "Bonava B",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -686,11 +686,11 @@
       "name": "ByggPartner Gruppen",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -811,11 +811,11 @@
       "name": "Enity Holding",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -935,11 +935,11 @@
       "name": "Guldbrev Holding",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1060,11 +1060,11 @@
       "name": "Lea Bank",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1187,11 +1187,11 @@
       "name": "Zinzino B",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1258,11 +1258,11 @@
       "name": "Nordea Bank Abp",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1317,11 +1317,11 @@
       "name": "Neste Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1376,11 +1376,11 @@
       "name": "Outokumpu Oyj",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1435,11 +1435,11 @@
       "name": "Arla Plast",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1494,11 +1494,11 @@
       "name": "BioInvent International",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1555,11 +1555,11 @@
       "name": "ByggPartner Gruppen",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1614,11 +1614,11 @@
       "name": "Duroc B",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1675,11 +1675,11 @@
       "name": "Mendus",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1736,11 +1736,11 @@
       "name": "Prisjakt",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,
@@ -1796,11 +1796,11 @@
       "name": "Surgical Science Sweden",
       "outcomes": {
         "1d": {
-          "as_of_date": null,
+          "as_of_date": "2026-12-04",
           "currency": null,
           "price": null,
           "return_pct": null,
-          "status": "not_due"
+          "status": "missed_window"
         },
         "20d": {
           "as_of_date": null,

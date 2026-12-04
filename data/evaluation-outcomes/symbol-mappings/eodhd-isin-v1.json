@@ -2,7 +2,7 @@
   "decisions": {
     "FI0009014708": {
       "company_id": "isin:FI0009014708",
-      "decided_at": "2026-11-05T06:27:53+00:00",
+      "decided_at": "2026-12-04T06:08:10+00:00",
       "decision": "not_listed",
       "exchange": "HE",
       "listed": [],
@@ -11,7 +11,7 @@
     },
     "FI0009800205": {
       "company_id": "isin:FI0009800205",
-      "decided_at": "2026-11-05T06:27:53+00:00",
+      "decided_at": "2026-12-04T06:08:10+00:00",
       "decision": "not_listed",
       "exchange": "HE",
       "listed": [],
@@ -20,7 +20,7 @@
     },
     "FI4000081138": {
       "company_id": "isin:FI4000081138",
-      "decided_at": "2026-11-05T06:27:53+00:00",
+      "decided_at": "2026-12-04T06:08:10+00:00",
       "decision": "not_listed",
       "exchange": "HE",
       "listed": [],
@@ -29,7 +29,7 @@
     },
     "FI4000575048": {
       "company_id": "isin:FI4000575048",
-      "decided_at": "2026-11-05T06:27:53+00:00",
+      "decided_at": "2026-12-04T06:08:10+00:00",
       "decision": "not_listed",
       "exchange": "HE",
       "listed": [],
@@ -38,7 +38,7 @@
     },
     "FI4000602958": {
       "company_id": "isin:FI4000602958",
-      "decided_at": "2026-11-05T06:27:53+00:00",
+      "decided_at": "2026-12-04T06:08:10+00:00",
       "decision": "not_listed",
       "exchange": "HE",
       "listed": [],
@@ -66,9 +66,9 @@
   },
   "exchange_lists": {
     "HE": {
-      "attempted_at": "2026-11-05T06:27:53+00:00",
-      "response_sha256": "3ae2551c2934781d3c1966381b270182f4622daab673acfe5b60b76afe7d011c",
-      "rows": 195,
+      "attempted_at": "2026-12-04T06:08:10+00:00",
+      "response_sha256": "ddfece39c40f5ae86e310752959276a7925ba3b2ea58c39d13932a619cf2aa02",
+      "rows": 200,
       "rows_with_isin": 161,
       "status": "ok"
     },
