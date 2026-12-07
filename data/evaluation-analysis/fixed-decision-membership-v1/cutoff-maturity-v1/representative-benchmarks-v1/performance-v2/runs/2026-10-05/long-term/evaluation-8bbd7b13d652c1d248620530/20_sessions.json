@@ -4,19 +4,19 @@
   "horizon_label": "20_sessions",
   "run_metric": {
     "analysis_eligibility": {
-      "coverage_pct": 38.03131991051455,
+      "coverage_pct": 40.044742729306485,
       "eligible": false,
       "minimum_coverage_pct": 70.0,
       "minimum_valid_companies": 50,
       "original_company_count": 894,
       "reasons": [
-        "outcome coverage 38.0% is below 70%"
+        "outcome coverage 40.0% is below 70%"
       ],
-      "valid_company_count": 340
+      "valid_company_count": 358
     },
     "analysis_eligible": false,
     "analysis_ineligibility_reasons": [
-      "outcome coverage 38.0% is below 70%"
+      "outcome coverage 40.0% is below 70%"
     ],
     "benchmark_methodology": "representative-benchmarks-v1",
     "coherent_return_basis": true,
@@ -43,30 +43,30 @@
       },
       {
         "analysis_eligibility": {
-          "coverage_pct": 48.090523338048094,
+          "coverage_pct": 50.636492220650645,
           "eligible": false,
           "minimum_coverage_pct": 70.0,
           "minimum_valid_companies": 20,
           "original_company_count": 707,
           "reasons": [
-            "outcome coverage 48.1% is below 70%"
+            "outcome coverage 50.6% is below 70%"
           ],
-          "valid_company_count": 340
+          "valid_company_count": 358
         },
         "analysis_eligible": false,
         "country": "SE",
-        "final_rank_return_spearman_ic": 0.16651800359876795,
+        "final_rank_return_spearman_ic": 0.1719093616848745,
         "original_company_count": 707,
-        "score_return_spearman_ic": 0.12923379147073968,
-        "valid_company_count": 340
+        "score_return_spearman_ic": 0.13470465742103704,
+        "valid_company_count": 358
       }
     ],
     "decision_at": "2026-10-05T05:24:01.374858Z",
     "evaluation_run_id": "evaluation-8bbd7b13d652c1d248620530",
-    "final_rank_return_spearman_ic": 0.16651800359876795,
+    "final_rank_return_spearman_ic": 0.1719093616848745,
     "gate_boundary": "X is post-hard-eligibility; long-term gate tiers are priorities, not exclusions",
     "gate_qualified": {
-      "coverage_pct": 38.03131991051455,
+      "coverage_pct": 40.044742729306485,
       "decision_time_member_count": 894,
       "exact_mean_local_return_pct": null,
       "member_ids": [
@@ -965,10 +965,10 @@
         "isin:SE0030587176",
         "isin:US36467X2062"
       ],
-      "missing_count": 554,
-      "observed_member_mean_local_return_pct": -0.7916348859596406,
-      "observed_weight": 0.38031319910514544,
-      "priced_count": 340,
+      "missing_count": 536,
+      "observed_member_mean_local_return_pct": -1.1191286730285321,
+      "observed_weight": 0.4004474272930649,
+      "priced_count": 358,
       "return_status": "incomplete",
       "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
       "weight_per_member": 0.0011185682326621924
@@ -982,22 +982,22 @@
     "lifecycle": {
       "mature": 894,
       "mature_awaiting_retrieval": 0,
-      "mature_budget_deferred": 553,
+      "mature_budget_deferred": 535,
       "mature_failed": 1,
-      "mature_pending": 553,
-      "mature_priced": 340,
+      "mature_pending": 535,
+      "mature_priced": 358,
       "mature_unavailable": 0,
       "not_mature": 0,
       "outcome_status_methodology": "cutoff-maturity-v1",
       "status_counts": {
-        "coherent_history_pending": 553,
-        "priced": 340,
+        "coherent_history_pending": 535,
+        "priced": 358,
         "provider_error": 1
       },
       "total": 894
     },
     "opportunity_universe": {
-      "coverage_pct": 38.03131991051455,
+      "coverage_pct": 40.044742729306485,
       "decision_time_member_count": 894,
       "exact_mean_local_return_pct": null,
       "member_ids": [
@@ -1896,15 +1896,15 @@
         "isin:SE0030587176",
         "isin:US36467X2062"
       ],
-      "missing_count": 554,
-      "observed_member_mean_local_return_pct": -0.7916348859596406,
-      "observed_weight": 0.38031319910514544,
-      "priced_count": 340,
+      "missing_count": 536,
+      "observed_member_mean_local_return_pct": -1.1191286730285321,
+      "observed_weight": 0.4004474272930649,
+      "priced_count": 358,
       "return_status": "incomplete",
       "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
       "weight_per_member": 0.0011185682326621924
     },
-    "outcome_coverage_pct": 38.03131991051455,
+    "outcome_coverage_pct": 40.044742729306485,
     "plan_id": "dc888e1ac0c171843dd0add83f7590b9c9e58e3c7a5012af23b21c76752eac71",
     "portfolios": {
       "challenger": {
@@ -1930,13 +1930,13 @@
         "decision_time_member_count": 10,
         "exact_mean_local_return_pct": null,
         "exposure_matched": {
-          "coverage_pct": 34.791302850677624,
+          "coverage_pct": 36.55114740389109,
           "decision_time_member_count": 838,
           "exact_mean_local_return_pct": null,
-          "missing_count": 501,
-          "observed_count": 337,
-          "observed_fixed_weight_contribution_pct": -0.18592860910782394,
-          "observed_weight": 0.34791302850677625,
+          "missing_count": 483,
+          "observed_count": 355,
+          "observed_fixed_weight_contribution_pct": -0.31872767623150217,
+          "observed_weight": 0.36551147403891093,
           "return_status": "incomplete",
           "security_weights": {
             "isin:CA00830W5019": 0.0009174311926605504,
@@ -2940,7 +2940,7 @@
               "weight_per_member": 0.007246376811594203
             },
             {
-              "coverage_pct": 67.02412868632707,
+              "coverage_pct": 68.90080428954424,
               "decision_time_member_count": 373,
               "exact_mean_local_return_pct": null,
               "member_ids": [
@@ -3318,10 +3318,10 @@
                 "isin:SE0030587176",
                 "isin:US36467X2062"
               ],
-              "missing_count": 123,
-              "observed_member_mean_local_return_pct": 1.531634764428111,
-              "observed_weight": 0.6702412868632708,
-              "priced_count": 250,
+              "missing_count": 116,
+              "observed_member_mean_local_return_pct": 1.1844680875831821,
+              "observed_weight": 0.6890080428954424,
+              "priced_count": 257,
               "return_status": "incomplete",
               "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
               "status": "available",
@@ -3334,7 +3334,7 @@
               "weight_per_member": 0.002680965147453083
             },
             {
-              "coverage_pct": 26.605504587155966,
+              "coverage_pct": 29.96941896024465,
               "decision_time_member_count": 327,
               "exact_mean_local_return_pct": null,
               "member_ids": [
@@ -3666,10 +3666,10 @@
                 "isin:SE0030263315",
                 "isin:SE0030285227"
               ],
-              "missing_count": 240,
-              "observed_member_mean_local_return_pct": -7.474074263586087,
-              "observed_weight": 0.26605504587155965,
-              "priced_count": 87,
+              "missing_count": 229,
+              "observed_member_mean_local_return_pct": -7.175880327058943,
+              "observed_weight": 0.2996941896024465,
+              "priced_count": 98,
               "return_status": "incomplete",
               "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
               "status": "available",
@@ -4245,7 +4245,7 @@
             "weight_per_member": 0.007246376811594203
           },
           "isin:SE0000391716": {
-            "coverage_pct": 67.02412868632707,
+            "coverage_pct": 68.90080428954424,
             "decision_time_member_count": 373,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -4634,10 +4634,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.531634764428111,
-            "observed_weight": 0.6702412868632708,
-            "priced_count": 250,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.1844680875831821,
+            "observed_weight": 0.6890080428954424,
+            "priced_count": 257,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -4649,7 +4649,7 @@
             "weight_per_member": 0.002680965147453083
           },
           "isin:SE0004270445": {
-            "coverage_pct": 26.605504587155966,
+            "coverage_pct": 29.96941896024465,
             "decision_time_member_count": 327,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -4992,10 +4992,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.474074263586087,
-            "observed_weight": 0.26605504587155965,
-            "priced_count": 87,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.175880327058943,
+            "observed_weight": 0.2996941896024465,
+            "priced_count": 98,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -5007,7 +5007,7 @@
             "weight_per_member": 0.0030581039755351682
           },
           "isin:SE0006261046": {
-            "coverage_pct": 67.02412868632707,
+            "coverage_pct": 68.90080428954424,
             "decision_time_member_count": 373,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -5396,10 +5396,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.531634764428111,
-            "observed_weight": 0.6702412868632708,
-            "priced_count": 250,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.1844680875831821,
+            "observed_weight": 0.6890080428954424,
+            "priced_count": 257,
             "return_status": "incomplete",
             "selected_local_return_pct": 10.251450676982587,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -5411,7 +5411,7 @@
             "weight_per_member": 0.002680965147453083
           },
           "isin:SE0006625471": {
-            "coverage_pct": 67.02412868632707,
+            "coverage_pct": 68.90080428954424,
             "decision_time_member_count": 373,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -5800,10 +5800,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.531634764428111,
-            "observed_weight": 0.6702412868632708,
-            "priced_count": 250,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.1844680875831821,
+            "observed_weight": 0.6890080428954424,
+            "priced_count": 257,
             "return_status": "incomplete",
             "selected_local_return_pct": -7.692307692307687,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -5815,7 +5815,7 @@
             "weight_per_member": 0.002680965147453083
           },
           "isin:SE0014428512": {
-            "coverage_pct": 26.605504587155966,
+            "coverage_pct": 29.96941896024465,
             "decision_time_member_count": 327,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -6158,10 +6158,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.474074263586087,
-            "observed_weight": 0.26605504587155965,
-            "priced_count": 87,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.175880327058943,
+            "observed_weight": 0.2996941896024465,
+            "priced_count": 98,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -6173,7 +6173,7 @@
             "weight_per_member": 0.0030581039755351682
           },
           "isin:SE0015661236": {
-            "coverage_pct": 67.02412868632707,
+            "coverage_pct": 68.90080428954424,
             "decision_time_member_count": 373,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -6562,10 +6562,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.531634764428111,
-            "observed_weight": 0.6702412868632708,
-            "priced_count": 250,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.1844680875831821,
+            "observed_weight": 0.6890080428954424,
+            "priced_count": 257,
             "return_status": "incomplete",
             "selected_local_return_pct": -4.379234385990882,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -6577,7 +6577,7 @@
             "weight_per_member": 0.002680965147453083
           },
           "isin:SE0023261300": {
-            "coverage_pct": 26.605504587155966,
+            "coverage_pct": 29.96941896024465,
             "decision_time_member_count": 327,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -6920,10 +6920,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.474074263586087,
-            "observed_weight": 0.26605504587155965,
-            "priced_count": 87,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.175880327058943,
+            "observed_weight": 0.2996941896024465,
+            "priced_count": 98,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -6986,13 +6986,13 @@
         "decision_time_member_count": 10,
         "exact_mean_local_return_pct": null,
         "exposure_matched": {
-          "coverage_pct": 30.685837078836,
+          "coverage_pct": 32.59702765657295,
           "decision_time_member_count": 838,
           "exact_mean_local_return_pct": null,
-          "missing_count": 501,
-          "observed_count": 337,
-          "observed_fixed_weight_contribution_pct": -0.4546070944904567,
-          "observed_weight": 0.30685837078836,
+          "missing_count": 483,
+          "observed_count": 355,
+          "observed_fixed_weight_contribution_pct": -0.5825959509881042,
+          "observed_weight": 0.32597027656572947,
           "return_status": "incomplete",
           "security_weights": {
             "isin:CA00830W5019": 0.001226993865030675,
@@ -7837,7 +7837,7 @@
           "statistic_scope": "fixed exposure weights; partial contribution is not a full return or a zero-imputed estimate",
           "strata": [
             {
-              "coverage_pct": 67.11229946524064,
+              "coverage_pct": 68.98395721925134,
               "decision_time_member_count": 374,
               "exact_mean_local_return_pct": null,
               "member_ids": [
@@ -8216,10 +8216,10 @@
                 "isin:SE0030587176",
                 "isin:US36467X2062"
               ],
-              "missing_count": 123,
-              "observed_member_mean_local_return_pct": 1.566375066868567,
-              "observed_weight": 0.6711229946524064,
-              "priced_count": 251,
+              "missing_count": 116,
+              "observed_member_mean_local_return_pct": 1.2196114309529473,
+              "observed_weight": 0.6898395721925134,
+              "priced_count": 258,
               "return_status": "incomplete",
               "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
               "status": "available",
@@ -8391,7 +8391,7 @@
               "weight_per_member": 0.007246376811594203
             },
             {
-              "coverage_pct": 26.380368098159508,
+              "coverage_pct": 29.754601226993866,
               "decision_time_member_count": 326,
               "exact_mean_local_return_pct": null,
               "member_ids": [
@@ -8722,10 +8722,10 @@
                 "isin:SE0030263315",
                 "isin:SE0030285227"
               ],
-              "missing_count": 240,
-              "observed_member_mean_local_return_pct": -7.296867402618662,
-              "observed_weight": 0.26380368098159507,
-              "priced_count": 86,
+              "missing_count": 229,
+              "observed_member_mean_local_return_pct": -7.0156949252061,
+              "observed_weight": 0.29754601226993865,
+              "priced_count": 97,
               "return_status": "incomplete",
               "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
               "status": "available",
@@ -9301,7 +9301,7 @@
             "weight_per_member": 0.007246376811594203
           },
           "isin:SE0000391716": {
-            "coverage_pct": 67.11229946524064,
+            "coverage_pct": 68.98395721925134,
             "decision_time_member_count": 374,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -9691,10 +9691,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.566375066868567,
-            "observed_weight": 0.6711229946524064,
-            "priced_count": 251,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.2196114309529473,
+            "observed_weight": 0.6898395721925134,
+            "priced_count": 258,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -9706,7 +9706,7 @@
             "weight_per_member": 0.00267379679144385
           },
           "isin:SE0004270445": {
-            "coverage_pct": 26.380368098159508,
+            "coverage_pct": 29.754601226993866,
             "decision_time_member_count": 326,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -10048,10 +10048,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.296867402618662,
-            "observed_weight": 0.26380368098159507,
-            "priced_count": 86,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.0156949252061,
+            "observed_weight": 0.29754601226993865,
+            "priced_count": 97,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -10063,7 +10063,7 @@
             "weight_per_member": 0.003067484662576687
           },
           "isin:SE0006625471": {
-            "coverage_pct": 67.11229946524064,
+            "coverage_pct": 68.98395721925134,
             "decision_time_member_count": 374,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -10453,10 +10453,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.566375066868567,
-            "observed_weight": 0.6711229946524064,
-            "priced_count": 251,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.2196114309529473,
+            "observed_weight": 0.6898395721925134,
+            "priced_count": 258,
             "return_status": "incomplete",
             "selected_local_return_pct": -7.692307692307687,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -10468,7 +10468,7 @@
             "weight_per_member": 0.00267379679144385
           },
           "isin:SE0014428512": {
-            "coverage_pct": 26.380368098159508,
+            "coverage_pct": 29.754601226993866,
             "decision_time_member_count": 326,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -10810,10 +10810,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.296867402618662,
-            "observed_weight": 0.26380368098159507,
-            "priced_count": 86,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.0156949252061,
+            "observed_weight": 0.29754601226993865,
+            "priced_count": 97,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -10825,7 +10825,7 @@
             "weight_per_member": 0.003067484662576687
           },
           "isin:SE0015661236": {
-            "coverage_pct": 67.11229946524064,
+            "coverage_pct": 68.98395721925134,
             "decision_time_member_count": 374,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -11215,10 +11215,10 @@
               "isin:SE0030587176",
               "isin:US36467X2062"
             ],
-            "missing_count": 123,
-            "observed_member_mean_local_return_pct": 1.566375066868567,
-            "observed_weight": 0.6711229946524064,
-            "priced_count": 251,
+            "missing_count": 116,
+            "observed_member_mean_local_return_pct": 1.2196114309529473,
+            "observed_weight": 0.6898395721925134,
+            "priced_count": 258,
             "return_status": "incomplete",
             "selected_local_return_pct": -4.379234385990882,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -11230,7 +11230,7 @@
             "weight_per_member": 0.00267379679144385
           },
           "isin:SE0023261300": {
-            "coverage_pct": 26.380368098159508,
+            "coverage_pct": 29.754601226993866,
             "decision_time_member_count": 326,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -11572,10 +11572,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.296867402618662,
-            "observed_weight": 0.26380368098159507,
-            "priced_count": 86,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.0156949252061,
+            "observed_weight": 0.29754601226993865,
+            "priced_count": 97,
             "return_status": "incomplete",
             "selected_local_return_pct": null,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -11587,7 +11587,7 @@
             "weight_per_member": 0.003067484662576687
           },
           "isin:SE0025667033": {
-            "coverage_pct": 26.380368098159508,
+            "coverage_pct": 29.754601226993866,
             "decision_time_member_count": 326,
             "exact_local_excess_pct": null,
             "exact_mean_local_return_pct": null,
@@ -11929,10 +11929,10 @@
               "isin:SE0030263315",
               "isin:SE0030285227"
             ],
-            "missing_count": 240,
-            "observed_member_mean_local_return_pct": -7.296867402618662,
-            "observed_weight": 0.26380368098159507,
-            "priced_count": 86,
+            "missing_count": 229,
+            "observed_member_mean_local_return_pct": -7.0156949252061,
+            "observed_weight": 0.29754601226993865,
+            "priced_count": 97,
             "return_status": "incomplete",
             "selected_local_return_pct": -22.713864306784657,
             "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
@@ -12000,7 +12000,7 @@
       "status": "verified",
       "total_draws": 1000,
       "underlying_universe": {
-        "coverage_pct": 38.03131991051455,
+        "coverage_pct": 40.044742729306485,
         "decision_time_member_count": 894,
         "exact_mean_local_return_pct": null,
         "member_ids": [
@@ -12899,17 +12899,17 @@
           "isin:SE0030587176",
           "isin:US36467X2062"
         ],
-        "missing_count": 554,
-        "observed_member_mean_local_return_pct": -0.7916348859596406,
-        "observed_weight": 0.38031319910514544,
-        "priced_count": 340,
+        "missing_count": 536,
+        "observed_member_mean_local_return_pct": -1.1191286730285321,
+        "observed_weight": 0.4004474272930649,
+        "priced_count": 358,
         "return_status": "incomplete",
         "statistic_scope": "exact only with complete fixed membership; observed mean is a partial diagnostic",
         "weight_per_member": 0.0011185682326621924
       }
     },
     "return_label": "mean_local_return_pct",
-    "score_return_spearman_ic": 0.12923379147073968,
+    "score_return_spearman_ic": 0.13470465742103704,
     "scoring_model_version": "nordic-ranking-v1",
     "selection_configuration_id": "71caf8dc75cec99c20683e8628dcdf8c13c9c09f35f78c0a34f2a907be878061",
     "strategy": "long-term"

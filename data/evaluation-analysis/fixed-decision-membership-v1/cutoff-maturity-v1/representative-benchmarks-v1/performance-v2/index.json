@@ -5,9 +5,9 @@
       "lifecycle.status_cutoff"
     ],
     "layout": "run-horizon-partitions-v1",
-    "reconstructed_sha256": "75969689077455715002d21243f024d5d06e64ee6f5686acf707f0272f9733c9",
+    "reconstructed_sha256": "315917025183ac9bf8949bfd15f09e7c3a3543fc8c92e5e7f2fa7cd03d5743fb",
     "reconstruction": "run_metrics are the partitions' run_metric objects in listed order, each with lifecycle.status_cutoff restored from this index's lifecycle.status_cutoff",
-    "run_metric_count": 648,
+    "run_metric_count": 656,
     "run_metric_partitions": [
       {
         "evaluation_run_id": "evaluation-168eecb567bd90cb623f05b0",
@@ -1189,13 +1189,13 @@
         "evaluation_run_id": "evaluation-48931e4017a6d7e52b4e8bd5",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-09/long-term/evaluation-48931e4017a6d7e52b4e8bd5/20_sessions.json",
-        "sha256": "b9e07fdff553168fcd28b6e48e505e240d31b32207e785fc5f7407d2a61e6fab"
+        "sha256": "a5de050b29906fb921655845892b0773d15e6dfd52970acbb917c25c08a770b1"
       },
       {
         "evaluation_run_id": "evaluation-48931e4017a6d7e52b4e8bd5",
         "horizon_label": "60_sessions",
         "path": "runs/2026-09-09/long-term/evaluation-48931e4017a6d7e52b4e8bd5/60_sessions.json",
-        "sha256": "712c3aed6a0257468b3fef75b4b58b8f7b5d579d5146e1761a4e32acc2471fc6"
+        "sha256": "724327b9ec11885dc447878e47000e81aa3d918e3d29c9438e18df0ef0f3781f"
       },
       {
         "evaluation_run_id": "evaluation-48931e4017a6d7e52b4e8bd5",
@@ -1237,13 +1237,13 @@
         "evaluation_run_id": "evaluation-a0d27438a20d2f176079021c",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-10/long-term/evaluation-a0d27438a20d2f176079021c/20_sessions.json",
-        "sha256": "a3f3fd03a5ce40edb11d806a41a30d4adbd0a7ccba3d3a1d00daf5431c572e96"
+        "sha256": "957c090ddbb55b635709c87cae6c373a088b6733f5198f42b00b37f35b92b03a"
       },
       {
         "evaluation_run_id": "evaluation-a0d27438a20d2f176079021c",
         "horizon_label": "60_sessions",
         "path": "runs/2026-09-10/long-term/evaluation-a0d27438a20d2f176079021c/60_sessions.json",
-        "sha256": "9b027056853b393221ca7792134ecbb79146b07a249d1db44defb50cb4d898e4"
+        "sha256": "5ccef921a0adadce302af51276ab284f09ee2e1fb70f17b527afb1460a94e202"
       },
       {
         "evaluation_run_id": "evaluation-a0d27438a20d2f176079021c",
@@ -1285,13 +1285,13 @@
         "evaluation_run_id": "evaluation-a9bb708a3b811600e888b9b0",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-11/long-term/evaluation-a9bb708a3b811600e888b9b0/20_sessions.json",
-        "sha256": "2d243ff7690811f7292bf4632b5ead24869d204efac8bf12526998b3eb6a3a24"
+        "sha256": "3cbb93c3425a8f814a3b62c41e8fb2a355544291fc5d904665eddb78910419fb"
       },
       {
         "evaluation_run_id": "evaluation-a9bb708a3b811600e888b9b0",
         "horizon_label": "60_sessions",
         "path": "runs/2026-09-11/long-term/evaluation-a9bb708a3b811600e888b9b0/60_sessions.json",
-        "sha256": "22d228a6f45d3006cc3f575606c35e60939b4aa5cf991ca15e81160a7e853c6f"
+        "sha256": "8f73b7a1ee2c8a5bfe157e84d58191d17bf0a7555925a1a373b8d6601dddd5ba"
       },
       {
         "evaluation_run_id": "evaluation-a9bb708a3b811600e888b9b0",
@@ -1333,7 +1333,7 @@
         "evaluation_run_id": "evaluation-f68f1b28c4dc4ff12b36e887",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-14/long-term/evaluation-f68f1b28c4dc4ff12b36e887/20_sessions.json",
-        "sha256": "fe93b3c80bdf7a7d1a491531c9f29c1addda77d2585480bc7af1551ac7bd1256"
+        "sha256": "564d1c46d40e70b496f51dd56cb94360fd33eba2bf2da35b3731607d053b84e0"
       },
       {
         "evaluation_run_id": "evaluation-f68f1b28c4dc4ff12b36e887",
@@ -1381,7 +1381,7 @@
         "evaluation_run_id": "evaluation-d738c9d7b584c14b2661ef3f",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-15/long-term/evaluation-d738c9d7b584c14b2661ef3f/20_sessions.json",
-        "sha256": "5cce55ee811662fa4a1da1d608409f1efad236961ff9042be729ee72dc285264"
+        "sha256": "1560035eb7f58eb2c4c7f5ad9c70b5a2bd33284d8d1850bf120c722f7e554928"
       },
       {
         "evaluation_run_id": "evaluation-d738c9d7b584c14b2661ef3f",
@@ -1429,7 +1429,7 @@
         "evaluation_run_id": "evaluation-604a6deec973b3e7678399d9",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-16/long-term/evaluation-604a6deec973b3e7678399d9/20_sessions.json",
-        "sha256": "88cf114287c159d7f1c56a9ca13d41072569e7f42ce5c3ad142fdbf81194452c"
+        "sha256": "cd9ae140ab91a51e7884ab4c051079bc3ce4c5ec62c3bc17521fc95bb90e3a1c"
       },
       {
         "evaluation_run_id": "evaluation-604a6deec973b3e7678399d9",
@@ -1477,7 +1477,7 @@
         "evaluation_run_id": "evaluation-258a58a33bc1451525ba9ea8",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-17/long-term/evaluation-258a58a33bc1451525ba9ea8/20_sessions.json",
-        "sha256": "b94b975be5f5e9e4ddc0dd3acabe5d9947a00b10dcc97b72719c951e7cb5d9cf"
+        "sha256": "2161dc2198736e5fe8b56663fdcab42dc44484686911df7e45c13bd6315c5a1e"
       },
       {
         "evaluation_run_id": "evaluation-258a58a33bc1451525ba9ea8",
@@ -1525,7 +1525,7 @@
         "evaluation_run_id": "evaluation-226879fb5a3a9e765d8f76b6",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-18/long-term/evaluation-226879fb5a3a9e765d8f76b6/20_sessions.json",
-        "sha256": "7ed30f6035db1cace45cc2a86d466045bba75ea8a8ad7995aaa0cf9e2e9b9056"
+        "sha256": "5a9aef9cac330ce230cada2364e203c153dbc833cc533c018fcfefcdc6fdf22b"
       },
       {
         "evaluation_run_id": "evaluation-226879fb5a3a9e765d8f76b6",
@@ -1573,7 +1573,7 @@
         "evaluation_run_id": "evaluation-29d8efa649ed107e6c7df92a",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-21/long-term/evaluation-29d8efa649ed107e6c7df92a/20_sessions.json",
-        "sha256": "e99979bddddb54b0fa698b5e9dd08d29a825e2fa86a3e0166ba06e6605ae5116"
+        "sha256": "06cd2ec49ee8b1bcab53a137ad2b477888106f2622ba292bebadcb8dfdd98737"
       },
       {
         "evaluation_run_id": "evaluation-29d8efa649ed107e6c7df92a",
@@ -1621,7 +1621,7 @@
         "evaluation_run_id": "evaluation-fb353a663517142d9521d2d0",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-22/long-term/evaluation-fb353a663517142d9521d2d0/20_sessions.json",
-        "sha256": "b9944007abaddd33773832521eacc95d94995c0fe0b8738829771d1a59cb83b3"
+        "sha256": "92e421a16f2f8d80da9071f307b9a88fa6093bfc8dffe63225a2e3e76ee987cf"
       },
       {
         "evaluation_run_id": "evaluation-fb353a663517142d9521d2d0",
@@ -1669,7 +1669,7 @@
         "evaluation_run_id": "evaluation-7b1ffcd5210c551857f861f8",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-23/long-term/evaluation-7b1ffcd5210c551857f861f8/20_sessions.json",
-        "sha256": "d8faf1959d2fdbffb4d18befca612d05a29ce91834803d24916a839af911cac3"
+        "sha256": "358c4775ca91aa38543ba3f6810b69b7b793250d75d3b5806154d81b55ef1caf"
       },
       {
         "evaluation_run_id": "evaluation-7b1ffcd5210c551857f861f8",
@@ -1717,7 +1717,7 @@
         "evaluation_run_id": "evaluation-6d571d30fdd53990ebbb64e0",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-24/long-term/evaluation-6d571d30fdd53990ebbb64e0/20_sessions.json",
-        "sha256": "d2d614ad9942462be4dc588134f4674b16680c4c90edda5020da1632ce1a7c4e"
+        "sha256": "9bd3dd5188efa4c144bf096c4c93ce6fc6c251884fefd0ab47dbd77b8d64cffc"
       },
       {
         "evaluation_run_id": "evaluation-6d571d30fdd53990ebbb64e0",
@@ -1765,7 +1765,7 @@
         "evaluation_run_id": "evaluation-d81fc48de3b84ec8427b6fed",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-25/long-term/evaluation-d81fc48de3b84ec8427b6fed/20_sessions.json",
-        "sha256": "d7447356be645a292b65ed893947aa962a8ac5c9723793a6ceed86c3809580ed"
+        "sha256": "fb67a3740f9dc063e3b2a121c4513461bb8a16cfbb3ec03b21f81420862a7531"
       },
       {
         "evaluation_run_id": "evaluation-d81fc48de3b84ec8427b6fed",
@@ -1813,7 +1813,7 @@
         "evaluation_run_id": "evaluation-255a47044c5aaa6be010ae7b",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-28/long-term/evaluation-255a47044c5aaa6be010ae7b/20_sessions.json",
-        "sha256": "e9c8e49071654e640e3cf86657dfe8e4ffb60d9246e5904df9742415e27b6c63"
+        "sha256": "1b811290bf00b4c08358a8a30706538abac6806c329feac72021f74cb2343221"
       },
       {
         "evaluation_run_id": "evaluation-255a47044c5aaa6be010ae7b",
@@ -1861,7 +1861,7 @@
         "evaluation_run_id": "evaluation-df3fddc5d2782d234ef661f5",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-29/long-term/evaluation-df3fddc5d2782d234ef661f5/20_sessions.json",
-        "sha256": "60abeb82622f45ea2e3252f393a3914242750683e7f796c7bc4ec5c86edb239e"
+        "sha256": "6e165a9b30541749bf64e8ac25ec0c767a2d6f74097b794cda863934043ab087"
       },
       {
         "evaluation_run_id": "evaluation-df3fddc5d2782d234ef661f5",
@@ -1909,7 +1909,7 @@
         "evaluation_run_id": "evaluation-052b0645d0e975911a561e97",
         "horizon_label": "20_sessions",
         "path": "runs/2026-09-30/long-term/evaluation-052b0645d0e975911a561e97/20_sessions.json",
-        "sha256": "945dd741cb7236872d51294f781bfd897af52330b68fc0d2f218e35f870a3245"
+        "sha256": "d035ce65e2dde378790b3acc15531f1f8b52190af2619be5d26aea4f9b4a933e"
       },
       {
         "evaluation_run_id": "evaluation-052b0645d0e975911a561e97",
@@ -1957,7 +1957,7 @@
         "evaluation_run_id": "evaluation-44c0ff03d6ff8f6f1e595c12",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-01/long-term/evaluation-44c0ff03d6ff8f6f1e595c12/20_sessions.json",
-        "sha256": "ece8d9be30e2a59195449d1b2edfbe1d9b79831ccea5eb87c5e421365a58f3fc"
+        "sha256": "e07c2e529a6ec2ef5f9f1179d9178540f4c2b0e2061b78bef0f1626e100614b0"
       },
       {
         "evaluation_run_id": "evaluation-44c0ff03d6ff8f6f1e595c12",
@@ -2005,7 +2005,7 @@
         "evaluation_run_id": "evaluation-409f8cfd1eaed7722895e810",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-02/long-term/evaluation-409f8cfd1eaed7722895e810/20_sessions.json",
-        "sha256": "9cc05364fef8f67525fa0259377158849f96383380502cc708a6f999a00c83ae"
+        "sha256": "8dc40b2bf79e8b64589ec45e1ebcef1978352db60f5fe82f5ebacab10ffaa382"
       },
       {
         "evaluation_run_id": "evaluation-409f8cfd1eaed7722895e810",
@@ -2053,7 +2053,7 @@
         "evaluation_run_id": "evaluation-8bbd7b13d652c1d248620530",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-05/long-term/evaluation-8bbd7b13d652c1d248620530/20_sessions.json",
-        "sha256": "54c78d6ad1cf29156d6b54ffd486d38a1399f7011a8e6f017a7a0b1126da049d"
+        "sha256": "d66395a5b54356b09eef527e0054f27f85d4c2aae3ae6e0c4282bb7c2b7c4db8"
       },
       {
         "evaluation_run_id": "evaluation-8bbd7b13d652c1d248620530",
@@ -2101,7 +2101,7 @@
         "evaluation_run_id": "evaluation-968c69239a544b5ca566ace6",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-06/long-term/evaluation-968c69239a544b5ca566ace6/20_sessions.json",
-        "sha256": "25a66aa6845e715a1b5b445e64a754f269d7db5e7f6f2dfe58f7e6fbd95824dc"
+        "sha256": "794709a0fb6df6199ffb8897a39e2beee72e6cd6cd6617261aff81920cadfa6e"
       },
       {
         "evaluation_run_id": "evaluation-968c69239a544b5ca566ace6",
@@ -2149,7 +2149,7 @@
         "evaluation_run_id": "evaluation-d5eff75eb1ecd5f3af1bcf07",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-07/long-term/evaluation-d5eff75eb1ecd5f3af1bcf07/20_sessions.json",
-        "sha256": "c523d894054b42c3330b5062a1c81a8ae962e752e4eb08296f3fc37329008190"
+        "sha256": "486a8d42f11894544ee9c20f9900f8ff9b42c78a09a6df55c2554055b8cbb0c3"
       },
       {
         "evaluation_run_id": "evaluation-d5eff75eb1ecd5f3af1bcf07",
@@ -2197,7 +2197,7 @@
         "evaluation_run_id": "evaluation-d29902fb915462b5367682f0",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-08/long-term/evaluation-d29902fb915462b5367682f0/20_sessions.json",
-        "sha256": "18bf05fedfd8527b19ecf6fc7ee2f6f15b3b91c45800b46f2e3dc028ccc977d7"
+        "sha256": "b3d215d45894c749df9416e4892625887e54f48592bcdbf7e8dcb096b117c610"
       },
       {
         "evaluation_run_id": "evaluation-d29902fb915462b5367682f0",
@@ -2245,7 +2245,7 @@
         "evaluation_run_id": "evaluation-68c3cb99568df5e436f08c52",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-09/long-term/evaluation-68c3cb99568df5e436f08c52/20_sessions.json",
-        "sha256": "83c50ea983b7c0524da5671117512bab599519cc9386db39066bf7cbdc04dc3c"
+        "sha256": "9c001f836a84830cd199605683a5fe0f259ad588be275ab7f0dc35cd72749872"
       },
       {
         "evaluation_run_id": "evaluation-68c3cb99568df5e436f08c52",
@@ -2293,7 +2293,7 @@
         "evaluation_run_id": "evaluation-c0a1dced0189e31107294879",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-12/long-term/evaluation-c0a1dced0189e31107294879/20_sessions.json",
-        "sha256": "1244d24f5040cf283aa5c01e842cd4c1f8a4fd4b15aff6671f287f77b853b2c3"
+        "sha256": "5672b95d303b963c118e24031d1aa3cc1757d48038803b743042f500a9228017"
       },
       {
         "evaluation_run_id": "evaluation-c0a1dced0189e31107294879",
@@ -2341,7 +2341,7 @@
         "evaluation_run_id": "evaluation-5ef85febb910604752ae6c4b",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-13/long-term/evaluation-5ef85febb910604752ae6c4b/20_sessions.json",
-        "sha256": "905096da6aa1aba4a026be2759afa081d4ecc3628a19081a45375f054965818b"
+        "sha256": "dc4fceda2f630fbd2a7728c4cc013d6703012c78a0073c26b4fe884697b38985"
       },
       {
         "evaluation_run_id": "evaluation-5ef85febb910604752ae6c4b",
@@ -2389,7 +2389,7 @@
         "evaluation_run_id": "evaluation-005fa07d2a365c566a6cd4ab",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-14/long-term/evaluation-005fa07d2a365c566a6cd4ab/20_sessions.json",
-        "sha256": "a649cd180e9fc249ba006c6556dc65d738199627d10ab8fc8364b9ec1725cb45"
+        "sha256": "bf8e0f7fa20bfed2fcfc8141d97ca567a1566b978eeb84d3047d7b151a177962"
       },
       {
         "evaluation_run_id": "evaluation-005fa07d2a365c566a6cd4ab",
@@ -2437,7 +2437,7 @@
         "evaluation_run_id": "evaluation-6cb586c217e6bbec1dd1f169",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-15/long-term/evaluation-6cb586c217e6bbec1dd1f169/20_sessions.json",
-        "sha256": "6ec8ee4a73fc949d3d33ad27a61eb8deed220108c347939b07713b5b1683f607"
+        "sha256": "53b50dfa5a8107bf05034167706b483750d35310fae4871cf798917e6c1077c9"
       },
       {
         "evaluation_run_id": "evaluation-6cb586c217e6bbec1dd1f169",
@@ -2485,7 +2485,7 @@
         "evaluation_run_id": "evaluation-c4067bef9bfe73fb244ffda0",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-16/long-term/evaluation-c4067bef9bfe73fb244ffda0/20_sessions.json",
-        "sha256": "fc3e96ce2cbff5aae31037150de0bab2fb83d9b4d404c7a7019223c5524f775e"
+        "sha256": "b9e2b0891bf1b585cc0395f226f1f153ac872281ad6b09f44a4e4047b2266b05"
       },
       {
         "evaluation_run_id": "evaluation-c4067bef9bfe73fb244ffda0",
@@ -2533,7 +2533,7 @@
         "evaluation_run_id": "evaluation-d5b34047bfec7e23884901ba",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-19/long-term/evaluation-d5b34047bfec7e23884901ba/20_sessions.json",
-        "sha256": "741625e07d9fdff994066d7fb5cfbef52c48ae83755751a7b18c75e7474ae40c"
+        "sha256": "5d6f287853a2e313b0a7fcc603133325f4b984080a7009f88039c27fdd6883a2"
       },
       {
         "evaluation_run_id": "evaluation-d5b34047bfec7e23884901ba",
@@ -2581,7 +2581,7 @@
         "evaluation_run_id": "evaluation-8de4ed7dbb2d0604d6a44595",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-20/long-term/evaluation-8de4ed7dbb2d0604d6a44595/20_sessions.json",
-        "sha256": "f5a6f8c059d47ad8006ae16bd373b338b66e3a4b1fe727b39edfe5524d9ed46a"
+        "sha256": "5c1882b656fd11410f1ea51d87ebdd05857d2bcc4e31d2801a0c6b8e4753cc07"
       },
       {
         "evaluation_run_id": "evaluation-8de4ed7dbb2d0604d6a44595",
@@ -2629,7 +2629,7 @@
         "evaluation_run_id": "evaluation-6e964bfd8275013e1d0c7d86",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-21/long-term/evaluation-6e964bfd8275013e1d0c7d86/20_sessions.json",
-        "sha256": "45dcc67c1ff07bd2e66fb4283ae64c45ece0ee594f0908c6da4b3641a8ebb2d9"
+        "sha256": "a91fb76ed0ebb552a17f3069242ff49854fd57cdac833cacfecce36018f8241f"
       },
       {
         "evaluation_run_id": "evaluation-6e964bfd8275013e1d0c7d86",
@@ -2677,7 +2677,7 @@
         "evaluation_run_id": "evaluation-607f0644934bd6ea926f9f48",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-22/long-term/evaluation-607f0644934bd6ea926f9f48/20_sessions.json",
-        "sha256": "2a2418122c3d8a00a75ae0bc7bcb47611b5f46a6d8b76d94e8a83ab4ccab59d1"
+        "sha256": "6c7ced7c666484164dd803c1c8081fa9517ebfca2ef36a36fbc3143945278115"
       },
       {
         "evaluation_run_id": "evaluation-607f0644934bd6ea926f9f48",
@@ -2725,7 +2725,7 @@
         "evaluation_run_id": "evaluation-f21140b99ebc0821c6832082",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-23/long-term/evaluation-f21140b99ebc0821c6832082/20_sessions.json",
-        "sha256": "cf44f3dc9b14763f6437484b6509f3cf1f9eb7fcacefe1b92c8d8a2d630b70ba"
+        "sha256": "1acda388ef59dc7adce58fa84b5222f459a204af5133f4544de35e07270076a7"
       },
       {
         "evaluation_run_id": "evaluation-f21140b99ebc0821c6832082",
@@ -2773,7 +2773,7 @@
         "evaluation_run_id": "evaluation-5e041484dbbf6162b1d49c4b",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-26/long-term/evaluation-5e041484dbbf6162b1d49c4b/20_sessions.json",
-        "sha256": "a695451f60f516e6d035b7457a5eadc62521ccfd55d45145875a25e0af191f74"
+        "sha256": "57924345ae7f0ffcd678452fa5b16e970eae57419a88987e91133cf7f802c605"
       },
       {
         "evaluation_run_id": "evaluation-5e041484dbbf6162b1d49c4b",
@@ -2821,7 +2821,7 @@
         "evaluation_run_id": "evaluation-b81c2b0d7e529b2ef7b06580",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-27/long-term/evaluation-b81c2b0d7e529b2ef7b06580/20_sessions.json",
-        "sha256": "1b399d532992416575ce4fa642543af05e422818ea322b09cf91b2cc5cd48f3a"
+        "sha256": "2cbeb29bc8d3e609aeb0ecbab468f869e81eccad0f03d071dc01e7cab543de78"
       },
       {
         "evaluation_run_id": "evaluation-b81c2b0d7e529b2ef7b06580",
@@ -2869,7 +2869,7 @@
         "evaluation_run_id": "evaluation-3888551ab273bb68d47a2003",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-28/long-term/evaluation-3888551ab273bb68d47a2003/20_sessions.json",
-        "sha256": "4ffc25ed6b6e6a90450293d7ced4c810555d0192647b67f7e27b4a40c8121064"
+        "sha256": "0f3f2c10a56125480f38245b1ac039f2a11b0f436f92a4ce2a72127a6ba8fae0"
       },
       {
         "evaluation_run_id": "evaluation-3888551ab273bb68d47a2003",
@@ -2917,7 +2917,7 @@
         "evaluation_run_id": "evaluation-1248341bf6b5c3b2b26ef5c3",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-29/long-term/evaluation-1248341bf6b5c3b2b26ef5c3/20_sessions.json",
-        "sha256": "9d7becd45756eaee57a67ee95431eeb37d788e239d8bd65e17d46a6f837c257c"
+        "sha256": "ba95586ef70b088b37a83c5c94eb7b9f6c4415eb9e84c422d5500f70d56c85f6"
       },
       {
         "evaluation_run_id": "evaluation-1248341bf6b5c3b2b26ef5c3",
@@ -2965,7 +2965,7 @@
         "evaluation_run_id": "evaluation-8a5415afad2576396d4a0961",
         "horizon_label": "20_sessions",
         "path": "runs/2026-10-30/long-term/evaluation-8a5415afad2576396d4a0961/20_sessions.json",
-        "sha256": "cc9f5a4c791cc046042a8eb3ba7e12db1b358ff0395d6e4dd3e25c4d359f5251"
+        "sha256": "e520287138115db598b5c64a2bb788dd78f741ee83fc2e76da5cbeaad72fc7bf"
       },
       {
         "evaluation_run_id": "evaluation-8a5415afad2576396d4a0961",
@@ -2989,19 +2989,19 @@
         "evaluation_run_id": "evaluation-824e4d4c4dd5961514399624",
         "horizon_label": "1_session",
         "path": "runs/2026-11-03/trading/evaluation-824e4d4c4dd5961514399624/1_session.json",
-        "sha256": "3064d87354f5de11fbdcdd2b0bb700afd20493a00a98b758b62df961aab7b254"
+        "sha256": "f5f100f52f5be24631a0d57eddefc25cc87673222347ac358d4b36be10e59c8b"
       },
       {
         "evaluation_run_id": "evaluation-824e4d4c4dd5961514399624",
         "horizon_label": "5_sessions",
         "path": "runs/2026-11-03/trading/evaluation-824e4d4c4dd5961514399624/5_sessions.json",
-        "sha256": "e90f359e344ab4eae86e5eda869cb727e3cea730007cbff5f68f53fc4af93caa"
+        "sha256": "fd6c122550f0266e954ca7becd40bdfd90975304314e185daa6e674b1bfe51f4"
       },
       {
         "evaluation_run_id": "evaluation-824e4d4c4dd5961514399624",
         "horizon_label": "20_sessions",
         "path": "runs/2026-11-03/trading/evaluation-824e4d4c4dd5961514399624/20_sessions.json",
-        "sha256": "12b74b05a5782512fe336596c4f666cffbb394b8ac1c8c4655709d3edc145994"
+        "sha256": "ebdfa89f0756af57283af0499f62d2c55e7b15447b3791b9088c7f7446006b66"
       },
       {
         "evaluation_run_id": "evaluation-824e4d4c4dd5961514399624",
@@ -3013,7 +3013,7 @@
         "evaluation_run_id": "evaluation-26970efa0474efb88c92e3d3",
         "horizon_label": "20_sessions",
         "path": "runs/2026-11-03/long-term/evaluation-26970efa0474efb88c92e3d3/20_sessions.json",
-        "sha256": "8bf674360dc0a653f903ac3fd7b65d2a71b4b5aecda6cc28046749fd56fe34bd"
+        "sha256": "251b3679e156ce7e2d88c96b42d38044b57fc8acf8cef03eebbcc8611f286962"
       },
       {
         "evaluation_run_id": "evaluation-26970efa0474efb88c92e3d3",
@@ -3061,7 +3061,7 @@
         "evaluation_run_id": "evaluation-1102b480833b8592f5262f9d",
         "horizon_label": "20_sessions",
         "path": "runs/2026-11-04/long-term/evaluation-1102b480833b8592f5262f9d/20_sessions.json",
-        "sha256": "d890d7774b50413451236dc8930d1712b9f02c2e7f0f282b24763a0fd001208d"
+        "sha256": "6b6d925ad41497c9979bfe8d295e20d6163571ce7d0ac9567b659671309ff556"
       },
       {
         "evaluation_run_id": "evaluation-1102b480833b8592f5262f9d",
@@ -3109,7 +3109,7 @@
         "evaluation_run_id": "evaluation-3f9ff93466367541ebd09cfa",
         "horizon_label": "20_sessions",
         "path": "runs/2026-11-05/long-term/evaluation-3f9ff93466367541ebd09cfa/20_sessions.json",
-        "sha256": "321bba9b1936df1fed7ad07593bfd11d3225cc9e37d6f99f6641ad35825773e5"
+        "sha256": "7e0093b1002b29d9c394a1b42aea4ada21a24713cc6b6392d445b39de82a3fda"
       },
       {
         "evaluation_run_id": "evaluation-3f9ff93466367541ebd09cfa",
@@ -3157,7 +3157,7 @@
         "evaluation_run_id": "evaluation-85fe8775537b4868a2b43b30",
         "horizon_label": "20_sessions",
         "path": "runs/2026-11-06/long-term/evaluation-85fe8775537b4868a2b43b30/20_sessions.json",
-        "sha256": "10f9b76ed1b2c64a931b55b2d9f9b5fa47f38db1fa81875d0048757fad26bbe9"
+        "sha256": "ec02027c82d6ec54ef71c5ba6d1bb833e993fc634509c198f113fbed3bedaa9d"
       },
       {
         "evaluation_run_id": "evaluation-85fe8775537b4868a2b43b30",
@@ -3277,13 +3277,13 @@
         "evaluation_run_id": "evaluation-da8c26e979abe6c1bb67c675",
         "horizon_label": "1_session",
         "path": "runs/2026-11-17/trading/evaluation-da8c26e979abe6c1bb67c675/1_session.json",
-        "sha256": "98c3b95083346d7fe25b947fb41dea520c1888cd07ce0e90578b7acdc564ce08"
+        "sha256": "1d63fb9e24986a55a5ca0fd879a0229d60bc315f58303bb550d3295b94266cc5"
       },
       {
         "evaluation_run_id": "evaluation-da8c26e979abe6c1bb67c675",
         "horizon_label": "5_sessions",
         "path": "runs/2026-11-17/trading/evaluation-da8c26e979abe6c1bb67c675/5_sessions.json",
-        "sha256": "87a5478312a3d2df0ab5cc0d7ef3ef37d7dac3c1c707191682d0541f339011c4"
+        "sha256": "24fe9576ad39bdcf013c77f50f62597ad5a591517c546eb8afafa1a017a400ea"
       },
       {
         "evaluation_run_id": "evaluation-da8c26e979abe6c1bb67c675",
@@ -3517,13 +3517,13 @@
         "evaluation_run_id": "evaluation-5ef069b74bc0fa9806ac32bb",
         "horizon_label": "1_session",
         "path": "runs/2026-11-24/trading/evaluation-5ef069b74bc0fa9806ac32bb/1_session.json",
-        "sha256": "cf522cd7dcbb5e079245d596c3992a910571001ea153fd81f22dfae77ef85201"
+        "sha256": "7d5c2d286d502f0716a7ff042dab5d2a998224dbdc8d6820740d8870645ddb11"
       },
       {
         "evaluation_run_id": "evaluation-5ef069b74bc0fa9806ac32bb",
         "horizon_label": "5_sessions",
         "path": "runs/2026-11-24/trading/evaluation-5ef069b74bc0fa9806ac32bb/5_sessions.json",
-        "sha256": "2e473873b1a9412fa42897283c0a74d0901a8ae12ea2cef9ecf7883053d9348a"
+        "sha256": "359338098db517f1641c52dd9383ccbfa755fba1f7424957f1e21ebf25af5320"
       },
       {
         "evaluation_run_id": "evaluation-5ef069b74bc0fa9806ac32bb",
@@ -3757,7 +3757,7 @@
         "evaluation_run_id": "evaluation-2f89a4132df3bf6da8221358",
         "horizon_label": "1_session",
         "path": "runs/2026-12-01/trading/evaluation-2f89a4132df3bf6da8221358/1_session.json",
-        "sha256": "cf73f01a7e5a979e64b1c16fbbec4123bc5d32aa0f9c756c3c8e348e166854f4"
+        "sha256": "24dbba8e6fb5b14f8566b865d7ca784b9fcf360f2e441dd0fa92aa932f777940"
       },
       {
         "evaluation_run_id": "evaluation-2f89a4132df3bf6da8221358",
@@ -3805,7 +3805,7 @@
         "evaluation_run_id": "evaluation-d7158924e1bd1f12e044dbea",
         "horizon_label": "1_session",
         "path": "runs/2026-12-02/trading/evaluation-d7158924e1bd1f12e044dbea/1_session.json",
-        "sha256": "bb040512b958a9501eb8df6398f483930e083695355c69a110d6927ee8be57b2"
+        "sha256": "a6d229e2131d7711fd69a0e5e73e795cde0014139fd2d169d2f211e3deb7f92d"
       },
       {
         "evaluation_run_id": "evaluation-d7158924e1bd1f12e044dbea",
@@ -3896,6 +3896,54 @@
         "horizon_label": "252_sessions",
         "path": "runs/2026-12-04/long-term/evaluation-565c5eec1f9bc56e7b233f16/252_sessions.json",
         "sha256": "82854e2dc06a9f7cfbd2d49108dd5f251326c422e2a87ae30bc95f837813d0c3"
+      },
+      {
+        "evaluation_run_id": "evaluation-743799a30f2b30009b4313e4",
+        "horizon_label": "1_session",
+        "path": "runs/2026-12-07/trading/evaluation-743799a30f2b30009b4313e4/1_session.json",
+        "sha256": "51d43d29fd00b74ea3e05d72076c5eff402eecf8c7b51b67d989d535430b9fc6"
+      },
+      {
+        "evaluation_run_id": "evaluation-743799a30f2b30009b4313e4",
+        "horizon_label": "5_sessions",
+        "path": "runs/2026-12-07/trading/evaluation-743799a30f2b30009b4313e4/5_sessions.json",
+        "sha256": "a0fc7b77c0ac723547c432413a0863902a637a2acb8c77f6c233016daaaa6ec3"
+      },
+      {
+        "evaluation_run_id": "evaluation-743799a30f2b30009b4313e4",
+        "horizon_label": "20_sessions",
+        "path": "runs/2026-12-07/trading/evaluation-743799a30f2b30009b4313e4/20_sessions.json",
+        "sha256": "ca69a02f9494aed8e8dcba88e16957edcf291ed6077fd73e4d2e90baba3c51d2"
+      },
+      {
+        "evaluation_run_id": "evaluation-743799a30f2b30009b4313e4",
+        "horizon_label": "60_sessions",
+        "path": "runs/2026-12-07/trading/evaluation-743799a30f2b30009b4313e4/60_sessions.json",
+        "sha256": "4383be06d20b099215ea38c56e5acc6e300cf92ac877fdef60acf402d2930de1"
+      },
+      {
+        "evaluation_run_id": "evaluation-d4c7820797806835b854ad91",
+        "horizon_label": "20_sessions",
+        "path": "runs/2026-12-07/long-term/evaluation-d4c7820797806835b854ad91/20_sessions.json",
+        "sha256": "bd551e6b26ce06bf53b3b6aaaae15da308f8776e901bea5b6fb71d11581ac430"
+      },
+      {
+        "evaluation_run_id": "evaluation-d4c7820797806835b854ad91",
+        "horizon_label": "60_sessions",
+        "path": "runs/2026-12-07/long-term/evaluation-d4c7820797806835b854ad91/60_sessions.json",
+        "sha256": "f4798843869b7b6b282b35a4a0bc1d1e095f75f3d69e1deab23852dc29a7b6d0"
+      },
+      {
+        "evaluation_run_id": "evaluation-d4c7820797806835b854ad91",
+        "horizon_label": "126_sessions",
+        "path": "runs/2026-12-07/long-term/evaluation-d4c7820797806835b854ad91/126_sessions.json",
+        "sha256": "f799cb7a54fa19bf987c2a309f0b0e544f5262522d297fafc0d92d6f0209d762"
+      },
+      {
+        "evaluation_run_id": "evaluation-d4c7820797806835b854ad91",
+        "horizon_label": "252_sessions",
+        "path": "runs/2026-12-07/long-term/evaluation-d4c7820797806835b854ad91/252_sessions.json",
+        "sha256": "4702b49b4fe85b1ee9e55be23b3c07040fb7ce2af7fcebac7b9d53564e6f8f0f"
       }
     ]
   },
@@ -3904,12 +3952,12 @@
     "included_in_frozen_v1": false,
     "status": "deferred_pending_license"
   },
-  "generated_at": "2026-12-04T06:10:08Z",
+  "generated_at": "2026-12-07T07:53:15Z",
   "groups": [
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "20_sessions",
         "sessions": 20
@@ -3979,7 +4027,7 @@
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "60_sessions",
         "sessions": 60
@@ -4049,7 +4097,7 @@
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "126_sessions",
         "sessions": 126
@@ -4119,7 +4167,7 @@
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "252_sessions",
         "sessions": 252
@@ -4189,7 +4237,7 @@
     {
       "analysis_eligible_run_count": 1,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "1_session",
         "sessions": 1
@@ -4208,11 +4256,11 @@
       "provenance": "prospective",
       "ranking": {
         "final_rank_return_spearman_ic": {
-          "mean": 0.19951667236032716,
+          "mean": 0.19492921189180604,
           "run_count": 1
         },
         "score_return_spearman_ic": {
-          "mean": 0.1987510768956993,
+          "mean": 0.19430335680901298,
           "run_count": 1
         }
       },
@@ -4259,7 +4307,7 @@
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "5_sessions",
         "sessions": 5
@@ -4329,7 +4377,7 @@
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "20_sessions",
         "sessions": 20
@@ -4399,7 +4447,7 @@
     {
       "analysis_eligible_run_count": 0,
       "benchmark_methodology": "representative-benchmarks-v1",
-      "evaluation_run_count": 57,
+      "evaluation_run_count": 58,
       "horizon": {
         "label": "60_sessions",
         "sessions": 60
@@ -4474,33 +4522,34 @@
   },
   "lifecycle": {
     "analysis_eligible_horizon_runs": 1,
-    "evaluation_runs": 162,
-    "evaluations_with_selected_outcomes": 64,
-    "horizon_runs": 648,
-    "mature": 87429,
+    "evaluation_runs": 164,
+    "evaluations_with_selected_outcomes": 65,
+    "horizon_runs": 656,
+    "mature": 89590,
     "mature_awaiting_retrieval": 46570,
-    "mature_budget_deferred": 27926,
+    "mature_budget_deferred": 29237,
     "mature_failed": 46,
-    "mature_horizon_runs": 116,
-    "mature_pending": 74496,
-    "mature_priced": 12887,
-    "mature_unavailable": 0,
-    "not_mature": 211843,
+    "mature_horizon_runs": 119,
+    "mature_pending": 75807,
+    "mature_priced": 13736,
+    "mature_unavailable": 1,
+    "not_mature": 213246,
     "outcome_status_methodology": "cutoff-maturity-v1",
-    "partial_horizon_runs": 115,
+    "partial_horizon_runs": 118,
     "status_counts": {
-      "coherent_history_pending": 74496,
-      "not_due": 211843,
-      "priced": 12887,
+      "coherent_history_pending": 75807,
+      "missing_entry": 1,
+      "not_due": 213246,
+      "priced": 13736,
       "provider_error": 46
     },
-    "status_cutoff": "2026-12-04T06:10:08Z",
-    "total": 299272
+    "status_cutoff": "2026-12-07T07:53:15Z",
+    "total": 302836
   },
   "methodology": {
     "adjustment_basis_verified": true,
     "aggregation": "cross-sectional metrics are computed for every run; only analysis-eligible runs are aggregated",
-    "analysis_data_cutoff": "2026-12-04T06:10:08Z",
+    "analysis_data_cutoff": "2026-12-07T07:53:15Z",
     "analysis_eligibility": {
       "minimum_coverage_pct": 70.0,
       "minimum_valid_companies": 50,
@@ -4537,7 +4586,7 @@
     "return_label": "mean_local_return_pct",
     "return_methodology": "single-response-adjusted-close-v1",
     "score_ic": "Spearman correlation of recorded total score and forward return",
-    "selected_outcomes_hash": "f07675c13a7e23e8c1feedabf6e5d520d3ea830b740d0d43875b0037739b9f95"
+    "selected_outcomes_hash": "72be9bd8eddfe866e2ddde9153e80ddc7c8d838c9d8cdf0e0112e1c725ddb0c6"
   },
   "outcome_status_methodology": "cutoff-maturity-v1",
   "schema_version": 4,
