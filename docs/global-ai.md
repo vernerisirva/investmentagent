@@ -1,6 +1,6 @@
 # InvestmentAgent Global AI
 
-Generated: 2026-12-04 08:00 EET
+Generated: 2026-12-07 09:49 EET
 
 ## Latest Report
 
@@ -8,6 +8,6 @@ Generated: 2026-12-04 08:00 EET
 
 ## Dated Reports
 
-- [Global AI Top 5 2026-12-04](reports/global-ai/2026-12-04.html)
+- [Global AI Top 5 2026-12-07](reports/global-ai/2026-12-07.html)
 
 Reports are research triage only. Not financial advice.

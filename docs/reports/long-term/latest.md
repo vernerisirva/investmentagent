@@ -5,13 +5,13 @@
 _Longer-horizon candidates based on business quality, valuation, growth, balance sheet, and risk._
 
 ## Metadata
-- generated_at: 2026-12-04T06:07:27.835250+00:00
+- generated_at: 2026-12-07T07:50:24.764635+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
 - limit: 10
 - enrichment_limit: 30
-- enrichment: {'eligible_universe_size': 929, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 28, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 925, 'cache_misses': 4, 'cache_max_age_days': 45, 'eligible_companies': 929, 'cached_companies': 927, 'fresh_companies': 885, 'stale_companies': 42, 'missing_companies': 2, 'oldest_retrieved_at': '2026-10-19T05:06:51.088195Z', 'newest_retrieved_at': '2026-12-04T06:07:26.462473Z', 'country_coverage': {'SE': {'eligible': 731, 'cached': 731, 'fresh': 729, 'stale': 2, 'missing': 0}, 'FI': {'eligible': 198, 'cached': 196, 'fresh': 156, 'stale': 40, 'missing': 2}}}
+- enrichment: {'eligible_universe_size': 929, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 29, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 2, 'cache_max_age_days': 45, 'eligible_companies': 929, 'cached_companies': 928, 'fresh_companies': 828, 'stale_companies': 100, 'missing_companies': 1, 'oldest_retrieved_at': '2026-10-20T05:07:14.142962Z', 'newest_retrieved_at': '2026-12-07T07:50:24.124184Z', 'country_coverage': {'SE': {'eligible': 731, 'cached': 731, 'fresh': 689, 'stale': 42, 'missing': 0}, 'FI': {'eligible': 198, 'cached': 197, 'fresh': 139, 'stale': 58, 'missing': 1}}}
 - fundamentals_cache: {'enabled': True, 'max_age_days': 45}
 - include_first_north: True
 - min_market_cap: None
@@ -19,16 +19,16 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - sector: None
 - strategy: long-term
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-565c5eec1f9bc56e7b233f16', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-04T06:07:27.835250Z'}
+- evaluation: {'run_id': 'evaluation-d4c7820797806835b854ad91', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-07T07:50:24.764635Z'}
 
 ## Source Checks
 - nasdaq nordic live data: ok - universe coverage: total=937, SE=739, FI=198; STO/main_market=411, HEL/main_market=149, STO/first_north=328, HEL/first_north=49; source=https://api.nasdaq.com/api/nordic/screener/shares
-- fundamentals enrichment: ok - eligible=929; budget=30; selected=30; attempts=30; successful=28; cache coverage=927/929 (fresh=885, stale=42, missing=2); cache hits=925; cache misses=4; cutoff ties=1 (0 excluded)
-- finimpulse fundamentals: warning - 28/30 Finimpulse lookups parsed; valuation support 26/28; direct valuation 26/28; proxy inputs 26/28; missing valuation support 2/28
+- fundamentals enrichment: ok - eligible=929; budget=30; selected=30; attempts=30; successful=29; cache coverage=928/929 (fresh=828, stale=100, missing=1); cache hits=927; cache misses=2; cutoff ties=1 (0 excluded)
+- finimpulse fundamentals: warning - 29/30 Finimpulse lookups parsed; valuation support 27/29; direct valuation 26/29; proxy inputs 27/29; missing valuation support 2/29
 - eodhd fundamentals: warning - EODHD_API_KEY is not configured
-- valuation fallback: warning - 0/4 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
-- free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/6 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
-- valuation fallback: warning - 0/4 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: No successful Yahoo-style fundamentals lookups (0/6 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
+- valuation fallback: warning - 0/3 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
+- free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/3 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
+- valuation fallback: warning - 0/3 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: No successful Yahoo-style fundamentals lookups (0/3 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
 
 ## Watchlist
 
@@ -124,52 +124,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (GULD.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #3 Cityvarasto Oyj (CITYVA)
-
-`FI` | Nasdaq First North Growth Market Finland | `first_north`
-
-**What the company does:** Cityvarasto Oyj operates as a self-storage, van rental and moving service company in Finland. The company engages in owning, leasing, developing, and trading warehouses, commercial premises, workspaces, recreational and production facilities, residential properties, containers, land areas, and properties, as well as securities trading. It also rents self-storage, mesh, locker, and drive-up units, as well as storage containers and mailboxes; sells storage, packing, and protective products, such as cardboard boxes, packing materials, locks, moving boxes, moving blankets, protective covers, and moving kits; and offers customers reception services. In addition, the company is involved in short-term rental of vans and moving service business. Cityvarasto Oyj was incorporated in 1999 and is based in Vantaa, Finland.
-
-**Score:** 73.75
-**Data quality:** partial
-
-### Long-Term Conviction
-**Bucket:** Quality small-cap candidate
-**Thesis:** Cityvarasto Oyj has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
-
-| Component | Score | View |
-| --- | --- | --- |
-| Business quality | 5/5 | Strong - profitable business with a clear profile. |
-| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 4/5 | Healthy revenue growth of 13.0%. |
-| Balance sheet | 4/5 | Balance sheet looks conservative on available metrics. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
-| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
-
-### Reasons
-- Low P/E (11.5546)
-- Low P/B
-- Small market cap
-- First North listing
-- Gate tier: High-conviction candidate
-- Quality small-cap candidate
-- First North discovery opportunity
-- Positive operating margin
-- Revenue growth
-- Conservative balance sheet
-- Attractive valuation support
-- Business description available
-- Adequate liquidity
-
-### Risks
-- None provided.
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (CITYVA.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #4 Zinzino B (ZZ B)
+## #3 Zinzino B (ZZ B)
 
 `SE` | Nasdaq First North Growth Market Sweden | `first_north`
 
@@ -214,7 +169,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (ZZ-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #5 Lea Bank (LEA)
+## #4 Lea Bank (LEA)
 
 `SE` | Nasdaq First North Growth Market Sweden | `first_north`
 
@@ -258,7 +213,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (LEA.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #6 Saga Furs Oyj C (SAGCV)
+## #5 Saga Furs Oyj C (SAGCV)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
@@ -301,7 +256,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (SAGCV.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #7 Tecnotree Oyj (TEM1V)
+## #6 Tecnotree Oyj (TEM1V)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
@@ -344,7 +299,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (TEM1V.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #8 Besqab (BESQAB)
+## #7 Besqab (BESQAB)
 
 `SE` | Nasdaq Stockholm | `main_market`
 
@@ -386,7 +341,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (BESQAB.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #9 Bonava B (BONAV B)
+## #8 Bonava B (BONAV B)
 
 `SE` | Nasdaq Stockholm | `main_market`
 
@@ -428,7 +383,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (BONAV-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #10 Enity Holding (ENITY)
+## #9 Enity Holding (ENITY)
 
 `SE` | Nasdaq Stockholm | `main_market`
 
@@ -469,3 +424,45 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (ENITY.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #10 HKFoods Oyj A (HKFOODS)
+
+`FI` | Nasdaq Helsinki | `main_market`
+
+**What the company does:** HKFoods Oyj operates as a food company in Finland and Poland. The company produces, sells, and markets pork, beef, poultry, meat products, and ready and components meals; and processed meats and convenience food under the HK, Kariniemen, Via, Boltsi, Tamminen, and Kivikylän to retail, food service, industry, and export sectors. It also exports its products internationally. The company was formerly known as HKScan Oyj and changed its name to HKFoods Oyj in May 2024. HKFoods Oyj was founded in 1913 and is headquartered in Turku, Finland. HKFoods Oyj operates as a subsidiary of LSO Osuuskunta.
+
+**Score:** 60.25
+**Data quality:** partial
+
+### Long-Term Conviction
+**Bucket:** Quality small-cap candidate
+**Thesis:** HKFoods Oyj A has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
+
+| Component | Score | View |
+| --- | --- | --- |
+| Business quality | 4/5 | Good - profitable business with a clear profile. |
+| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
+| Growth | 3/5 | Modest revenue growth of 3.2%. |
+| Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
+| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
+| Risk | 4/5 | No specific risk flag surfaced in the current screen. |
+| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
+
+### Reasons
+- Low P/E (8.5)
+- Low P/B
+- Small market cap
+- Gate tier: High-conviction candidate
+- Quality small-cap candidate
+- Positive operating margin
+- Revenue growth
+- Attractive valuation support
+- Business description available
+- Adequate liquidity
+
+### Risks
+- None provided.
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (HKFOODS.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
