@@ -2,7 +2,7 @@
   "ledger_storage": {
     "layout": "report-date-partitions-v1",
     "legacy_seed_sha256": "11d9aab89e90ccffc68193cde135da82eafff94d2611eae1c97a19667c0ca5de",
-    "market_snapshot_count": 140,
+    "market_snapshot_count": 141,
     "market_snapshot_partitions": [
       {
         "as_of_date": "2026-05-15",
@@ -843,9 +843,15 @@
         "entries": 935,
         "path": "market-snapshots/2026/2026-12-07.json",
         "sha256": "1b5ba97b24d9f9164388c5e792a2db1e83097a40f0fdf624a439cc2ed42fd15d"
+      },
+      {
+        "as_of_date": "2026-12-08",
+        "entries": 934,
+        "path": "market-snapshots/2026/2026-12-08.json",
+        "sha256": "b5b38ff8354fb36b4738b8ca5f139d6ab093d62b66fb0f27e024e71f00dd79e1"
       }
     ],
-    "pick_count": 1630,
+    "pick_count": 1650,
     "pick_partitions": [
       {
         "entries": 20,
@@ -1391,7 +1397,7 @@
         "entries": 10,
         "path": "picks/2026/2026-09-15.json",
         "report_date": "2026-09-15",
-        "sha256": "964068035eb97e6663c7c5990e0a72ed44a519a6825edbc001ae87376f79f313"
+        "sha256": "27bd89821cf580a3b7851476421212a8b404c5d9a72479db002a14ea20976ba7"
       },
       {
         "entries": 10,
@@ -1625,7 +1631,7 @@
         "entries": 10,
         "path": "picks/2026/2026-11-10.json",
         "report_date": "2026-11-10",
-        "sha256": "0ed1b9dc67dc72e4a87ff45669d5edc2d1c7224ae8af822076cafd6754b29643"
+        "sha256": "97d740bfd3625c039a46565b32ecbd0f2dbf89cec45bfd1ca81ea650206c402b"
       },
       {
         "entries": 20,
@@ -1691,7 +1697,7 @@
         "entries": 20,
         "path": "picks/2026/2026-12-01.json",
         "report_date": "2026-12-01",
-        "sha256": "3da073ab9d2f1114c79b831a065161ac9d0853279c4ac0e1f59e3600c7cf6c92"
+        "sha256": "eafc6dbf0ec33363179e02fdc9ef433c2bb9629fda670f95ef83e0d3696b48a2"
       },
       {
         "entries": 20,
@@ -1709,10 +1715,16 @@
         "entries": 10,
         "path": "picks/2026/2026-12-07.json",
         "report_date": "2026-12-07",
-        "sha256": "b8c69ef9b0f78201bdbc495ab5cdd0637e621dec42028fa6f1423d1413b147cf"
+        "sha256": "3cdc69566ac30d755f526ea004072e378acfdd0571d421a09300c5796da71ae8"
+      },
+      {
+        "entries": 20,
+        "path": "picks/2026/2026-12-08.json",
+        "report_date": "2026-12-08",
+        "sha256": "aa5332489f65b8f2a6db2e032441c1f08e5d65b463d335cf35b852c2d655c85a"
       }
     ],
-    "reconstructed_sha256": "00ee198ac6ce8a7150a6ecb58f6ce07d731bcdc2b3ba897d6decf13bc87025fa",
+    "reconstructed_sha256": "6503dc6cdac202add21c65b8071a473e2c5c96af64a8cf2c3a2d535ee5047de4",
     "reconstruction": "picks are the pick partitions' picks concatenated in listed order; market_snapshots maps each listed as_of_date to its partition's market_snapshot"
   },
   "schema_version": 1
