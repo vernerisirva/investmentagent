@@ -5,13 +5,13 @@
 _Longer-horizon candidates based on business quality, valuation, growth, balance sheet, and risk._
 
 ## Metadata
-- generated_at: 2026-12-08T10:48:16.167825+00:00
+- generated_at: 2026-12-09T11:03:32.048708+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
 - limit: 10
 - enrichment_limit: 30
-- enrichment: {'eligible_universe_size': 928, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 29, 'cutoff_tie_count': 15, 'cutoff_tie_excluded': 14, 'cache_enabled': True, 'cache_hits': 926, 'cache_misses': 2, 'cache_max_age_days': 45, 'eligible_companies': 928, 'cached_companies': 927, 'fresh_companies': 874, 'stale_companies': 53, 'missing_companies': 1, 'oldest_retrieved_at': '2026-10-21T05:06:56.843933Z', 'newest_retrieved_at': '2026-12-08T10:48:15.735912Z', 'country_coverage': {'SE': {'eligible': 730, 'cached': 730, 'fresh': 703, 'stale': 27, 'missing': 0}, 'FI': {'eligible': 198, 'cached': 197, 'fresh': 171, 'stale': 26, 'missing': 1}}}
+- enrichment: {'eligible_universe_size': 929, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 28, 'cutoff_tie_count': 15, 'cutoff_tie_excluded': 14, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 2, 'cache_max_age_days': 45, 'eligible_companies': 929, 'cached_companies': 927, 'fresh_companies': 904, 'stale_companies': 23, 'missing_companies': 2, 'oldest_retrieved_at': '2026-10-22T05:07:24.194707Z', 'newest_retrieved_at': '2026-12-09T11:03:31.632149Z', 'country_coverage': {'SE': {'eligible': 730, 'cached': 730, 'fresh': 715, 'stale': 15, 'missing': 0}, 'FI': {'eligible': 199, 'cached': 197, 'fresh': 189, 'stale': 8, 'missing': 2}}}
 - fundamentals_cache: {'enabled': True, 'max_age_days': 45}
 - include_first_north: True
 - min_market_cap: None
@@ -19,16 +19,16 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - sector: None
 - strategy: long-term
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-6d055b834d2fcf5565cfa738', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-08T10:48:16.167825Z'}
+- evaluation: {'run_id': 'evaluation-bab69c4f01d7964493caa7f0', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-09T11:03:32.048708Z'}
 
 ## Source Checks
-- nasdaq nordic live data: ok - universe coverage: total=936, SE=738, FI=198; STO/main_market=411, HEL/main_market=149, STO/first_north=327, HEL/first_north=49; source=https://api.nasdaq.com/api/nordic/screener/shares
-- fundamentals enrichment: ok - eligible=928; budget=30; selected=30; attempts=30; successful=29; cache coverage=927/928 (fresh=874, stale=53, missing=1); cache hits=926; cache misses=2; cutoff ties=15 (14 excluded)
-- finimpulse fundamentals: warning - 29/30 Finimpulse lookups parsed; valuation support 29/29; direct valuation 28/29; proxy inputs 28/29; missing valuation support 0/29
+- nasdaq nordic live data: ok - universe coverage: total=937, SE=738, FI=199; STO/main_market=411, HEL/main_market=149, STO/first_north=327, HEL/first_north=50; source=https://api.nasdaq.com/api/nordic/screener/shares
+- fundamentals enrichment: ok - eligible=929; budget=30; selected=30; attempts=30; successful=28; cache coverage=927/929 (fresh=904, stale=23, missing=2); cache hits=927; cache misses=2; cutoff ties=15 (14 excluded)
+- finimpulse fundamentals: warning - 28/30 Finimpulse lookups parsed; valuation support 28/28; direct valuation 28/28; proxy inputs 26/28; missing valuation support 0/28
 - eodhd fundamentals: warning - EODHD_API_KEY is not configured
-- valuation fallback: warning - 0/1 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
-- free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/1 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
-- valuation fallback: warning - 0/1 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: No successful Yahoo-style fundamentals lookups (0/1 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
+- valuation fallback: warning - 0/2 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
+- free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/2 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
+- valuation fallback: warning - 0/2 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: No successful Yahoo-style fundamentals lookups (0/2 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
 
 ## Watchlist
 
@@ -98,7 +98,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
 | Growth | 4/5 | Healthy revenue growth of 8.1%. |
 | Balance sheet | 5/5 | Net cash and conservative debt/equity. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
+| Momentum | 2/5 | No medium-term price context is available. |
 | Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
@@ -382,49 +382,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (OUT1V.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #9 Oriola Oyj (ORIOLA)
-
-`FI` | Nasdaq Helsinki | `main_market`
-
-**What the company does:** Oriola Oyj engages in the wholesale of pharmaceuticals and health products in Sweden, Finland, and internationally. The company distributes vitamins, food and food supplements, sports nutrients, wound care, beauty, and makeup related products; vaccines; and over-the-counter products. In addition, it provides pharmaceutical logistics; special licensed medicine importing, dose dispensing, and research pharmacy services; and commercial data, clinical trial, regulatory affairs and quality, medical and scientific affairs, market access and tenders, real world evidence, sales support, medical translation, pharmacovigilance and medical information, and patient support services. Further, the company provides advisory services. It serves pharmaceutical companies, pharmacies, veterinarians, hospitals, healthcare providers, special stores, retailers, and e-commerce companies. The company was founded in 1907 and is headquartered in Espoo, Finland.
-
-**Score:** 62.25
-**Data quality:** partial
-
-### Long-Term Conviction
-**Bucket:** Quality small-cap candidate
-**Thesis:** Oriola Oyj has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
-
-| Component | Score | View |
-| --- | --- | --- |
-| Business quality | 4/5 | Good - profitable business with a clear profile. |
-| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 4/5 | Healthy revenue growth of 5.2%. |
-| Balance sheet | 4/5 | Balance sheet looks conservative on available metrics. |
-| Momentum | 2/5 | No medium-term price context is available. |
-| Risk | 1/5 | Speculative market signal; position sizing would matter. |
-| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
-
-### Reasons
-- Low P/E (6.96)
-- Net cash balance sheet
-- Small market cap
-- Gate tier: High-conviction candidate
-- Quality small-cap candidate
-- Positive operating margin
-- Revenue growth
-- Attractive valuation support
-- Business description available
-- Adequate liquidity
-
-### Risks
-- Speculative low-price share
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (ORIOLA.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #10 Saga Furs Oyj C (SAGCV)
+## #9 Saga Furs Oyj C (SAGCV)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
@@ -467,3 +425,47 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (SAGCV.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #10 Tecnotree Oyj (TEM1V)
+
+`FI` | Nasdaq Helsinki | `main_market`
+
+**What the company does:** Tecnotree Oyj provides telecommunication IT solutions for charging, billing, customer care, and messaging and content services in Europe, the Americas, the Middle East, Africa, and the Asia Pacific. The company offers digital products, including digital customer lifecycle manager, digital enterprise manager, digital task management, digital mylife dashboard, digital voice of the customer, digital loyalty manager, digital order management, digital resource management, stock distribution management, digital catalogue management, digital online charging system, digital wholesale billing system, digital accelerator platform, digital business and operations dashboard, artificial intelligence and machine learning engine, digital partner management system, and digital subscription management system. It also provides business solutions, such as DiWa, a financial services platform which allows the launch of payment features like P2P transfer, automatic top-ups, and bill payments. In addition, the company offers services, such as configuration, installation, and testing services, as well as maintenance and management services. Tecnotree Oyj was founded in 1978 and is headquartered in Espoo, Finland.
+
+**Score:** 61.25
+**Data quality:** partial
+
+### Long-Term Conviction
+**Bucket:** Fundamental watchlist candidate
+**Thesis:** Tecnotree Oyj has enough fundamental evidence for manual research, but at least one proof gap should be checked before it becomes a high-priority idea.
+
+| Component | Score | View |
+| --- | --- | --- |
+| Business quality | 5/5 | Strong - profitable business with a clear profile. |
+| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
+| Growth | 4/5 | Healthy revenue growth of 8.6%. |
+| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
+| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
+| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
+| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
+
+### Reasons
+- Low P/E (11.8571)
+- Low P/B
+- Net cash balance sheet
+- Small market cap
+- Gate tier: High-conviction candidate
+- Fundamental watchlist candidate
+- Positive operating margin
+- Revenue growth
+- Conservative balance sheet
+- Attractive valuation support
+- Business description available
+
+### Risks
+- Low live turnover
+- Thin liquidity
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (TEM1V.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
