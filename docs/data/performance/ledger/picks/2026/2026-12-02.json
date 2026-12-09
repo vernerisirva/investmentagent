@@ -81,11 +81,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -0.57,
+          "currency": "EUR",
+          "excess_return_pct": 4.19,
+          "price": 14.3,
+          "return_pct": 3.62,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -206,11 +209,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -0.57,
+          "currency": "EUR",
+          "excess_return_pct": 2.15,
+          "price": 2.57,
+          "return_pct": 1.58,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -330,11 +336,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -0.57,
+          "currency": "EUR",
+          "excess_return_pct": -0.55,
+          "price": 7.06,
+          "return_pct": -1.12,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -454,11 +463,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -104.26,
+          "price": 25.2,
+          "return_pct": 3.28,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -576,11 +588,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -110.73,
+          "price": 7.58,
+          "return_pct": -3.19,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -700,11 +715,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -106.22,
+          "price": 38.5,
+          "return_pct": 1.32,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -825,11 +843,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -107.66,
+          "price": 84.3,
+          "return_pct": -0.12,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -949,11 +970,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -102.54,
+          "price": 14.7,
+          "return_pct": 5.0,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1074,11 +1098,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -106.59,
+          "price": 12.7,
+          "return_pct": 0.95,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1201,11 +1228,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -102.19,
+          "price": 122.1,
+          "return_pct": 5.35,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1272,11 +1302,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -0.57,
+          "currency": "EUR",
+          "excess_return_pct": -0.71,
+          "price": 16.2,
+          "return_pct": -1.28,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1331,11 +1364,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -0.57,
+          "currency": "EUR",
+          "excess_return_pct": -5.07,
+          "price": 23.08,
+          "return_pct": -5.64,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1390,11 +1426,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight FI market",
+          "benchmark_return_pct": -0.57,
+          "currency": "EUR",
+          "excess_return_pct": -0.61,
+          "price": 3.338,
+          "return_pct": -1.18,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1449,11 +1488,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -104.96,
+          "price": 35.8,
+          "return_pct": 2.58,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1508,11 +1550,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -127.95,
+          "price": 1.092,
+          "return_pct": -20.41,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1569,11 +1614,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -106.22,
+          "price": 38.5,
+          "return_pct": 1.32,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1628,11 +1676,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -111.32,
+          "price": 22.9,
+          "return_pct": -3.78,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1689,11 +1740,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -100.8,
+          "price": 4.99,
+          "return_pct": 6.74,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1750,11 +1804,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -99.93,
+          "price": 31.1,
+          "return_pct": 7.61,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,
@@ -1810,11 +1867,14 @@
           "status": "not_due"
         },
         "5d": {
-          "as_of_date": null,
-          "currency": null,
-          "price": null,
-          "return_pct": null,
-          "status": "not_due"
+          "as_of_date": "2026-12-09",
+          "benchmark_label": "Equal-weight SE market",
+          "benchmark_return_pct": 107.54,
+          "currency": "SEK",
+          "excess_return_pct": -100.81,
+          "price": 72.2,
+          "return_pct": 6.73,
+          "status": "priced"
         },
         "60d": {
           "as_of_date": null,

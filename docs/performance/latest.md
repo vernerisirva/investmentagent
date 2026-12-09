@@ -4,16 +4,16 @@
 
 > LEGACY_NON_AUTHORITATIVE: Performance v1 benchmark values are retained for historical reference, not InvestmentAgent validation evidence. They are not comparable with representative-benchmarks-v1.
 
-Generated: 2026-12-08 12:46 EET
+Generated: 2026-12-09 13:02 EET
 
 ## Market Context
 
-- Latest snapshot: 2026-12-08
+- Latest snapshot: 2026-12-09
 - Market tone: Mixed / quiet
-- Companies tracked: 934
-- Large positive movers: 26
-- Sharp selloffs: 29
-- Active turnover signals: 378
+- Companies tracked: 935
+- Large positive movers: 20
+- Sharp selloffs: 22
+- Active turnover signals: 399
 
 ## Trading Ideas
 
@@ -21,8 +21,8 @@ Generated: 2026-12-08 12:46 EET
 
 | Horizon | Completed | Hit Rate | Average Return | Median Return |
 | --- | ---: | ---: | ---: | ---: |
-| 1d | 162 | 46.9% | +0.46% | 0% |
-| 5d | 145 | 57.2% | +1.67% | +0.81% |
+| 1d | 172 | 47.1% | +0.43% | 0% |
+| 5d | 155 | 56.8% | +1.51% | +0.81% |
 | 20d | 119 | 42% | -0.62% | -1.73% |
 | 60d | 60 | 41.7% | -6.35% | -6.03% |
 
@@ -30,8 +30,8 @@ Generated: 2026-12-08 12:46 EET
 
 | Horizon | Worst Return | Loss Rate | Large Losers | Volatility | Benchmark | Excess Return | Excess Hit Rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | -15.56% | 35.2% | 2 | 3.83% | +1.11% | -1% | 36.9% |
-| 5d | -57.02% | 42.1% | 7 | 10.48% | +13.94% | -13.35% | 38.1% |
+| 1d | -15.56% | 36% | 2 | 3.76% | +1.01% | -0.91% | 38.6% |
+| 5d | -57.02% | 42.6% | 8 | 10.35% | +19.26% | -18.79% | 34.8% |
 | 20d | -81.3% | 57.1% | 17 | 19.9% | +10.74% | -16.04% | 30.4% |
 | 60d | -85.26% | 58.3% | 25 | 29.91% | +17.52% | -23.88% | 23.3% |
 
@@ -55,26 +55,26 @@ Generated: 2026-12-08 12:46 EET
 
 | Signal | Observations | Average Return | Hit Rate |
 | --- | ---: | ---: | ---: |
-| Reason: Trading strategy adjustment applied | 141 | -1.73% | 48.2% |
-| Reason: High live turnover | 127 | -2.11% | 48.8% |
-| Country: SE | 116 | -0.1% | 54.3% |
-| Segment: Main market | 84 | +0.8% | 48.8% |
-| Segment: First north | 78 | -2.45% | 50% |
-| Country: FI | 46 | -2.44% | 37% |
+| Reason: Trading strategy adjustment applied | 161 | -1.56% | 48.4% |
+| Reason: High live turnover | 146 | -1.93% | 48.6% |
+| Country: SE | 130 | -0.03% | 56.2% |
+| Segment: Main market | 98 | +0.45% | 48% |
+| Segment: First north | 84 | -2.09% | 51.2% |
+| Country: FI | 52 | -2.47% | 32.7% |
 | Reason: Live price available from Nasdaq Nordic | 40 | +8.61% | 60% |
 | Reason: Small market cap | 36 | +8.02% | 61.1% |
 | Reason: First North listing | 33 | +7.36% | 60.6% |
-| Reason: Moderate live turnover | 12 | +5.19% | 41.7% |
+| Reason: Moderate live turnover | 13 | +5.31% | 46.2% |
 | Reason: Positive intraday momentum (+5.12%) | 2 | +6.59% | 100% |
 | Reason: Positive intraday momentum (+5.2%) | 1 | +14.25% | 100% |
 
 ### Trading Learning Suggestions
 
-- Reason: Trading strategy adjustment applied has produced a negative average return of -1.73% across 141 completed observations. Review whether its scoring weight should change.
-- Reason: High live turnover has produced a negative average return of -2.11% across 127 completed observations. Review whether its scoring weight should change.
-- Country: SE has produced a negative average return of -0.1% across 116 completed observations. Review whether its scoring weight should change.
-- Segment: Main market has produced a positive average return of +0.8% across 84 completed observations. Review whether its scoring weight should change.
-- Segment: First north has produced a negative average return of -2.45% across 78 completed observations. Review whether its scoring weight should change.
+- Reason: Trading strategy adjustment applied has produced a negative average return of -1.56% across 161 completed observations. Review whether its scoring weight should change.
+- Reason: High live turnover has produced a negative average return of -1.93% across 146 completed observations. Review whether its scoring weight should change.
+- Country: SE has produced a negative average return of -0.03% across 130 completed observations. Review whether its scoring weight should change.
+- Segment: Main market has produced a positive average return of +0.45% across 98 completed observations. Review whether its scoring weight should change.
+- Segment: First north has produced a negative average return of -2.09% across 84 completed observations. Review whether its scoring weight should change.
 
 ## Long-Term Research Candidates
 
@@ -84,23 +84,23 @@ _Only high-conviction and fundamental watchlist names count here._
 
 | Horizon | Completed | Hit Rate | Average Return | Median Return |
 | --- | ---: | ---: | ---: | ---: |
-| 1d | 671 | 42.9% | -0.04% | 0% |
-| 5d | 611 | 41.2% | -0.27% | -0.36% |
+| 1d | 681 | 42.7% | -0.04% | 0% |
+| 5d | 621 | 41.7% | -0.24% | -0.34% |
 | 20d | 500 | 38% | -1.42% | -1.34% |
-| 60d | 151 | 38.4% | -2.84% | -1.24% |
+| 60d | 161 | 39.8% | -2.6% | -1.19% |
 
 ### Risk And Benchmark
 
 | Horizon | Worst Return | Loss Rate | Large Losers | Volatility | Benchmark | Excess Return | Excess Hit Rate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1d | -14.76% | 46.2% | 3 | 2.05% | +1.33% | -1.37% | 46.5% |
-| 5d | -24.05% | 53% | 11 | 4.27% | +1.79% | -2.06% | 48.6% |
+| 1d | -14.76% | 46.4% | 3 | 2.04% | +1.31% | -1.35% | 46.5% |
+| 5d | -24.05% | 52.7% | 11 | 4.25% | +2.97% | -3.21% | 48.1% |
 | 20d | -27% | 61.2% | 45 | 7.41% | +2.97% | -4.39% | 47.8% |
-| 60d | -43.63% | 60.3% | 30 | 16.76% | +2.38% | -5.22% | 41.7% |
+| 60d | -43.63% | 59% | 32 | 17.11% | +4.12% | -6.73% | 40.4% |
 
 ### Best Long-Term Research Picks
 
-- **Surgical Science Sweden (SUS)** - 60d return **+44.82%** ([report](../reports/long-term/2026-09-15.html))
+- **Surgical Science Sweden (SUS)** - 60d return **+44.92%** ([report](../reports/long-term/2026-09-16.html))
 - **Avtech Sweden B (AVT B)** - 5d return **+34.23%** ([report](../reports/long-term/2026-10-28.html))
 - **Humble Group (HUMBLE)** - 60d return **+25.86%** ([report](../reports/long-term/2026-09-14.html))
 - **Ratos B (RATO B)** - 60d return **+18.42%** ([report](../reports/long-term/2026-09-09.html))
@@ -118,26 +118,26 @@ _Only high-conviction and fundamental watchlist names count here._
 
 | Signal | Observations | Average Return | Hit Rate |
 | --- | ---: | ---: | ---: |
-| Gate severe proof gaps: 0 | 691 | -1.11% | 42.1% |
-| Quality: Business description available | 691 | -1.11% | 42.1% |
-| Quality: Positive operating margin | 691 | -1.11% | 42.1% |
-| Reason: Business description available | 691 | -1.11% | 42.1% |
-| Reason: Positive operating margin | 691 | -1.11% | 42.1% |
-| Gate: High-conviction candidate | 690 | -1.1% | 42.2% |
-| Reason: Gate tier: High-conviction candidate | 690 | -1.1% | 42.2% |
-| Valuation proxy: Pe ratio | 684 | -1.18% | 41.7% |
-| Quality: Revenue growth | 653 | -1% | 43.5% |
-| Reason: Revenue growth | 653 | -1% | 43.5% |
-| Quality: Attractive valuation | 596 | -2.42% | 36.2% |
-| Reason: Attractive valuation support | 596 | -2.42% | 36.2% |
+| Gate severe proof gaps: 0 | 711 | -1.06% | 42.6% |
+| Quality: Business description available | 711 | -1.06% | 42.6% |
+| Quality: Positive operating margin | 711 | -1.06% | 42.6% |
+| Reason: Business description available | 711 | -1.06% | 42.6% |
+| Reason: Positive operating margin | 711 | -1.06% | 42.6% |
+| Gate: High-conviction candidate | 710 | -1.04% | 42.7% |
+| Reason: Gate tier: High-conviction candidate | 710 | -1.04% | 42.7% |
+| Valuation proxy: Pe ratio | 704 | -1.12% | 42.2% |
+| Quality: Revenue growth | 673 | -0.95% | 44% |
+| Reason: Revenue growth | 673 | -0.95% | 44% |
+| Quality: Attractive valuation | 616 | -2.37% | 37% |
+| Reason: Attractive valuation support | 616 | -2.37% | 37% |
 
 ### Long-Term Research Learning Suggestions
 
-- Gate severe proof gaps: 0 has produced a negative average return of -1.11% across 691 completed observations. Review whether its scoring weight should change.
-- Quality: Business description available has produced a negative average return of -1.11% across 691 completed observations. Review whether its scoring weight should change.
-- Quality: Positive operating margin has produced a negative average return of -1.11% across 691 completed observations. Review whether its scoring weight should change.
-- Reason: Business description available has produced a negative average return of -1.11% across 691 completed observations. Review whether its scoring weight should change.
-- Reason: Positive operating margin has produced a negative average return of -1.11% across 691 completed observations. Review whether its scoring weight should change.
+- Gate severe proof gaps: 0 has produced a negative average return of -1.06% across 711 completed observations. Review whether its scoring weight should change.
+- Quality: Business description available has produced a negative average return of -1.06% across 711 completed observations. Review whether its scoring weight should change.
+- Quality: Positive operating margin has produced a negative average return of -1.06% across 711 completed observations. Review whether its scoring weight should change.
+- Reason: Business description available has produced a negative average return of -1.06% across 711 completed observations. Review whether its scoring weight should change.
+- Reason: Positive operating margin has produced a negative average return of -1.06% across 711 completed observations. Review whether its scoring weight should change.
 
 ## Speculative Monitors
 
