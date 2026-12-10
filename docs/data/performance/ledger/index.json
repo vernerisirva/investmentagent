@@ -2,7 +2,7 @@
   "ledger_storage": {
     "layout": "report-date-partitions-v1",
     "legacy_seed_sha256": "11d9aab89e90ccffc68193cde135da82eafff94d2611eae1c97a19667c0ca5de",
-    "market_snapshot_count": 142,
+    "market_snapshot_count": 143,
     "market_snapshot_partitions": [
       {
         "as_of_date": "2026-05-15",
@@ -855,9 +855,15 @@
         "entries": 935,
         "path": "market-snapshots/2026/2026-12-09.json",
         "sha256": "b418b25edfbffcf94b42215f81212cc3d6351111b5e6a2610c13dcc6c781dbb5"
+      },
+      {
+        "as_of_date": "2026-12-10",
+        "entries": 935,
+        "path": "market-snapshots/2026/2026-12-10.json",
+        "sha256": "10b9ad58efc9c6fbbeef27b15195ae7a4d95322d22959fb695a1db20acd2b955"
       }
     ],
-    "pick_count": 1670,
+    "pick_count": 1690,
     "pick_partitions": [
       {
         "entries": 20,
@@ -1415,7 +1421,7 @@
         "entries": 10,
         "path": "picks/2026/2026-09-17.json",
         "report_date": "2026-09-17",
-        "sha256": "1521be4c3af930c2c8230c496453a661d280e3f81f14c501fd9741b6c9330661"
+        "sha256": "2babae5f48f398afeae66f3b14e5c481e4f8f0ff01edaece6e2f6928528a58d7"
       },
       {
         "entries": 10,
@@ -1733,10 +1739,16 @@
         "entries": 20,
         "path": "picks/2026/2026-12-09.json",
         "report_date": "2026-12-09",
-        "sha256": "7c2e34be215f59957c30fac1fadbf480db960b770fcbb922133be32ccb222204"
+        "sha256": "3beb81184169129ef42df8aadb4def69654cdf36e41f37d2768f64fa51e89af9"
+      },
+      {
+        "entries": 20,
+        "path": "picks/2026/2026-12-10.json",
+        "report_date": "2026-12-10",
+        "sha256": "6f6d65210900d21903e4ccc3ee9d88be406d242c5fefa382fbe7f937fbe57e51"
       }
     ],
-    "reconstructed_sha256": "997506e54db992b3afda967545720feed392c5ffd630ff85b8a72e4c61bf348a",
+    "reconstructed_sha256": "35580ac2780a4a847e000cadca443020803d681aed3ca28d195206edbfc23796",
     "reconstruction": "picks are the pick partitions' picks concatenated in listed order; market_snapshots maps each listed as_of_date to its partition's market_snapshot"
   },
   "schema_version": 1
