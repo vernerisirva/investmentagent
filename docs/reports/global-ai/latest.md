@@ -5,7 +5,7 @@
 _Long-term AI candidates ranked by valuation discipline, quality, growth, AI relevance, and risk._
 
 ## Metadata
-- generated_at: 2026-12-09 13:02 EET
+- generated_at: 2026-12-10 16:16 EET
 - report_type: global-ai
 - limit: 5
 - universe_size: 12
@@ -21,13 +21,36 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 
 ## Top 5 Global AI Candidates
 
-### #1 Alphabet (GOOGL)
+### #1 Oracle (ORCL)
+`US` | NYSE | `Cloud AI platform`
+
+**AI thesis:** Cloud infrastructure expansion and database footprint create enterprise AI infrastructure exposure.
+**Score:** 76
+**Valuation:** P/E 14.8505; P/B 4.85962
+**Quality:** Operating margin 34.3%; debt/equity 0.0367
+**Growth:** Revenue growth 29.6%
+**Data quality:** partial
+
+#### Reasons
+- reasonable P/E
+- profitable AI-exposed business
+- conservative balance sheet
+- strong revenue growth
+- direct AI infrastructure exposure
+
+#### Risks
+- None provided.
+
+#### Evidence
+- [Finimpulse fundamentals lookup (ORCL)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+### #2 Alphabet (GOOGL)
 `US` | NASDAQ | `Model/application platform`
 
 **AI thesis:** Owns frontier model research, search distribution, cloud AI infrastructure, and TPU compute capacity.
 **Score:** 67
 **Valuation:** P/E 14.9687; P/B 5.34336
-**Quality:** Operating margin 33.3%; debt/equity 0.2219
+**Quality:** Operating margin 33.3%; debt/equity 0.0014
 **Growth:** Revenue growth 24.7%
 **Data quality:** partial
 
@@ -44,13 +67,13 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 #### Evidence
 - [Finimpulse fundamentals lookup (GOOGL)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-### #2 Meta Platforms (META)
+### #3 Meta Platforms (META)
 `US` | NASDAQ | `Model/application platform`
 
 **AI thesis:** Large-scale AI infrastructure, recommendation systems, open model strategy, and advertising optimization.
 **Score:** 66
 **Valuation:** P/E 22.1983; P/B 6.19911
-**Quality:** Operating margin 37.8%; debt/equity 0.4216
+**Quality:** Operating margin 37.8%; debt/equity 0.0039
 **Growth:** Revenue growth 26.1%
 **Data quality:** partial
 
@@ -67,13 +90,13 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 #### Evidence
 - [Finimpulse fundamentals lookup (META)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-### #3 Microsoft (MSFT)
+### #4 Microsoft (MSFT)
 `US` | NASDAQ | `Cloud AI platform`
 
 **AI thesis:** Azure, Copilot, enterprise distribution, and model partnerships create broad AI monetization paths.
 **Score:** 64
-**Valuation:** P/E 24.691; P/B 7.4676
-**Quality:** Operating margin 47.1%; debt/equity 0.2847
+**Valuation:** P/E 22.9915; P/B 7.23303
+**Quality:** Operating margin 47.1%; debt/equity 0.0013
 **Growth:** Revenue growth 18.8%
 **Data quality:** partial
 
@@ -90,48 +113,24 @@ _Long-term AI candidates ranked by valuation discipline, quality, growth, AI rel
 #### Evidence
 - [Finimpulse fundamentals lookup (MSFT)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-### #4 ASML Holding (ASML)
-`NL` | NASDAQ | `Semiconductor equipment`
+### #5 Adobe (ADBE)
+`US` | NASDAQ | `Enterprise AI software`
 
-**AI thesis:** Critical lithography supplier for advanced chips used in AI accelerators and high-performance computing.
-**Score:** 59
-**Valuation:** P/E 31.7158; P/B 1126.08
-**Quality:** Operating margin 38.5%; debt/equity 0.089
-**Growth:** Revenue growth 55.2%
+**AI thesis:** Creative Cloud and Document Cloud integrate generative AI into established professional workflows.
+**Score:** 60
+**Valuation:** P/E 12.0012; P/B 6.91661
+**Quality:** Operating margin 36.3%; debt/equity 0.0057
+**Growth:** Revenue growth 12.9%
 **Data quality:** partial
 
 #### Reasons
 - reasonable P/E
 - profitable AI-exposed business
 - conservative balance sheet
-- strong revenue growth
-- direct AI infrastructure exposure
+- enterprise AI software exposure
 
 #### Risks
-- valuation risk: high P/B
+- None provided.
 
 #### Evidence
-- [Finimpulse fundamentals lookup (ASML)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-### #5 Taiwan Semiconductor Manufacturing (TSM)
-`TW` | NYSE | `AI compute manufacturing`
-
-**AI thesis:** Leading advanced-node foundry behind many high-end AI chips and accelerators.
-**Score:** 59
-**Valuation:** P/E 23.1921; P/B 71.1874
-**Quality:** Operating margin 58.0%; debt/equity 0.1519
-**Growth:** Revenue growth 50.9%
-**Data quality:** partial
-
-#### Reasons
-- reasonable P/E
-- profitable AI-exposed business
-- conservative balance sheet
-- strong revenue growth
-- direct AI infrastructure exposure
-
-#### Risks
-- valuation risk: high P/B
-
-#### Evidence
-- [Finimpulse fundamentals lookup (TSM)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (ADBE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
