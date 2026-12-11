@@ -5,13 +5,13 @@
 _Longer-horizon candidates based on business quality, valuation, growth, balance sheet, and risk._
 
 ## Metadata
-- generated_at: 2026-12-10T14:18:02.739701+00:00
+- generated_at: 2026-12-11T14:52:22.881794+00:00
 - provider: live
 - fundamentals: finimpulse
 - countries: SE, FI
 - limit: 10
 - enrichment_limit: 30
-- enrichment: {'eligible_universe_size': 929, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 30, 'attempts': 30, 'successful_enrichments': 28, 'cutoff_tie_count': 2, 'cutoff_tie_excluded': 1, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 2, 'cache_max_age_days': 45, 'eligible_companies': 929, 'cached_companies': 927, 'fresh_companies': 920, 'stale_companies': 7, 'missing_companies': 2, 'oldest_retrieved_at': '2026-10-26T06:06:49.655206Z', 'newest_retrieved_at': '2026-12-10T14:18:02.248293Z', 'country_coverage': {'SE': {'eligible': 730, 'cached': 730, 'fresh': 723, 'stale': 7, 'missing': 0}, 'FI': {'eligible': 199, 'cached': 197, 'fresh': 197, 'stale': 0, 'missing': 2}}}
+- enrichment: {'eligible_universe_size': 929, 'enrichment_budget': 30, 'refresh_budget': 30, 'selected_candidates': 22, 'attempts': 22, 'successful_enrichments': 20, 'cutoff_tie_count': 1, 'cutoff_tie_excluded': 0, 'cache_enabled': True, 'cache_hits': 927, 'cache_misses': 2, 'cache_max_age_days': 45, 'eligible_companies': 929, 'cached_companies': 927, 'fresh_companies': 927, 'stale_companies': 0, 'missing_companies': 2, 'oldest_retrieved_at': '2026-10-28T06:06:11.098645Z', 'newest_retrieved_at': '2026-12-11T14:52:21.496648Z', 'country_coverage': {'SE': {'eligible': 730, 'cached': 730, 'fresh': 730, 'stale': 0, 'missing': 0}, 'FI': {'eligible': 199, 'cached': 197, 'fresh': 197, 'stale': 0, 'missing': 2}}}
 - fundamentals_cache: {'enabled': True, 'max_age_days': 45}
 - include_first_north: True
 - min_market_cap: None
@@ -19,12 +19,12 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - sector: None
 - strategy: long-term
 - min_country_counts: {'FI': 3}
-- evaluation: {'run_id': 'evaluation-ca93f5c17dcfdfbcd90648b8', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-10T14:18:02.739701Z'}
+- evaluation: {'run_id': 'evaluation-12a937ee8fe45c63ee08964b', 'scoring_model_version': 'nordic-ranking-v1', 'decision_at': '2026-12-11T14:52:22.881794Z'}
 
 ## Source Checks
-- nasdaq nordic live data: ok - universe coverage: total=937, SE=738, FI=199; STO/main_market=411, HEL/main_market=149, STO/first_north=327, HEL/first_north=50; source=https://api.nasdaq.com/api/nordic/screener/shares
-- fundamentals enrichment: ok - eligible=929; budget=30; selected=30; attempts=30; successful=28; cache coverage=927/929 (fresh=920, stale=7, missing=2); cache hits=927; cache misses=2; cutoff ties=2 (1 excluded)
-- finimpulse fundamentals: warning - 28/30 Finimpulse lookups parsed; valuation support 28/28; direct valuation 28/28; proxy inputs 27/28; missing valuation support 0/28
+- nasdaq nordic live data: ok - universe coverage: total=937, SE=738, FI=199; STO/main_market=412, HEL/main_market=149, STO/first_north=326, HEL/first_north=50; source=https://api.nasdaq.com/api/nordic/screener/shares
+- fundamentals enrichment: ok - eligible=929; budget=30; selected=22; attempts=22; successful=20; cache coverage=927/929 (fresh=927, stale=0, missing=2); cache hits=927; cache misses=2; cutoff ties=1 (0 excluded)
+- finimpulse fundamentals: warning - 20/22 Finimpulse lookups parsed; valuation support 20/20; direct valuation 20/20; proxy inputs 19/20; missing valuation support 0/20
 - eodhd fundamentals: warning - EODHD_API_KEY is not configured
 - valuation fallback: warning - 0/2 fallback lookups parsed; 0 fallback valuation enrichments; fallback source: EODHD_API_KEY is not configured
 - free fundamentals: warning - No successful Yahoo-style fundamentals lookups (0/2 Yahoo-style lookups parsed): HTTP Error 401: Unauthorized
@@ -188,7 +188,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
 | Growth | 4/5 | Healthy revenue growth of 7.7%. |
 | Balance sheet | 4/5 | Balance sheet looks conservative on available metrics. |
-| Momentum | 2/5 | No medium-term price context is available. |
+| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
 | Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
@@ -213,7 +213,50 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (LEA.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #5 Besqab (BESQAB)
+## #5 Traction  B (TRAC B)
+
+`SE` | Nasdaq Stockholm | `main_market`
+
+**What the company does:** AB Traction is a private equity firm specializing in distressed, middle market, later stage, mature, bridge, recapitalization, buyouts and PIPES investments. It invests in public and private companies. In private companies, the firm invests in turnaround projects, reconstructions, management buy-outs, and buy-ins. In public companies, it underwrites new share issues in companies. It does not focus on any specific industry and invests across all sectors. The firm typically invests in Sweden. The firm exits its investments through sale of equity. The firm makes balance sheet investments. AB Traction was founded in 1974 and is based in Stockholm, Sweden.
+
+**Score:** 67.25
+**Data quality:** partial
+
+### Long-Term Conviction
+**Bucket:** Fundamental watchlist candidate
+**Thesis:** Traction  B has enough fundamental evidence for manual research, but at least one proof gap should be checked before it becomes a high-priority idea.
+
+| Component | Score | View |
+| --- | --- | --- |
+| Business quality | 5/5 | Strong - profitable business with a clear profile. |
+| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
+| Growth | 1/5 | Revenue growth is not available. |
+| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
+| Momentum | 2/5 | No medium-term price context is available. |
+| Risk | 3/5 | No growth signal |
+| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
+
+### Reasons
+- Low P/E (7.22082)
+- Low P/B
+- Net cash balance sheet
+- Small market cap
+- Gate tier: High-conviction candidate
+- Fundamental watchlist candidate
+- Positive operating margin
+- Conservative balance sheet
+- Attractive valuation support
+- Business description available
+- Adequate liquidity
+
+### Risks
+- No growth signal
+
+### Evidence
+- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
+- [Finimpulse fundamentals lookup (TRAC-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+
+## #6 Besqab (BESQAB)
 
 `SE` | Nasdaq Stockholm | `main_market`
 
@@ -232,7 +275,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
 | Growth | 3/5 | Modest revenue growth of 3.5%. |
 | Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
-| Momentum | 2/5 | No medium-term price context is available. |
+| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
 | Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
@@ -255,7 +298,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (BESQAB.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #6 Bonava B (BONAV B)
+## #7 Bonava B (BONAV B)
 
 `SE` | Nasdaq Stockholm | `main_market`
 
@@ -297,31 +340,31 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (BONAV-B.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #7 Enity Holding (ENITY)
+## #8 Lindex Group Oyj (LINDEX)
 
-`SE` | Nasdaq Stockholm | `main_market`
+`FI` | Nasdaq Helsinki | `main_market`
 
-**What the company does:** Enity Holding AB (publ) operates as a mortgage bank to individuals and communities in Sweden, Norway, and Finland. The company cloud-based technology platform. It also offers mortgage products that include first and second charge mortgages and equity release loans, as well as savings accounts and deposit products. The company was formerly known as Bluestep Bank AB (publ) and changed its name to Enity Holding AB (publ) in December 2024. Enity Holding AB (publ) was incorporated in 2004 and is headquartered in Stockholm, Sweden.
+**What the company does:** Lindex Group Oyj engages in the retailing business in Finland and internationally. The company operates through Lindex and Stockmann segments. It also offers women's clothing, lingerie and underwear, children's clothing, and cosmetics and accessories. In addition, the company operates department stores; e-commerce, logistics centres, and production offices; and online store. Further, it operates department stores, which offer fashion, cosmetics, and home products. The company was formerly known as Stockmann Oyj Abp and changed its name to Lindex Group Oyj in March 2024. Lindex Group Oyj was founded in 1862 and is based in Helsinki, Finland.
 
 **Score:** 63.25
 **Data quality:** partial
 
 ### Long-Term Conviction
 **Bucket:** Quality small-cap candidate
-**Thesis:** Enity Holding has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
+**Thesis:** Lindex Group Oyj has multiple long-term quality signals for a small-cap research queue; verify valuation, reporting cadence, and liquidity before acting.
 
 | Component | Score | View |
 | --- | --- | --- |
-| Business quality | 5/5 | Strong - profitable business with a clear profile. |
+| Business quality | 4/5 | Good - profitable business with a clear profile. |
 | Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 5/5 | Strong revenue growth of 23.9%. |
+| Growth | 4/5 | Healthy revenue growth of 6.1%. |
 | Balance sheet | 3/5 | Debt/equity looks manageable on available data. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
+| Momentum | 2/5 | No medium-term price context is available. |
 | Risk | 4/5 | No specific risk flag surfaced in the current screen. |
 | Data confidence | 4/5 | Several fundamentals plus profile text are available. |
 
 ### Reasons
-- Low P/E (7.69535)
+- Low P/E (10.4375)
 - Low P/B
 - Small market cap
 - Gate tier: High-conviction candidate
@@ -337,9 +380,9 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (ENITY.ST)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
+- [Finimpulse fundamentals lookup (LINDEX.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #8 Outokumpu Oyj (OUT1V)
+## #9 Outokumpu Oyj (OUT1V)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
@@ -381,7 +424,7 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (OUT1V.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
 
-## #9 Oriola Oyj (ORIOLA)
+## #10 Oriola Oyj (ORIOLA)
 
 `FI` | Nasdaq Helsinki | `main_market`
 
@@ -422,47 +465,3 @@ _Longer-horizon candidates based on business quality, valuation, growth, balance
 ### Evidence
 - [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
 - [Finimpulse fundamentals lookup (ORIOLA.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)
-
-## #10 Saga Furs Oyj C (SAGCV)
-
-`FI` | Nasdaq Helsinki | `main_market`
-
-**What the company does:** Saga Furs Oyj operates an auction house furs in Finland. The company provides finnraccoon, fox, and mink furs on a global scale. It serves fur breeders and suppliers, clothing designers, manufacturers, and fashion houses. The company was formerly known as Turkistuottajat Oyj and changed its name to Saga Furs Oyj in October 2011. Saga Furs Oyj was incorporated in 1938 and is headquartered in Vantaa, Finland.
-
-**Score:** 61.25
-**Data quality:** partial
-
-### Long-Term Conviction
-**Bucket:** Fundamental watchlist candidate
-**Thesis:** Saga Furs Oyj C has enough fundamental evidence for manual research, but at least one proof gap should be checked before it becomes a high-priority idea.
-
-| Component | Score | View |
-| --- | --- | --- |
-| Business quality | 4/5 | Good - profitable business with a clear profile. |
-| Valuation | 5/5 | Attractive valuation on available P/E or P/B metrics. |
-| Growth | 5/5 | Strong revenue growth of 55.7%. |
-| Balance sheet | 5/5 | Net cash and conservative debt/equity. |
-| Momentum | 1/5 | Intraday move is not enough for a long-term thesis. |
-| Risk | 2/5 | Liquidity risk could make entry and exit difficult. |
-| Data confidence | 4/5 | Several fundamentals plus profile text are available. |
-
-### Reasons
-- Low P/E (6.4)
-- Low P/B
-- Net cash balance sheet
-- Small market cap
-- Gate tier: High-conviction candidate
-- Fundamental watchlist candidate
-- Positive operating margin
-- Revenue growth
-- Conservative balance sheet
-- Attractive valuation support
-- Business description available
-
-### Risks
-- Low live turnover
-- Thin liquidity
-
-### Evidence
-- [Nasdaq Nordic listing source](https://api.nasdaq.com/api/nordic/screener/shares) (nasdaq)
-- [Finimpulse fundamentals lookup (SAGCV.HE)](https://developers.finimpulse.com/v1/statistics/general/) (finimpulse)

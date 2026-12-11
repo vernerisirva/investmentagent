@@ -1,6 +1,6 @@
 # InvestmentAgent Daily Ideas
 
-Generated: 2026-12-10 16:16 EET
+Generated: 2026-12-11 16:51 EET
 
 ## Nordic Ideas
 
@@ -18,8 +18,8 @@ Generated: 2026-12-10 16:16 EET
 
 ## Dated Reports
 
-- [Trading Ideas 2026-12-10](reports/trading/2026-12-10.html)
-- [Long-Term Investment Ideas 2026-12-10](reports/long-term/2026-12-10.html)
-- [Global AI Top 5 2026-12-10](reports/global-ai/2026-12-10.html)
+- [Trading Ideas 2026-12-11](reports/trading/2026-12-11.html)
+- [Long-Term Investment Ideas 2026-12-11](reports/long-term/2026-12-11.html)
+- [Global AI Top 5 2026-12-11](reports/global-ai/2026-12-11.html)
 
 Reports are research triage only. Not financial advice.
