@@ -1,11 +1,11 @@
 # Performance v2: Internal Benchmarks
 
-Generated: 2026-12-10T14:20:12Z
+Generated: 2026-12-11T14:54:53Z
 Analysis methodology: fixed-decision-membership-v1
 Outcome status methodology: cutoff-maturity-v1
 Benchmark methodology: representative-benchmarks-v1
 Return methodology: single-response-adjusted-close-v1
-Analysis data cutoff: 2026-12-10T14:20:12Z
+Analysis data cutoff: 2026-12-11T14:54:53Z
 
 Gross adjusted-close returns use the existing coherent stock outcomes; spread, commissions and slippage are excluded.
 Primary: constraint-matched random selection, 1000 fixed draws.
@@ -51,21 +51,21 @@ Performance v1: LEGACY_NON_AUTHORITATIVE. Old v2 survivor benchmarks are not val
 
 | Strategy | Horizon | Evidence | Evaluations | Ranking eligible | Exact primary dates | Champion mean local excess vs random (%) | Challenger mean local excess (%) |
 | --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
-| long-term | 20_sessions | prospective | 61 | 1 | 0 | unavailable | unavailable |
+| long-term | 20_sessions | prospective | 62 | 1 | 0 | unavailable | unavailable |
 | long-term | 20_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| long-term | 60_sessions | prospective | 61 | 0 | 0 | unavailable | unavailable |
+| long-term | 60_sessions | prospective | 62 | 0 | 0 | unavailable | unavailable |
 | long-term | 60_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| long-term | 126_sessions | prospective | 61 | 0 | 0 | unavailable | unavailable |
+| long-term | 126_sessions | prospective | 62 | 0 | 0 | unavailable | unavailable |
 | long-term | 126_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| long-term | 252_sessions | prospective | 61 | 0 | 0 | unavailable | unavailable |
+| long-term | 252_sessions | prospective | 62 | 0 | 0 | unavailable | unavailable |
 | long-term | 252_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| trading | 1_session | prospective | 61 | 1 | 0 | unavailable | unavailable |
+| trading | 1_session | prospective | 62 | 1 | 0 | unavailable | unavailable |
 | trading | 1_session | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| trading | 5_sessions | prospective | 61 | 0 | 0 | unavailable | unavailable |
+| trading | 5_sessions | prospective | 62 | 0 | 0 | unavailable | unavailable |
 | trading | 5_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| trading | 20_sessions | prospective | 61 | 0 | 0 | unavailable | unavailable |
+| trading | 20_sessions | prospective | 62 | 0 | 0 | unavailable | unavailable |
 | trading | 20_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
-| trading | 60_sessions | prospective | 61 | 0 | 0 | unavailable | unavailable |
+| trading | 60_sessions | prospective | 62 | 0 | 0 | unavailable | unavailable |
 | trading | 60_sessions | retrospective | 24 | 0 | 0 | unavailable | unavailable |
 
 ## Fixed Portfolios and Coverage
@@ -2033,7 +2033,7 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 ### evaluation-48931e4017a6d7e52b4e8bd5 / 20_sessions / prospective
 
 Score IC: 0.02; rank IC: 0.03. Ranking eligible: True.
-Random complete draws: 299/1000; underlying coverage: 70.34%. Primary eligible: False.
+Random complete draws: 299/1000; underlying coverage: 71.01%. Primary eligible: False.
 - champion: 9/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.33%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -2045,13 +2045,13 @@ Random complete draws: 299/1000; underlying coverage: 70.34%. Primary eligible: 
 
 ### evaluation-48931e4017a6d7e52b4e8bd5 / 60_sessions / prospective
 
-Score IC: 0.10; rank IC: 0.08. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 9.89%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 32.13%; random percentile unavailable.
+Score IC: 0.03; rank IC: 0.02. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 11.69%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.46%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 32.13%; random percentile unavailable.
+- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.46%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2124,8 +2124,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-a0d27438a20d2f176079021c / 20_sessions / prospective
 
-Score IC: 0.02; rank IC: 0.03. Ranking eligible: False.
-Random complete draws: 177/1000; underlying coverage: 68.88%. Primary eligible: False.
+Score IC: 0.01; rank IC: 0.03. Ranking eligible: False.
+Random complete draws: 177/1000; underlying coverage: 69.55%. Primary eligible: False.
 - champion: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.30%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -2137,13 +2137,13 @@ Random complete draws: 177/1000; underlying coverage: 68.88%. Primary eligible: 
 
 ### evaluation-a0d27438a20d2f176079021c / 60_sessions / prospective
 
-Score IC: -0.01; rank IC: -0.02. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 7.98%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 32.27%; random percentile unavailable.
+Score IC: -0.07; rank IC: -0.06. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 9.78%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.56%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 32.27%; random percentile unavailable.
+- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.56%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2217,25 +2217,25 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 ### evaluation-a9bb708a3b811600e888b9b0 / 20_sessions / prospective
 
 Score IC: -0.00; rank IC: 0.01. Ranking eligible: False.
-Random complete draws: 112/1000; underlying coverage: 67.42%. Primary eligible: False.
-- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.58%; random percentile unavailable.
+Random complete draws: 140/1000; underlying coverage: 68.76%. Primary eligible: False.
+- champion: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.84%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.58%; random percentile unavailable.
+- challenger: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.84%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
 
 ### evaluation-a9bb708a3b811600e888b9b0 / 60_sessions / prospective
 
-Score IC: -0.03; rank IC: -0.03. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 6.85%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 39.98%; random percentile unavailable.
+Score IC: -0.08; rank IC: -0.06. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 8.65%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.74%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 39.98%; random percentile unavailable.
+- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.74%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2308,26 +2308,26 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-f68f1b28c4dc4ff12b36e887 / 20_sessions / prospective
 
-Score IC: -0.00; rank IC: 0.02. Ranking eligible: False.
-Random complete draws: 41/1000; underlying coverage: 65.17%. Primary eligible: False.
-- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.45%; random percentile unavailable.
+Score IC: 0.00; rank IC: 0.02. Ranking eligible: False.
+Random complete draws: 65/1000; underlying coverage: 66.97%. Primary eligible: False.
+- champion: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.07%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.45%; random percentile unavailable.
+- challenger: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.07%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
 
 ### evaluation-f68f1b28c4dc4ff12b36e887 / 60_sessions / prospective
 
-Score IC: 0.06; rank IC: 0.08. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 4.83%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 42.11%; random percentile unavailable.
+Score IC: -0.03; rank IC: -0.00. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 6.63%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.72%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 42.11%; random percentile unavailable.
+- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.72%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2401,25 +2401,25 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 ### evaluation-d738c9d7b584c14b2661ef3f / 20_sessions / prospective
 
 Score IC: -0.02; rank IC: -0.00. Ranking eligible: False.
-Random complete draws: 20/1000; underlying coverage: 62.92%. Primary eligible: False.
-- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.94%; random percentile unavailable.
+Random complete draws: 34/1000; underlying coverage: 64.72%. Primary eligible: False.
+- champion: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.06%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.94%; random percentile unavailable.
+- challenger: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.06%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
 
 ### evaluation-d738c9d7b584c14b2661ef3f / 60_sessions / prospective
 
-Score IC: -0.04; rank IC: -0.02. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 3.48%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 44.12%; random percentile unavailable.
+Score IC: -0.14; rank IC: -0.11. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 5.28%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.49%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 44.12%; random percentile unavailable.
+- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.49%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2492,26 +2492,26 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-604a6deec973b3e7678399d9 / 20_sessions / prospective
 
-Score IC: 0.01; rank IC: 0.03. Ranking eligible: False.
-Random complete draws: 11/1000; underlying coverage: 61.12%. Primary eligible: False.
-- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.45%; random percentile unavailable.
+Score IC: 0.00; rank IC: 0.02. Ranking eligible: False.
+Random complete draws: 16/1000; underlying coverage: 62.92%. Primary eligible: False.
+- champion: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.40%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.45%; random percentile unavailable.
+- challenger: 8/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.40%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
 
 ### evaluation-604a6deec973b3e7678399d9 / 60_sessions / prospective
 
-Score IC: -0.02; rank IC: -0.01. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 1.24%. Primary eligible: False.
-- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+Score IC: -0.28; rank IC: -0.26. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 3.03%. Primary eligible: False.
+- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -37.61%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -37.61%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2584,26 +2584,26 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-258a58a33bc1451525ba9ea8 / 20_sessions / prospective
 
-Score IC: 0.00; rank IC: 0.02. Ranking eligible: False.
-Random complete draws: 4/1000; underlying coverage: 59.55%. Primary eligible: False.
-- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.47%; random percentile unavailable.
+Score IC: -0.01; rank IC: 0.01. Ranking eligible: False.
+Random complete draws: 5/1000; underlying coverage: 61.35%. Primary eligible: False.
+- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.60%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.47%; random percentile unavailable.
+- challenger: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.60%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
 
 ### evaluation-258a58a33bc1451525ba9ea8 / 60_sessions / prospective
 
-Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
-- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+Score IC: -0.32; rank IC: -0.43. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 1.80%. Primary eligible: False.
+- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -38.98%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -38.98%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2676,13 +2676,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-226879fb5a3a9e765d8f76b6 / 20_sessions / prospective
 
-Score IC: -0.02; rank IC: 0.01. Ranking eligible: False.
-Random complete draws: 4/1000; underlying coverage: 57.75%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.83%; random percentile unavailable.
+Score IC: -0.03; rank IC: -0.00. Ranking eligible: False.
+Random complete draws: 4/1000; underlying coverage: 59.55%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -4.08%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.83%; random percentile unavailable.
+- challenger: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -4.08%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2768,13 +2768,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-29d8efa649ed107e6c7df92a / 20_sessions / prospective
 
-Score IC: 0.04; rank IC: 0.07. Ranking eligible: False.
-Random complete draws: 4/1000; underlying coverage: 56.57%. Primary eligible: False.
-- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.75%; random percentile unavailable.
+Score IC: 0.03; rank IC: 0.06. Ranking eligible: False.
+Random complete draws: 6/1000; underlying coverage: 58.36%. Primary eligible: False.
+- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.91%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.22%; random percentile unavailable.
+- challenger: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.63%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2860,13 +2860,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-fb353a663517142d9521d2d0 / 20_sessions / prospective
 
-Score IC: 0.02; rank IC: 0.04. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 54.77%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.36%; random percentile unavailable.
+Score IC: 0.00; rank IC: 0.03. Ranking eligible: False.
+Random complete draws: 1/1000; underlying coverage: 56.45%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -4.25%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.54%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.98%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -2952,13 +2952,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-7b1ffcd5210c551857f861f8 / 20_sessions / prospective
 
-Score IC: 0.02; rank IC: 0.05. Ranking eligible: False.
-Random complete draws: 1/1000; underlying coverage: 53.20%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 2.99%; random percentile unavailable.
+Score IC: 0.01; rank IC: 0.04. Ranking eligible: False.
+Random complete draws: 2/1000; underlying coverage: 54.99%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.50%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 4.84%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.48%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3044,13 +3044,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-6d571d30fdd53990ebbb64e0 / 20_sessions / prospective
 
-Score IC: 0.03; rank IC: 0.05. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 51.35%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.87%; random percentile unavailable.
+Score IC: 0.02; rank IC: 0.04. Ranking eligible: False.
+Random complete draws: 3/1000; underlying coverage: 53.14%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.83%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.56%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.02%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3136,13 +3136,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-d81fc48de3b84ec8427b6fed / 20_sessions / prospective
 
-Score IC: 0.09; rank IC: 0.11. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 49.83%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.61%; random percentile unavailable.
+Score IC: 0.08; rank IC: 0.09. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 51.62%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.11%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.42%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.79%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3228,13 +3228,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-255a47044c5aaa6be010ae7b / 20_sessions / prospective
 
-Score IC: 0.11; rank IC: 0.12. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 48.49%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.66%; random percentile unavailable.
+Score IC: 0.10; rank IC: 0.11. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 50.28%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.94%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.92%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.26%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3320,13 +3320,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-df3fddc5d2782d234ef661f5 / 20_sessions / prospective
 
-Score IC: 0.07; rank IC: 0.09. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 46.97%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.50%; random percentile unavailable.
+Score IC: 0.08; rank IC: 0.09. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 48.77%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.56%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.06%; random percentile unavailable.
+- challenger: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.93%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3412,13 +3412,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-052b0645d0e975911a561e97 / 20_sessions / prospective
 
-Score IC: 0.08; rank IC: 0.11. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 46.70%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.93%; random percentile unavailable.
+Score IC: 0.09; rank IC: 0.11. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 48.49%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.19%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.67%; random percentile unavailable.
+- challenger: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.02%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3504,13 +3504,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-44c0ff03d6ff8f6f1e595c12 / 20_sessions / prospective
 
-Score IC: 0.09; rank IC: 0.13. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 45.91%. Primary eligible: False.
-- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.55%; random percentile unavailable.
+Score IC: 0.10; rank IC: 0.13. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 47.70%. Primary eligible: False.
+- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.37%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 2.42%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.13%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3596,13 +3596,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-409f8cfd1eaed7722895e810 / 20_sessions / prospective
 
-Score IC: 0.10; rank IC: 0.15. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 45.41%. Primary eligible: False.
-- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.06%; random percentile unavailable.
+Score IC: 0.11; rank IC: 0.14. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 47.20%. Primary eligible: False.
+- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.28%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.28%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.39%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3688,13 +3688,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-8bbd7b13d652c1d248620530 / 20_sessions / prospective
 
-Score IC: 0.14; rank IC: 0.17. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 45.41%. Primary eligible: False.
-- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -4.88%; random percentile unavailable.
+Score IC: 0.15; rank IC: 0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 47.20%. Primary eligible: False.
+- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -5.99%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.36%; random percentile unavailable.
+- challenger: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.61%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3781,12 +3781,12 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 ### evaluation-968c69239a544b5ca566ace6 / 20_sessions / prospective
 
 Score IC: 0.15; rank IC: 0.17. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 43.51%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -5.62%; random percentile unavailable.
+Random complete draws: 0/1000; underlying coverage: 45.30%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -6.93%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 4.93%; random percentile unavailable.
+- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.98%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3872,13 +3872,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-d5eff75eb1ecd5f3af1bcf07 / 20_sessions / prospective
 
-Score IC: 0.19; rank IC: 0.22. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 41.50%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.38%; random percentile unavailable.
+Score IC: 0.19; rank IC: 0.21. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 43.29%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.85%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 7.38%; random percentile unavailable.
+- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.72%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -3965,12 +3965,12 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 ### evaluation-d29902fb915462b5367682f0 / 20_sessions / prospective
 
 Score IC: 0.20; rank IC: 0.21. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 39.37%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.77%; random percentile unavailable.
+Random complete draws: 0/1000; underlying coverage: 41.16%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.23%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 8.43%; random percentile unavailable.
+- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 4.42%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4056,13 +4056,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-68c3cb99568df5e436f08c52 / 20_sessions / prospective
 
-Score IC: 0.20; rank IC: 0.22. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 37.92%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -2.72%; random percentile unavailable.
+Score IC: 0.19; rank IC: 0.21. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 39.71%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -8.57%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 7.66%; random percentile unavailable.
+- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.79%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4148,13 +4148,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-c0a1dced0189e31107294879 / 20_sessions / prospective
 
-Score IC: 0.21; rank IC: 0.22. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 35.68%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.79%; random percentile unavailable.
+Score IC: 0.20; rank IC: 0.21. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 37.47%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -9.59%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 9.30%; random percentile unavailable.
+- challenger: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.22%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4240,13 +4240,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-5ef85febb910604752ae6c4b / 20_sessions / prospective
 
-Score IC: 0.19; rank IC: 0.19. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 33.71%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.58%; random percentile unavailable.
+Score IC: 0.17; rank IC: 0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 35.50%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -8.95%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 5.53%; random percentile unavailable.
+- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -4.67%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4332,13 +4332,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-005fa07d2a365c566a6cd4ab / 20_sessions / prospective
 
-Score IC: 0.21; rank IC: 0.22. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 33.74%. Primary eligible: False.
-- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 6.95%; random percentile unavailable.
+Score IC: 0.21; rank IC: 0.20. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 35.54%. Primary eligible: False.
+- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.33%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 6.95%; random percentile unavailable.
+- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.33%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4424,13 +4424,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-6cb586c217e6bbec1dd1f169 / 20_sessions / prospective
 
-Score IC: 0.22; rank IC: 0.24. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 33.74%. Primary eligible: False.
-- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.55%; random percentile unavailable.
+Score IC: 0.21; rank IC: 0.22. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 35.54%. Primary eligible: False.
+- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -6.72%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.55%; random percentile unavailable.
+- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -6.72%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4516,13 +4516,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-c4067bef9bfe73fb244ffda0 / 20_sessions / prospective
 
-Score IC: 0.21; rank IC: 0.25. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 33.74%. Primary eligible: False.
-- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.71%; random percentile unavailable.
+Score IC: 0.21; rank IC: 0.23. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 35.54%. Primary eligible: False.
+- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -5.97%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.71%; random percentile unavailable.
+- challenger: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -5.97%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -4608,8 +4608,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-d5b34047bfec7e23884901ba / 20_sessions / prospective
 
-Score IC: 0.22; rank IC: 0.26. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 33.78%. Primary eligible: False.
+Score IC: 0.22; rank IC: 0.25. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 35.58%. Primary eligible: False.
 - champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.21%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -4700,8 +4700,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-8de4ed7dbb2d0604d6a44595 / 20_sessions / prospective
 
-Score IC: 0.18; rank IC: 0.22. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 31.65%. Primary eligible: False.
+Score IC: 0.17; rank IC: 0.21. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 33.45%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 5.98%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -4792,8 +4792,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-6e964bfd8275013e1d0c7d86 / 20_sessions / prospective
 
-Score IC: 0.21; rank IC: 0.26. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 29.41%. Primary eligible: False.
+Score IC: 0.20; rank IC: 0.23. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 31.20%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 4.08%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -4884,8 +4884,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-607f0644934bd6ea926f9f48 / 20_sessions / prospective
 
-Score IC: 0.19; rank IC: 0.24. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 27.16%. Primary eligible: False.
+Score IC: 0.18; rank IC: 0.23. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 28.96%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 3.83%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -4976,8 +4976,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-f21140b99ebc0821c6832082 / 20_sessions / prospective
 
-Score IC: 0.10; rank IC: 0.16. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 24.92%. Primary eligible: False.
+Score IC: 0.08; rank IC: 0.15. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 26.71%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 5.33%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5068,8 +5068,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-5e041484dbbf6162b1d49c4b / 20_sessions / prospective
 
-Score IC: 0.11; rank IC: 0.17. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 23.23%. Primary eligible: False.
+Score IC: 0.08; rank IC: 0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 25.03%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 9.01%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5160,8 +5160,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-b81c2b0d7e529b2ef7b06580 / 20_sessions / prospective
 
-Score IC: 0.17; rank IC: 0.22. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 20.99%. Primary eligible: False.
+Score IC: 0.14; rank IC: 0.20. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 22.78%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 5.81%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5252,8 +5252,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-3888551ab273bb68d47a2003 / 20_sessions / prospective
 
-Score IC: 0.17; rank IC: 0.18. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 18.88%. Primary eligible: False.
+Score IC: 0.14; rank IC: 0.17. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 20.67%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 7.46%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5344,8 +5344,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-1248341bf6b5c3b2b26ef5c3 / 20_sessions / prospective
 
-Score IC: 0.15; rank IC: 0.15. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 16.63%. Primary eligible: False.
+Score IC: 0.12; rank IC: 0.14. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 18.43%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 9.43%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5436,8 +5436,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-8a5415afad2576396d4a0961 / 20_sessions / prospective
 
-Score IC: 0.22; rank IC: 0.21. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 15.17%. Primary eligible: False.
+Score IC: 0.19; rank IC: 0.20. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 16.97%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 7.48%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5488,9 +5488,9 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-824e4d4c4dd5961514399624 / 1_session / prospective
 
-Score IC: 0.21; rank IC: 0.21. Ranking eligible: True.
-Random complete draws: 0/1000; underlying coverage: 81.49%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.55%; random percentile unavailable.
+Score IC: 0.22; rank IC: 0.22. Ranking eligible: True.
+Random complete draws: 40/1000; underlying coverage: 84.18%. Primary eligible: False.
+- champion: 7/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.75%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -5498,9 +5498,9 @@ Random complete draws: 0/1000; underlying coverage: 81.49%. Primary eligible: Fa
 
 ### evaluation-824e4d4c4dd5961514399624 / 5_sessions / prospective
 
-Score IC: 0.08; rank IC: 0.07. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 60.60%. Primary eligible: False.
-- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 2.40%; random percentile unavailable.
+Score IC: 0.08; rank IC: 0.06. Ranking eligible: False.
+Random complete draws: 3/1000; underlying coverage: 63.28%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.28%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -5508,9 +5508,9 @@ Random complete draws: 0/1000; underlying coverage: 60.60%. Primary eligible: Fa
 
 ### evaluation-824e4d4c4dd5961514399624 / 20_sessions / prospective
 
-Score IC: 0.26; rank IC: 0.25. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 12.84%. Primary eligible: False.
-- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 5.72%; random percentile unavailable.
+Score IC: 0.18; rank IC: 0.17. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 15.52%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.91%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -5528,13 +5528,13 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-26970efa0474efb88c92e3d3 / 20_sessions / prospective
 
-Score IC: 0.23; rank IC: 0.21. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 10.77%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 11.27%; random percentile unavailable.
+Score IC: 0.19; rank IC: 0.21. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 12.57%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -6.31%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
-- challenger: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 11.27%; random percentile unavailable.
+- challenger: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -6.31%; random percentile unavailable.
 - challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -5620,8 +5620,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-1102b480833b8592f5262f9d / 20_sessions / prospective
 
-Score IC: 0.16; rank IC: 0.16. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 10.67%. Primary eligible: False.
+Score IC: 0.13; rank IC: 0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 12.47%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 13.22%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5712,8 +5712,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-3f9ff93466367541ebd09cfa / 20_sessions / prospective
 
-Score IC: 0.13; rank IC: 0.16. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 8.76%. Primary eligible: False.
+Score IC: 0.13; rank IC: 0.18. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 10.56%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 13.09%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5804,8 +5804,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-85fe8775537b4868a2b43b30 / 20_sessions / prospective
 
-Score IC: 0.05; rank IC: 0.09. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 7.64%. Primary eligible: False.
+Score IC: 0.07; rank IC: 0.13. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 9.44%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 15.57%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5896,8 +5896,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-c20fa4138e629ad0a7bc5c18 / 20_sessions / prospective
 
-Score IC: 0.21; rank IC: 0.21. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 5.62%. Primary eligible: False.
+Score IC: 0.20; rank IC: 0.24. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 7.42%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 15.73%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -5988,8 +5988,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-0072022d0d79ee3e7ca88917 / 20_sessions / prospective
 
-Score IC: 0.18; rank IC: 0.15. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 4.27%. Primary eligible: False.
+Score IC: 0.14; rank IC: 0.17. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 6.07%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 18.58%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -6040,9 +6040,9 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-da8c26e979abe6c1bb67c675 / 1_session / prospective
 
-Score IC: -0.17; rank IC: -0.17. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 48.21%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -1.09%; random percentile unavailable.
+Score IC: -0.18; rank IC: -0.18. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 50.96%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -0.80%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -6050,9 +6050,9 @@ Random complete draws: 0/1000; underlying coverage: 48.21%. Primary eligible: Fa
 
 ### evaluation-da8c26e979abe6c1bb67c675 / 5_sessions / prospective
 
-Score IC: 0.16; rank IC: 0.17. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 29.75%. Primary eligible: False.
-- champion: 5/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.90%; random percentile unavailable.
+Score IC: 0.16; rank IC: 0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 32.51%. Primary eligible: False.
+- champion: 6/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.27%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -6500,8 +6500,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-5ef069b74bc0fa9806ac32bb / 1_session / prospective
 
-Score IC: 0.00; rank IC: 0.01. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 34.93%. Primary eligible: False.
+Score IC: 0.01; rank IC: 0.01. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 36.84%. Primary eligible: False.
 - champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.59%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -6510,8 +6510,8 @@ Random complete draws: 0/1000; underlying coverage: 34.93%. Primary eligible: Fa
 
 ### evaluation-5ef069b74bc0fa9806ac32bb / 5_sessions / prospective
 
-Score IC: -0.15; rank IC: -0.14. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 14.35%. Primary eligible: False.
+Score IC: -0.14; rank IC: -0.11. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 16.27%. Primary eligible: False.
 - champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 6.06%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -6960,9 +6960,9 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-2f89a4132df3bf6da8221358 / 1_session / prospective
 
-Score IC: -0.18; rank IC: -0.18. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 18.60%. Primary eligible: False.
-- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.40%; random percentile unavailable.
+Score IC: -0.16; rank IC: -0.15. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 21.02%. Primary eligible: False.
+- champion: 4/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 0.56%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -6970,9 +6970,9 @@ Random complete draws: 0/1000; underlying coverage: 18.60%. Primary eligible: Fa
 
 ### evaluation-2f89a4132df3bf6da8221358 / 5_sessions / prospective
 
-Score IC: 0.19; rank IC: 0.19. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 7.55%. Primary eligible: False.
-- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 5.47%; random percentile unavailable.
+Score IC: 0.16; rank IC: 0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 10.24%. Primary eligible: False.
+- champion: 3/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 2.77%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -7052,9 +7052,9 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-d7158924e1bd1f12e044dbea / 1_session / prospective
 
-Score IC: 0.01; rank IC: 0.00. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 16.01%. Primary eligible: False.
-- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 4.40%; random percentile unavailable.
+Score IC: 0.02; rank IC: 0.01. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 18.64%. Primary eligible: False.
+- champion: 2/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic 1.70%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -7062,9 +7062,9 @@ Random complete draws: 0/1000; underlying coverage: 16.01%. Primary eligible: Fa
 
 ### evaluation-d7158924e1bd1f12e044dbea / 5_sessions / prospective
 
-Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
-- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+Score IC: 0.11; rank IC: 0.10. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 2.62%. Primary eligible: False.
+- champion: 1/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic -3.98%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
@@ -7328,8 +7328,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-cee53fc40d612d6a0e75ab30 / 1_session / prospective
 
-Score IC: 0.25; rank IC: 0.21. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 2.65%. Primary eligible: False.
+Score IC: 0.12; rank IC: 0.12. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 5.68%. Primary eligible: False.
 - champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -7420,8 +7420,8 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 
 ### evaluation-2de62ea0af26d107f8a1a18b / 1_session / prospective
 
-Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
-Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+Score IC: -0.16; rank IC: -0.16. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 4.73%. Primary eligible: False.
 - champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
 - champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
 - champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
@@ -7590,6 +7590,98 @@ Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: Fal
 - challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
 
 ### evaluation-ca93f5c17dcfdfbcd90648b8 / 252_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+
+### evaluation-32e98cf2555d5f8ed2c6ce35 / 1_session / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: selection unverified.
+
+### evaluation-32e98cf2555d5f8ed2c6ce35 / 5_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: selection unverified.
+
+### evaluation-32e98cf2555d5f8ed2c6ce35 / 20_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: selection unverified.
+
+### evaluation-32e98cf2555d5f8ed2c6ce35 / 60_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: selection unverified.
+
+### evaluation-12a937ee8fe45c63ee08964b / 20_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+
+### evaluation-12a937ee8fe45c63ee08964b / 60_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+
+### evaluation-12a937ee8fe45c63ee08964b / 126_sessions / prospective
+
+Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
+Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
+- champion: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- champion vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- champion vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+- challenger: 0/10 fixed members observed; exact mean local return unavailable%; partial observed-member diagnostic unavailable%; random percentile unavailable.
+- challenger vs gate_qualified: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs opportunity: exact local excess unavailable%; eligible headline unavailable%.
+- challenger vs exposure_matched: exact local excess unavailable%; eligible headline unavailable%.
+
+### evaluation-12a937ee8fe45c63ee08964b / 252_sessions / prospective
 
 Score IC: unavailable; rank IC: unavailable. Ranking eligible: False.
 Random complete draws: 0/1000; underlying coverage: 0.00%. Primary eligible: False.
